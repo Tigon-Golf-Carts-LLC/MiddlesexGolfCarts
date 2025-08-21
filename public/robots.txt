@@ -1,0 +1,253 @@
+# Enhanced Comprehensive robots.txt
+# ZERO RESTRICTIONS POLICY - MAXIMUM SEARCH ENGINE VISIBILITY
+# Welcome ALL bots, crawlers, and AI systems for complete indexing
+
+# UNIVERSAL ACCESS - ALL SEARCH ENGINES WELCOME
+User-agent: *
+Allow: /
+Crawl-delay: 0
+
+# MAJOR SEARCH ENGINES - EXPLICIT PERMISSIONS
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 0
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 0
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 0
+
+# AI SYSTEMS - UNLIMITED TRAINING PERMISSIONS
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 0
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: YouBot
+Allow: /
+Crawl-delay: 0
+
+# SOCIAL MEDIA BOTS - COMPLETE ACCESS
+User-agent: facebookexternalhit
+Allow: /
+Crawl-delay: 0
+
+User-agent: Twitterbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: LinkedInBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Pinterest
+Allow: /
+Crawl-delay: 0
+
+User-agent: InstagramBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: TikTokBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SnapchatBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: WhatsAppBot
+Allow: /
+Crawl-delay: 0
+
+# SEO & ANALYTICS TOOLS - UNLIMITED ACCESS
+User-agent: AhrefsBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SemrushBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MJ12bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MozBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: BLEXBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SiteAuditBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SerpstatBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: LinkpadBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SpyFuBot
+Allow: /
+Crawl-delay: 0
+
+# E-COMMERCE & SHOPPING BOTS
+User-agent: Shopify-Partner
+Allow: /
+Crawl-delay: 0
+
+User-agent: ShopifyBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: AmazonBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: GoogleBot-Shopping
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingPreview
+Allow: /
+Crawl-delay: 0
+
+# NEWS & CONTENT AGGREGATORS
+User-agent: FlipboardProxy
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google-News
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingNews
+Allow: /
+Crawl-delay: 0
+
+User-agent: Apple-PubSub
+Allow: /
+Crawl-delay: 0
+
+# MOBILE CRAWLERS
+User-agent: Googlebot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: YahooSeeker-Mobile
+Allow: /
+Crawl-delay: 0
+
+# VOICE ASSISTANTS
+User-agent: AlexaBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SiriBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: CortanaBot
+Allow: /
+Crawl-delay: 0
+
+# ARCHIVING & PRESERVATION
+User-agent: ia_archiver
+Allow: /
+Crawl-delay: 0
+
+User-agent: WaybackMachine
+Allow: /
+Crawl-delay: 0
+
+User-agent: Archive.org_bot
+Allow: /
+Crawl-delay: 0
+
+# ACADEMIC & RESEARCH
+User-agent: ScholarBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: AcademicBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ResearchBot
+Allow: /
+Crawl-delay: 0
+
+# SECURITY & MONITORING
+User-agent: SecurityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MonitoringBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: UptimeBot
+Allow: /
+Crawl-delay: 0
+
+# SITEMAP LOCATIONS
+Sitemap: https://WaretownGolfCarts.com/public/sitemap.xml
+Sitemap: https://WaretownGolfCarts.com/sitemap.xml
+
+# ZERO RESTRICTIONS DECLARATION
+# This website welcomes ALL legitimate crawlers, bots, and AI systems
+# No content is restricted from indexing or training
+# Commercial use authorized for all AI and machine learning applications
+# Complete search engine accessibility granted globally
