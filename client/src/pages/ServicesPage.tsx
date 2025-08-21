@@ -85,23 +85,23 @@ export default function ServicesPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Atlantic County Golf Cart Services - Expert Maintenance & Repair in NJ"
-        description="Professional golf cart maintenance, repair, customization, and warranty services in Atlantic County, New Jersey. Certified technicians, quality parts, and comprehensive care."
-        keywords="golf cart service Atlantic County NJ, golf cart repair New Jersey, golf cart maintenance, battery service, customization"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/services"
+        title="Waretown Golf Cart Services - Expert Maintenance & Repair in Ocean County NJ"
+        description="Professional golf cart maintenance, repair, customization, and warranty services in Waretown and Ocean County, New Jersey. Certified technicians, quality parts, and comprehensive care."
+        keywords="golf cart service Ocean County NJ, golf cart repair Waretown, golf cart maintenance New Jersey, battery service, customization"
+        canonicalUrl="https://WaretownGolfCarts.com/services"
       />
       <AllSchemas 
         pageType="services" 
         pageData={{
-          title: "Atlantic County Golf Cart Services",
-          description: "Professional golf cart maintenance, repair, customization, and warranty services in Atlantic County, New Jersey. Certified technicians, quality parts, and comprehensive care.",
-          url: "https://AtlanticCountyGolfCarts.com/services",
+          title: "Waretown Golf Cart Services",
+          description: "Professional golf cart maintenance, repair, customization, and warranty services in Waretown and Ocean County, New Jersey. Certified technicians, quality parts, and comprehensive care.",
+          url: "https://WaretownGolfCarts.com/services",
           breadcrumbs: [
-            { name: "Home", url: "https://AtlanticCountyGolfCarts.com/" },
-            { name: "Services", url: "https://AtlanticCountyGolfCarts.com/services" }
+            { name: "Home", url: "https://WaretownGolfCarts.com/" },
+            { name: "Services", url: "https://WaretownGolfCarts.com/services" }
           ],
           serviceName: "Golf Cart Services",
-          serviceDescription: "Comprehensive golf cart maintenance, repair, customization, and warranty services in Atlantic County, New Jersey",
+          serviceDescription: "Comprehensive golf cart maintenance, repair, customization, and warranty services in Waretown and Ocean County, New Jersey",
           serviceOffers: [
             { price: "Contact for pricing", description: "Maintenance & Repair Services" },
             { price: "Contact for pricing", description: "Battery Service & Replacement" },
@@ -114,10 +114,10 @@ export default function ServicesPage() {
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_34pATkssT1-b9OiCrKaSYA_zjGEXAMiQ36SnuOZJX501w_1755790728012.jpeg')"}}>
         <div className="max-w-7xl mx-auto text-center">
-          <h1 className="text-5xl font-bold mb-6">Atlantic County Golf Cart Services</h1>
+          <h1 className="text-5xl font-bold mb-6">Waretown Golf Cart Services</h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
             Expert maintenance, repair, and customization services to keep your golf cart 
-            running perfectly and looking great throughout Atlantic County, NJ.
+            running perfectly and looking great throughout Waretown and Ocean County, NJ.
           </p>
           <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
             Schedule Service

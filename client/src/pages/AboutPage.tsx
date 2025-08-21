@@ -29,22 +29,23 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2010", event: "Atlantic County Golf Carts founded in Atlantic County" },
+    { year: "2010", event: "Waretown Golf Carts founded in Waretown, NJ" },
     { year: "2012", event: "Became authorized EVOLUTION dealer" },
-    { year: "2015", event: "Expanded to serve all of Pennsylvania" },
+    { year: "2015", event: "Expanded to serve all of Ocean County" },
     { year: "2018", event: "Added DENAGO to our brand portfolio" },
     { year: "2020", event: "Opened second service location" },
-    { year: "2023", event: "Reached 500+ satisfied customers" }
+    { year: "2023", event: "Reached 500+ satisfied customers" },
+    { year: "2025", event: "Rebranded as Waretown Golf Carts" }
   ];
 
   return (
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Atlantic County Golf Carts - Premier Golf Cart Dealership Since 2010"
-        description="Learn about Atlantic County Golf Carts, New Jersey's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service."
-        keywords="about Atlantic County Golf Carts, golf cart dealership New Jersey, Denago Evolution dealer, golf cart service team"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/about"
+        title="About Waretown Golf Carts - Premier Golf Cart Dealership Since 2010"
+        description="Learn about Waretown Golf Carts, Ocean County's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service."
+        keywords="about Waretown Golf Carts, golf cart dealership Ocean County NJ, Denago Evolution dealer, golf cart service team"
+        canonicalUrl="https://WaretownGolfCarts.com/about"
       />
       <AllSchemas 
         pageType="about" 

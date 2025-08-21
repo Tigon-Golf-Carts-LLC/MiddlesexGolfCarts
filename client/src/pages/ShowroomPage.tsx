@@ -61,10 +61,10 @@ export default function ShowroomPage() {
   return (
     <>
       <SEOHead 
-        title="Atlantic County Golf Cart Showroom | TIGON Golf Carts Locations NJ"
-        description="Visit our TIGON Golf Cart showroom locations serving Atlantic County, NJ. Bayville, Waretown, Pleasantville, and statewide locations with complete DENAGO and EVOLUTION golf cart lineup."
-        keywords="golf cart showroom Atlantic County, TIGON Golf Carts New Jersey, golf cart dealership Bayville, golf cart sales Waretown NJ, Pleasantville golf carts, DENAGO EVOLUTION showroom"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/showroom"
+        title="Waretown Golf Cart Showroom | Ocean County Golf Cart Locations NJ"
+        description="Visit our Waretown Golf Cart showroom locations serving Ocean County, NJ. Waretown headquarters and partner locations with complete DENAGO and EVOLUTION golf cart lineup."
+        keywords="golf cart showroom Ocean County, Waretown Golf Carts New Jersey, golf cart dealership Waretown, golf cart sales Ocean County NJ, DENAGO EVOLUTION showroom"
+        canonicalUrl="https://WaretownGolfCarts.com/showroom"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
@@ -73,10 +73,10 @@ export default function ShowroomPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_34pATkssT1-b9OiCrKaSYA_zjGEXAMiQ36SnuOZJX501w_1755790728012.jpeg')"}}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            Atlantic County Golf Cart Showroom
+            Waretown Golf Cart Showroom
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Visit our TIGON Golf Cart dealership locations serving Atlantic County, New Jersey. 
+            Visit our Waretown Golf Cart headquarters and partner locations serving Ocean County, New Jersey. 
             Experience our full lineup of DENAGO and EVOLUTION electric vehicles in person or online.
           </p>
           <div className="flex justify-center">
@@ -93,7 +93,7 @@ export default function ShowroomPage() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4 text-theme-primary">Our Locations</h2>
-            <p className="text-xl text-gray-600">Four convenient locations serving Atlantic County and all of New Jersey</p>
+            <p className="text-xl text-gray-600">Waretown headquarters and partner locations serving Ocean County and all of New Jersey</p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-4 gap-8">

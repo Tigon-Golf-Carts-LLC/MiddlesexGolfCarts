@@ -10,7 +10,7 @@ import BrandsSection from "@/components/BrandsSection";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import SEOHead from "@/components/SEOHead";
 import AllSchemas from "@/components/schema/AllSchemas";
-import { ATLANTIC_COUNTY_MUNICIPALITIES } from "@/data/atlanticCountyMunicipalities";
+import { OCEAN_COUNTY_MUNICIPALITIES } from "@/data/oceanCountyMunicipalities";
 
 export default function HomePage() {
   const { data: vehicles } = useQuery<Vehicle[]>({
@@ -329,16 +329,16 @@ Waretown Golf Carts Premier Dealership
         </div>
       </section>
 
-      {/* About Montgomery County Golf Carts Section */}
+      {/* About Waretown Golf Carts Section */}
       <section className="py-12 md:py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div className="order-2 lg:order-1">
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 md:mb-6 text-gray-900">
-                About Atlantic County Golf Carts
+                About Waretown Golf Carts
               </h2>
               <p className="text-base md:text-lg text-gray-600 mb-6 md:mb-8">
-                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Atlantic County and surrounding areas.
+                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Waretown, Ocean County and surrounding areas.
               </p>
               
               <div className="grid grid-cols-2 gap-4 md:gap-8 mb-6 md:mb-8">
@@ -380,14 +380,14 @@ Waretown Golf Carts Premier Dealership
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Golf Carts for Every Atlantic County Municipality
+            Golf Carts for Every Ocean County Municipality
           </h2>
           <p className="text-xl text-gray-600 mb-12">
             Professional golf cart services delivered to your city, borough, or township
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 mb-12">
             {/* Complete Atlantic County Municipality List - dynamically generated */}
-            {ATLANTIC_COUNTY_MUNICIPALITIES.map((municipality) => (
+            {OCEAN_COUNTY_MUNICIPALITIES.map((municipality) => (
               <Link 
                 key={municipality.slug} 
                 href={municipality.url} 
@@ -401,7 +401,7 @@ Waretown Golf Carts Premier Dealership
           </div>
           
           <p className="text-gray-600 mb-8">
-            Serving all {ATLANTIC_COUNTY_MUNICIPALITIES.length} Atlantic County municipalities! Professional golf cart sales, service, and rentals delivered throughout the region.
+            Serving all {OCEAN_COUNTY_MUNICIPALITIES.length} Ocean County municipalities! Professional golf cart sales, service, and rentals delivered throughout the region.
           </p>
         </div>
       </section>
@@ -434,7 +434,7 @@ Waretown Golf Carts Premier Dealership
 
           <div className="bg-white p-8 rounded-lg shadow-sm">
             <h3 className="text-2xl font-bold text-gray-900 mb-4">Main Contact</h3>
-            <p className="text-gray-600 mb-4">For general inquiries and support throughout Montgomery County</p>
+            <p className="text-gray-600 mb-4">For general inquiries and support throughout Ocean County</p>
             <div className="flex flex-col md:flex-row justify-center items-center gap-4">
               <span className="text-2xl font-bold text-theme-orange">1-844-844-6638</span>
               <Link href="/contact">

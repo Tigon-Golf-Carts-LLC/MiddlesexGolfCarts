@@ -63,9 +63,9 @@ export default function InventoryPage() {
       <AllSchemas 
         pageType="inventory" 
         pageData={{
-          title: "Golf Cart Inventory - Atlantic County Golf Carts",
-          description: "Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Atlantic County, New Jersey with expert service.",
-          url: "https://AtlanticCountyGolfCarts.com/inventory",
+          title: "Golf Cart Inventory - Waretown Golf Carts",
+          description: "Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Waretown and Ocean County, New Jersey with expert service.",
+          url: "https://WaretownGolfCarts.com/inventory",
           breadcrumbs: breadcrumbItems,
           reviews: [
             {
