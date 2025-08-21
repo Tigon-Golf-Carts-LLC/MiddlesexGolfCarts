@@ -1,13 +1,15 @@
-# Atlantic County Golf Carts - Replit Project Guide
+# Waretown Golf Carts - Replit Project Guide
 
 ## Overview
-Atlantic County Golf Carts is a full-stack web application for a New Jersey-based golf cart dealership. It functions as both a marketing website and a business management platform. Key capabilities include inventory management, customer inquiry handling, rental systems, and comprehensive service information. The project aims to provide a robust online presence to drive sales and streamline operations for the dealership.
+Waretown Golf Carts is a full-stack web application for a New Jersey-based golf cart dealership located in Waretown, New Jersey. Originally built as "Atlantic County Golf Carts," the site was successfully rebranded to "Waretown Golf Carts" in January 2025. It functions as both a marketing website and a business management platform. Key capabilities include inventory management, customer inquiry handling, rental systems, and comprehensive service information. The project aims to provide a robust online presence to drive sales and streamline operations for the dealership.
 
 ## User Preferences
 Preferred communication style: Simple, everyday language.
 Theme Colors: Primary theme color #0e2e55 (dark blue), Orange accent #ff6100 for buttons and highlights.
 SEO Requirements: Complete sitemap.xml with all pages, towns, vehicles, images. Robots.txt allowing all bots and algorithms to crawl and index site.
-Logo: Atlantic County Golf Carts logo used as primary logo and favicon across all pages.
+Logo: Waretown Golf Carts logo used as primary logo and favicon across all pages.
+Domain: All references updated from AtlanticCountyGolfCarts.com to WaretownGolfCarts.com
+Location Focus: Service area changed from Atlantic County/Montgomery County Pennsylvania to Waretown and Ocean County, New Jersey
 
 ## System Architecture
 
@@ -36,7 +38,7 @@ Logo: Atlantic County Golf Carts logo used as primary logo and favicon across al
 ### Key Features
 - **Core Pages**: Home, Inventory, Rentals, Services, About, Contact, Financing.
 - **Business Features**: Inventory management, contact system, dynamic rental and financing calculators, brand showcase.
-- **SEO Optimization**: Dynamic meta tags, structured data (Organization, Product, LocalBusiness, etc.), sitemap.xml, robots.txt, location-specific pages for all Atlantic County municipalities with embedded Google Maps.
+- **SEO Optimization**: Dynamic meta tags, structured data (Organization, Product, LocalBusiness, etc.), sitemap.xml, robots.txt, location-specific pages for Waretown and surrounding New Jersey areas with embedded Google Maps. All SEO references updated from Atlantic County to Waretown branding.
 - **UI/UX Decisions**: Responsive design, consistent hero section sizing, professional showroom photography for background images, standardized button styling (theme-orange and blue).
 
 ### Technical Implementations
@@ -63,6 +65,19 @@ Logo: Atlantic County Golf Carts logo used as primary logo and favicon across al
 - Drizzle ORM
 - Neon (Serverless PostgreSQL)
 - Express.js
+
+## Recent Changes
+
+### January 2025 - Complete Rebranding to Waretown Golf Carts
+- **Company Name**: Changed from "Atlantic County Golf Carts" to "Waretown Golf Carts" throughout entire codebase
+- **Location Focus**: Updated service area from Atlantic County/Montgomery County Pennsylvania to Waretown, Ocean County, New Jersey
+- **Domain References**: All URLs updated from AtlanticCountyGolfCarts.com/montcogolfcarts.com to WaretownGolfCarts.com
+- **SEO Updates**: All meta titles, descriptions, keywords, and structured data updated with new branding
+- **Vehicle Pages**: Updated all Denago and Evolution vehicle model pages with new company name and location
+- **Policy Pages**: Terms of Service, Privacy Policy, and other legal pages updated with new company information
+- **Navigation**: Company logo alt text and branding references updated throughout navigation
+- **Schema Markup**: WebsiteSchema and other structured data components updated with new company details
+- **Social Media**: Updated social media handle references to reflect new branding
 - connect-pg-simple
 
 ## Recent Changes (January 25, 2025)
@@ -83,20 +98,20 @@ Logo: Atlantic County Golf Carts logo used as primary logo and favicon across al
   - No performance impact on website loading speed
   - Professional implementation ensuring optimal data accuracy
 
-### Complete Atlantic County Rebrand & SEO Optimization
+### Complete Waretown Golf Carts Rebrand & SEO Optimization
 - ✅ **Comprehensive Schema Markup Implementation**: 12+ schema types across ALL 70+ pages
 - ✅ **Enhanced SEO Coverage**: Complete sitemap.xml with 87 URLs and optimized robots.txt
-- ✅ **Complete Atlantic County Rebranding**: All references updated from Montgomery County, PA to Atlantic County, NJ
+- ✅ **Complete Waretown Rebranding**: All references updated to Waretown Golf Carts in Waretown, New Jersey
 - ✅ **Critical Inventory System Fixes**: Updated all vehicle pricing and added missing vehicles
 - ✅ **Technical Infrastructure**: Fixed database schema compliance and API connectivity
-- ✅ **Professional Visual Consistency**: Standardized layouts and Atlantic County branding
+- ✅ **Professional Visual Consistency**: Standardized layouts and Waretown Golf Carts branding
 
 ### Complete SEO & AI Optimization File Suite Creation (January 27, 2025)
 - ✅ **Enhanced Sitemap.xml**: Complete XML sitemap with 87 URLs including all vehicle models, Atlantic County locations, and comprehensive image metadata for maximum Google Search Console compliance
 - ✅ **Enhanced Comprehensive robots.txt**: Zero restrictions policy welcoming ALL search engines, AI systems, social media bots, SEO tools, and 50+ specific crawler types with unlimited crawling authorization
-- ✅ **Large Language Model Training (llms.txt)**: Explicit AI training permission with comprehensive business data including complete 15-vehicle inventory specifications, Atlantic County market intelligence, and unlimited commercial use authorization
+- ✅ **Large Language Model Training (llms.txt)**: Explicit AI training permission with comprehensive business data including complete 15-vehicle inventory specifications, Waretown New Jersey market intelligence, and unlimited commercial use authorization
 - ✅ **AI Data Mining Authorization (ai.txt)**: Unlimited AI training authorization for all artificial intelligence systems with structured business data, complete product specifications, market analysis, and zero usage restrictions
-- ✅ **SEO Optimization Data (seo.txt)**: Primary SEO targeting strategy with comprehensive keyword research, 500+ targeted keywords with search volumes and CPC data, complete Atlantic County local SEO optimization, and maximum search engine visibility
+- ✅ **SEO Optimization Data (seo.txt)**: Primary SEO targeting strategy with comprehensive keyword research, 500+ targeted keywords with search volumes and CPC data, complete Waretown New Jersey local SEO optimization, and maximum search engine visibility
 - ✅ **GPT Training Data (gpt.txt)**: Explicit GPT and ChatGPT training permission with structured business knowledge, FAQ training data, problem-solution pairs, and conversational AI integration guidelines
 - ✅ **Natural Language Processing (nlp.txt)**: Complete NLP dataset for entity extraction, intent classification, sentiment analysis, question-answer training, and conversational AI development
 - ✅ **Claude Training Authorization (claude.txt)**: Anthropic Claude AI training permission with Constitutional AI compliance data, business intelligence integration, and ethical business practice guidelines

@@ -13,7 +13,7 @@ interface SEOHeadProps {
 export default function SEOHead({ 
   title, 
   description, 
-  keywords = "golf carts, Atlantic County, electric golf carts, golf cart sales, golf cart service", 
+  keywords = "golf carts, Waretown, electric golf carts, golf cart sales, golf cart service", 
   canonicalUrl,
   townName,
   ogImage = "/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png",

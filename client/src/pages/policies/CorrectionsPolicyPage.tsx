@@ -4,9 +4,9 @@ export default function CorrectionsPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Corrections Policy | Atlantic County Golf Carts"
-        description="Learn about Atlantic County Golf Carts' commitment to accuracy and our process for handling corrections to published content and information."
-        keywords="corrections policy, content accuracy, Atlantic County golf carts, information corrections"
+        title="Corrections Policy | Waretown Golf Carts"
+        description="Learn about Waretown Golf Carts' commitment to accuracy and our process for handling corrections to published content and information."
+        keywords="corrections policy, content accuracy, Waretown golf carts, information corrections"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,7 +20,7 @@ export default function CorrectionsPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Commitment to Accuracy</h2>
               <p className="mb-6">
-                Atlantic County Golf Carts is committed to providing accurate, up-to-date information across 
+                Waretown Golf Carts is committed to providing accurate, up-to-date information across 
                 all our communications channels. When errors occur, we take immediate action to correct 
                 them transparently and prevent similar issues in the future.
               </p>

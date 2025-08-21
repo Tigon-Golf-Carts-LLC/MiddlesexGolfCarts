@@ -31,7 +31,7 @@ export default function Navigation() {
             <div className="rounded-lg">
               <img 
                 src="/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png" 
-                alt="Atlantic County Golf Carts Logo" 
+                alt="Waretown Golf Carts Logo" 
                 className="h-20 w-20"
               />
             </div>

@@ -7,9 +7,9 @@ interface WebsiteSchemaProps {
 }
 
 export default function WebsiteSchema({ 
-  url = "https://AtlanticCountyGolfCarts.com",
-  name = "Atlantic County Golf Carts",
-  description = "Premier golf cart dealership in Atlantic County, New Jersey"
+  url = "https://WaretownGolfCarts.com",
+  name = "Waretown Golf Carts",
+  description = "Premier golf cart dealership in Waretown, New Jersey"
 }: WebsiteSchemaProps) {
   useEffect(() => {
     const structuredData = {
@@ -20,10 +20,10 @@ export default function WebsiteSchema({
       "url": url,
       "publisher": {
         "@type": "Organization",
-        "name": "Atlantic County Golf Carts",
+        "name": "Waretown Golf Carts",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://AtlanticCountyGolfCarts.com/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png",
+          "url": "https://WaretownGolfCarts.com/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png",
           "width": 400,
           "height": 400
         }
@@ -37,9 +37,9 @@ export default function WebsiteSchema({
         "query-input": "required name=search_term_string"
       },
       "sameAs": [
-        "https://www.facebook.com/AtlanticCountyGolfCarts",
-        "https://twitter.com/AtlanticCountyGolfCarts",
-        "https://www.instagram.com/AtlanticCountyGolfCarts"
+        "https://www.facebook.com/WaretownGolfCarts",
+        "https://twitter.com/WaretownGolfCarts",
+        "https://www.instagram.com/WaretownGolfCarts"
       ]
     };
     

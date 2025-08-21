@@ -13,7 +13,7 @@ export default function NewAboutPage() {
       name: "Michael Thompson",
       role: "Owner & General Manager",
       experience: "15+ years in recreational vehicle sales",
-      description: "Passionate about providing Atlantic County with the best golf cart experience."
+      description: "Passionate about providing Waretown with the best golf cart experience."
     },
     {
       name: "Sarah Martinez",
@@ -49,7 +49,7 @@ export default function NewAboutPage() {
     {
       icon: Target,
       title: "Local Focus",
-      description: "Proud to serve Atlantic County with personalized, community-focused service."
+      description: "Proud to serve Waretown and Ocean County with personalized, community-focused service."
     },
     {
       icon: Heart,
@@ -61,10 +61,10 @@ export default function NewAboutPage() {
   return (
     <>
       <SEOHead 
-        title="About Atlantic County Golf Carts - Your Premier Golf Cart Dealer"
-        description="Learn about Atlantic County Golf Carts, New Jersey's trusted golf cart dealer serving all 27 municipalities with premium DENAGO and EVOLUTION vehicles since 2010."
-        keywords="Atlantic County golf carts, about us, golf cart dealer New Jersey, DENAGO dealer, EVOLUTION dealer"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/about"
+        title="About Waretown Golf Carts - Your Premier Golf Cart Dealer"
+        description="Learn about Waretown Golf Carts, New Jersey's trusted golf cart dealer serving Waretown and surrounding areas with premium DENAGO and EVOLUTION vehicles since 2010."
+        keywords="Waretown golf carts, about us, golf cart dealer New Jersey, DENAGO dealer, EVOLUTION dealer"
+        canonicalUrl="https://WaretownGolfCarts.com/about"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
@@ -75,12 +75,12 @@ export default function NewAboutPage() {
                  style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png')"}}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg">
-              About Atlantic County Golf Carts
+              About Waretown Golf Carts
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto drop-shadow-md">
-              Since 2010, we've been Atlantic County's premier destination for premium golf carts, 
-              exceptional service, and unmatched customer care. Serving all 27 municipalities 
-              across southern New Jersey with pride and professionalism.
+              Since 2010, we've been Waretown's premier destination for premium golf carts, 
+              exceptional service, and unmatched customer care. Serving Waretown and 
+              surrounding Ocean County areas with pride and professionalism.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">

@@ -49,12 +49,12 @@ export default function AboutPage() {
       <AllSchemas 
         pageType="about" 
         pageData={{
-          title: "About Atlantic County Golf Carts",
-          description: "Learn about Atlantic County Golf Carts, New Jersey's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
-          url: "https://AtlanticCountyGolfCarts.com/about",
+          title: "About Waretown Golf Carts",
+          description: "Learn about Waretown Golf Carts, New Jersey's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
+          url: "https://WaretownGolfCarts.com/about",
           breadcrumbs: [
-            { name: "Home", url: "https://AtlanticCountyGolfCarts.com/" },
-            { name: "About", url: "https://AtlanticCountyGolfCarts.com/about" }
+            { name: "Home", url: "https://WaretownGolfCarts.com/" },
+            { name: "About", url: "https://WaretownGolfCarts.com/about" }
           ],
           people: [
             {

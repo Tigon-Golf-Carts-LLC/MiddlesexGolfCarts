@@ -23,31 +23,31 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Atlantic County Golf Carts - Premier Electric Golf Cart Dealership in New Jersey"
-        description="Discover premium electric golf carts from Denago and Evolution at Atlantic County Golf Carts. Expert sales, service, rentals, and financing throughout New Jersey."
-        keywords="golf carts Atlantic County NJ, electric golf carts New Jersey, Denago golf carts, Evolution golf carts, golf cart sales service rentals"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/"
+        title="Waretown Golf Carts - Premier Electric Golf Cart Dealership in New Jersey"
+        description="Discover premium electric golf carts from Denago and Evolution at Waretown Golf Carts. Expert sales, service, rentals, and financing throughout New Jersey."
+        keywords="golf carts Waretown NJ, electric golf carts New Jersey, Denago golf carts, Evolution golf carts, golf cart sales service rentals"
+        canonicalUrl="https://WaretownGolfCarts.com/"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
       <AllSchemas 
         pageType="home" 
         pageData={{
-          title: "Atlantic County Golf Carts - Premier Electric Golf Cart Dealership in New Jersey",
-          description: "Discover premium electric golf carts from Denago and Evolution at Atlantic County Golf Carts. Expert sales, service, rentals, and financing throughout New Jersey.",
-          url: "https://AtlanticCountyGolfCarts.com/",
-          breadcrumbs: [{ name: "Home", url: "https://AtlanticCountyGolfCarts.com/" }],
+          title: "Waretown Golf Carts - Premier Electric Golf Cart Dealership in New Jersey",
+          description: "Discover premium electric golf carts from Denago and Evolution at Waretown Golf Carts. Expert sales, service, rentals, and financing throughout New Jersey.",
+          url: "https://WaretownGolfCarts.com/",
+          breadcrumbs: [{ name: "Home", url: "https://WaretownGolfCarts.com/" }],
           reviews: [
             {
               author: "John Smith",
-              reviewBody: "Excellent service and quality golf carts. The team at Atlantic County Golf Carts helped me find the perfect cart for my needs.",
+              reviewBody: "Excellent service and quality golf carts. The team at Waretown Golf Carts helped me find the perfect cart for my needs.",
               reviewRating: 5,
               datePublished: "2025-01-15",
               headline: "Outstanding service and selection"
             },
             {
               author: "Maria Garcia",
-              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in Atlantic County.",
+              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in Waretown.",
               reviewRating: 5,
               datePublished: "2025-01-20",
               headline: "Professional and affordable"
@@ -155,7 +155,7 @@ Atlantic County Golf Carts Premier Dealership
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Montgomery County Golf Carts - Top Golf Cart and LSV Brands
+            Waretown Golf Carts - Top Golf Cart and LSV Brands
           </h2>
           <p className="text-xl text-gray-600 mb-12">
             We carry the most trusted names in Golf Carts and Low Speed Vehicles

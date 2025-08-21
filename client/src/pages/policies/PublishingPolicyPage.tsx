@@ -5,8 +5,8 @@ export default function PublishingPolicyPage() {
     <>
       <SEOHead 
         title="Publishing Policy | Atlantic County Golf Carts"
-        description="Learn about Atlantic County Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our New Jersey website."
-        keywords="publishing policy, content policy, Atlantic County golf carts, editorial guidelines"
+        description="Learn about Waretown Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our New Jersey website."
+        keywords="publishing policy, content policy, Waretown golf carts, editorial guidelines"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,7 +20,7 @@ export default function PublishingPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Content Publishing Standards</h2>
               <p className="mb-6">
-                Atlantic County Golf Carts maintains high standards for all content published on our website, 
+                Waretown Golf Carts maintains high standards for all content published on our website, 
                 social media channels, and marketing materials. This policy ensures accuracy, professionalism, 
                 and compliance with New Jersey business regulations.
               </p>

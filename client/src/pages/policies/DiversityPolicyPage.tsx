@@ -4,9 +4,9 @@ export default function DiversityPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Diversity Policy | Atlantic County Golf Carts"
-        description="Learn about Atlantic County Golf Carts' commitment to diversity, equity, and inclusion in our New Jersey workplace and customer service practices."
-        keywords="diversity policy, equity inclusion, Atlantic County golf carts, workplace diversity New Jersey"
+        title="Diversity Policy | Waretown Golf Carts"
+        description="Learn about Waretown Golf Carts' commitment to diversity, equity, and inclusion in our New Jersey workplace and customer service practices."
+        keywords="diversity policy, equity inclusion, Waretown golf carts, workplace diversity New Jersey"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,7 +20,7 @@ export default function DiversityPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Commitment to Diversity</h2>
               <p className="mb-6">
-                Atlantic County Golf Carts is committed to fostering a diverse, equitable, and inclusive 
+                Waretown Golf Carts is committed to fostering a diverse, equitable, and inclusive 
                 environment for all employees, customers, and business partners. We believe that 
                 diversity strengthens our organization and enhances our ability to serve the 
                 New Jersey community effectively.
@@ -46,7 +46,7 @@ export default function DiversityPolicyPage() {
               </ul>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Protected Characteristics</h2>
-              <p className="mb-4">Atlantic County Golf Carts prohibits discrimination based on:</p>
+              <p className="mb-4">Waretown Golf Carts prohibits discrimination based on:</p>
               <ul className="list-disc pl-6 mb-6">
                 <li>Race, color, and ethnicity</li>
                 <li>National origin and ancestry</li>

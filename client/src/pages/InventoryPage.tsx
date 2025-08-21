@@ -47,18 +47,18 @@ export default function InventoryPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://AtlanticCountyGolfCarts.com" },
-    { name: "Inventory", url: "https://AtlanticCountyGolfCarts.com/inventory" }
+    { name: "Home", url: "https://WaretownGolfCarts.com" },
+    { name: "Inventory", url: "https://WaretownGolfCarts.com/inventory" }
   ];
 
   return (
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Golf Cart Inventory - Atlantic County Golf Carts | New Electric Golf Carts NJ"
-        description="Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Atlantic County, New Jersey with expert service."
-        keywords="golf cart inventory Atlantic County NJ, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts New Jersey"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/inventory"
+        title="Golf Cart Inventory - Waretown Golf Carts | New Electric Golf Carts NJ"
+        description="Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Waretown, New Jersey with expert service."
+        keywords="golf cart inventory Waretown NJ, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts New Jersey"
+        canonicalUrl="https://WaretownGolfCarts.com/inventory"
       />
       <AllSchemas 
         pageType="inventory" 

@@ -14,18 +14,18 @@ interface CommunityPageProps {
 }
 
 function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false, parentMunicipality }: CommunityPageProps) {
-  const pageTitle = `${communityName} Golf Carts - Montgomery County's Premier Dealership | Sales, Service & Rentals`;
-  const pageDescription = `Professional golf cart sales, service, and rentals in ${communityName}, Montgomery County. Premium DENAGO and EVOLUTION electric golf carts with expert service for ${communityName} residents.`;
-  const pageKeywords = `${communityName} golf carts, Montgomery County golf carts, electric golf carts ${communityName}, golf cart service ${communityName}, golf cart rentals ${communityName}, Pennsylvania golf carts`;
-  const canonicalUrl = `https://montcogolfcarts.com/${communityName.toLowerCase().replace(/\s+/g, '-')}`;
+  const pageTitle = `${communityName} Golf Carts - Waretown's Premier Dealership | Sales, Service & Rentals`;
+  const pageDescription = `Professional golf cart sales, service, and rentals in ${communityName}, New Jersey. Premium DENAGO and EVOLUTION electric golf carts with expert service for ${communityName} residents.`;
+  const pageKeywords = `${communityName} golf carts, Waretown golf carts, electric golf carts ${communityName}, golf cart service ${communityName}, golf cart rentals ${communityName}, New Jersey golf carts`;
+  const canonicalUrl = `https://WaretownGolfCarts.com/${communityName.toLowerCase().replace(/\s+/g, '-')}`;
 
   const businessHours = "Mon-Fri: 8:00 AM - 6:00 PM, Sat: 9:00 AM - 4:00 PM, Sun: Closed";
   const businessPhone = "1-844-844-6638";
-  const businessEmail = "info@montcogolfcarts.com";
+  const businessEmail = "info@WaretownGolfCarts.com";
 
   const locationDescription = isUnincorporated 
-    ? `${communityName} is a vibrant community in Montgomery County, Pennsylvania${parentMunicipality ? ` within ${parentMunicipality}` : ''}.`
-    : `${communityName} is an important community in Montgomery County, Pennsylvania.`;
+    ? `${communityName} is a vibrant community in Ocean County, New Jersey${parentMunicipality ? ` within ${parentMunicipality}` : ''}.`
+    : `${communityName} is an important community in Ocean County, New Jersey.`;
 
   return (
     <>

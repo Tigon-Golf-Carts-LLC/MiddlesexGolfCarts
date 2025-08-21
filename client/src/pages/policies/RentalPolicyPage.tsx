@@ -5,8 +5,8 @@ export default function RentalPolicyPage() {
     <>
       <SEOHead 
         title="Rental Policy | Atlantic County Golf Carts"
-        description="Complete golf cart rental policy for Atlantic County Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for New Jersey golf cart rentals."
-        keywords="rental policy, golf cart rental, Atlantic County rentals, New Jersey golf cart rental policy"
+        description="Complete golf cart rental policy for Waretown Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for New Jersey golf cart rentals."
+        keywords="rental policy, golf cart rental, Waretown rentals, New Jersey golf cart rental policy"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
