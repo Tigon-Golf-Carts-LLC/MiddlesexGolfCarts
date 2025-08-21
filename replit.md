@@ -82,14 +82,14 @@ Location Focus: Service area changed from Atlantic County/Montgomery County Penn
 
 ## Recent Changes (January 25, 2025)
 
-### Google Analytics & Tag Manager Installation (January 25, 2025)
-- ✅ **Google Tag Manager Integration**: Installed GTM tracking code across entire website:
-  - Added GTM script (GTM-M2N95SC6) to HTML head section for optimal loading
+### Google Analytics & Tag Manager Installation (August 21, 2025)
+- ✅ **Google Tag Manager Integration**: Updated GTM tracking code across entire website:
+  - Updated GTM script (GTM-5P4P9GR6) to HTML head section for optimal loading
   - Implemented noscript fallback immediately after body tag for full coverage
   - Applied to all 70+ pages automatically through main index.html template
   - Enables comprehensive analytics tracking, conversion monitoring, and marketing automation
-- ✅ **Google Analytics Integration**: Added Google Analytics 4 (GA4) tracking:
-  - Installed gtag.js script (G-HB2M21B6QS) immediately after GTM code
+- ✅ **Google Analytics Integration**: Updated Google Analytics 4 (GA4) tracking:
+  - Updated gtag.js script (G-S5XLQV819S) immediately after GTM code
   - Professional implementation following Google best practices
   - Enables detailed website analytics, user behavior tracking, and performance insights
 - ✅ **Dual Tracking Setup**: Both GTM and GA4 properly configured for comprehensive data collection:
