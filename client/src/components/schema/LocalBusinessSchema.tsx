@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://AtlanticCountyGolfCarts.com/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png",
+        "url": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://AtlanticCountyGolfCarts.com/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png",
+        "url": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
         "width": 400,
         "height": 400
       },

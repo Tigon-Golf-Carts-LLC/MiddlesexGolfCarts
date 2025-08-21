@@ -305,9 +305,9 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       
       {/* Always include main company image */}
       <ImageObjectSchema
-        url="/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png"
-        name="Atlantic County Golf Carts Logo"
-        description="Atlantic County Golf Carts company logo featuring golf cart and lighthouse design"
+        url="/attached_assets/Waretown Golf Carts (1)_1755787852419.png"
+        name="Waretown Golf Carts Logo"
+        description="Waretown Golf Carts company logo featuring golf cart and lighthouse design"
         width={400}
         height={400}
       />
