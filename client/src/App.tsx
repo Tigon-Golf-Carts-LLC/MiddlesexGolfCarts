@@ -46,46 +46,58 @@ import DiversityPolicyPage from "@/pages/policies/DiversityPolicyPage";
 import EthicsPolicyPage from "@/pages/policies/EthicsPolicyPage";
 import StaffingReportPage from "@/pages/policies/StaffingReportPage";
 
-// Vehicle Detail Pages
+// Vehicle Detail Pages - All 37 Vehicles
+// DENAGO Vehicles (6 models)
 import DenagoEvCityPage from "@/pages/vehicles/DenagoEvCityPage";
 import DenagoEvNomadPage from "@/pages/vehicles/DenagoEvNomadPage";
 import DenagoEvNomadXlPage from "@/pages/vehicles/DenagoEvNomadXlPage";
 import DenagoEvRoverXlPage from "@/pages/vehicles/DenagoEvRoverXlPage";
 import DenagoEvRoverXl6Page from "@/pages/vehicles/DenagoEvRoverXl6Page";
 import DenagoEvRoverXxlPage from "@/pages/vehicles/DenagoEvRoverXxlPage";
-import EvolutionD5Ranger4PlusPage from "@/pages/vehicles/EvolutionD5Ranger4PlusPage";
-import EvolutionD5Ranger6PlusPage from "@/pages/vehicles/EvolutionD5Ranger6PlusPage";
-import EvolutionD5Maverick4PlusPage from "@/pages/vehicles/EvolutionD5Maverick4PlusPage";
-import EvolutionClassic4PlusPage from "@/pages/vehicles/EvolutionClassic4PlusPage";
+
+// EVOLUTION Vehicles (31 models)
+// Carrier Series
 import EvolutionCarrier6PlusPage from "@/pages/vehicles/EvolutionCarrier6PlusPage";
+import EvolutionCarrier8PlusPage from "@/pages/vehicles/EvolutionCarrier8PlusPage";
+// Classic Series
+import EvolutionClassic2PlusPage from "@/pages/vehicles/EvolutionClassic2PlusPage";
+import EvolutionClassic2ProPage from "@/pages/vehicles/EvolutionClassic2ProPage";
+import EvolutionClassic4PlusPage from "@/pages/vehicles/EvolutionClassic4PlusPage";
+import EvolutionClassic4ProPage from "@/pages/vehicles/EvolutionClassic4ProPage";
+// D3 Series
+import EvolutionD3StandardPage from "@/pages/vehicles/EvolutionD3StandardPage";
+import EvolutionD3LiftedPage from "@/pages/vehicles/EvolutionD3LiftedPage";
+// D5 Maverick Series
+import EvolutionD5Maverick22Page from "@/pages/vehicles/EvolutionD5Maverick22Page";
+import EvolutionD5Maverick22PlusPage from "@/pages/vehicles/EvolutionD5Maverick22PlusPage";
+import EvolutionD5Maverick4Page from "@/pages/vehicles/EvolutionD5Maverick4Page";
+import EvolutionD5Maverick4PlusPage from "@/pages/vehicles/EvolutionD5Maverick4PlusPage";
+import EvolutionD5Maverick42PlusPage from "@/pages/vehicles/EvolutionD5Maverick42PlusPage";
+import EvolutionD5Maverick6Page from "@/pages/vehicles/EvolutionD5Maverick6Page";
+import EvolutionD5Maverick6PlusPage from "@/pages/vehicles/EvolutionD5Maverick6PlusPage";
+// D5 Ranger Series
+import EvolutionD5Ranger22Page from "@/pages/vehicles/EvolutionD5Ranger22Page";
+import EvolutionD5Ranger22PlusPage from "@/pages/vehicles/EvolutionD5Ranger22PlusPage";
+import EvolutionD5Ranger4Page from "@/pages/vehicles/EvolutionD5Ranger4Page";
+import EvolutionD5Ranger4PlusPage from "@/pages/vehicles/EvolutionD5Ranger4PlusPage";
+import EvolutionD5Ranger42PlusPage from "@/pages/vehicles/EvolutionD5Ranger42PlusPage";
+import EvolutionD5Ranger6Page from "@/pages/vehicles/EvolutionD5Ranger6Page";
+import EvolutionD5Ranger6PlusPage from "@/pages/vehicles/EvolutionD5Ranger6PlusPage";
+// D6 Max Series
+import EvolutionD6MaxGT4Page from "@/pages/vehicles/EvolutionD6MaxGT4Page";
+import EvolutionD6MaxGT6Page from "@/pages/vehicles/EvolutionD6MaxGT6Page";
 import EvolutionD6MaxXt4Page from "@/pages/vehicles/EvolutionD6MaxXt4Page";
+import EvolutionD6MaxXT6Page from "@/pages/vehicles/EvolutionD6MaxXT6Page";
+// Forester Series
+import EvolutionForester4PlusPage from "@/pages/vehicles/EvolutionForester4PlusPage";
+import EvolutionForester6PlusPage from "@/pages/vehicles/EvolutionForester6PlusPage";
+// Turfman Series
+import EvolutionTurfman200Page from "@/pages/vehicles/EvolutionTurfman200Page";
+import EvolutionTurfman800Page from "@/pages/vehicles/EvolutionTurfman800Page";
+import EvolutionTurfman1000Page from "@/pages/vehicles/EvolutionTurfman1000Page";
 
 // Ocean County Municipality Rental Pages - Handled by existing infrastructure
-// Note: Ocean County rental pages are dynamically generated using the existing AtlanticCountyMunicipalityRentalPage component
-// Vehicle Page Imports
-import EvolutionD5Ranger6Plus from "@/pages/vehicles/EvolutionD5Ranger6Plus";
-import EvolutionD5Ranger22Plus from "@/pages/vehicles/EvolutionD5Ranger22Plus";
-import EvolutionForester4Plus from "@/pages/vehicles/EvolutionForester4Plus";
-import EvolutionTurfman1000 from "@/pages/vehicles/EvolutionTurfman1000";
-import DenagoEvCity from "@/pages/vehicles/DenagoEvCity";
-import EvolutionD6MaxGT4 from "@/pages/vehicles/EvolutionD6MaxGT4";
-import DenagoEvNomad from "@/pages/vehicles/DenagoEvNomad";
-import EvolutionClassic4Plus from "@/pages/vehicles/EvolutionClassic4Plus";
-import DenagoEVRoverXL from "@/pages/vehicles/DenagoEVRoverXL";
-import DenagoEvNomadXL from "@/pages/vehicles/DenagoEvNomadXL";
-import DenagoEvRoverXL6 from "@/pages/vehicles/DenagoEvRoverXL6";
-import DenagoEvRoverXXL from "@/pages/vehicles/DenagoEvRoverXXL";
-import EvolutionCarrier6Plus from "@/pages/vehicles/EvolutionCarrier6Plus";
-import EvolutionCarrier8Plus from "@/pages/vehicles/EvolutionCarrier8Plus";
-import EvolutionClassic2Plus from "@/pages/vehicles/EvolutionClassic2Plus";
-import EvolutionClassic2Pro from "@/pages/vehicles/EvolutionClassic2Pro";
-import EvolutionD5Maverick4 from "@/pages/vehicles/EvolutionD5Maverick4";
-import EvolutionD5Maverick6 from "@/pages/vehicles/EvolutionD5Maverick6";
-import EvolutionD5Maverick4Plus from "@/pages/vehicles/EvolutionD5Maverick4Plus";
-import EvolutionD5Maverick6Plus from "@/pages/vehicles/EvolutionD5Maverick6Plus";
-import EvolutionD6MaxGT6 from "@/pages/vehicles/EvolutionD6MaxGT6";
-import EvolutionD6MaxXT4 from "@/pages/vehicles/EvolutionD6MaxXT4";
-import EvolutionD6MaxXT6 from "@/pages/vehicles/EvolutionD6MaxXT6";
+// Note: Ocean County rental pages are dynamically generated using the existing rental page component structure
 // Ocean County Community Pages - Removed old Montgomery County imports
 // Note: Old Pennsylvania locations have been removed in favor of New Jersey Ocean County towns
 
@@ -168,8 +180,8 @@ function App() {
             {/* Ocean County Rental Pages - Dynamically handled */}
             {/* Note: Rental pages for Ocean County towns are automatically generated using the existing infrastructure */}
             
-            {/* Vehicle Detail Pages */}
-            {/* DENAGO Vehicles */}
+            {/* Vehicle Detail Pages - All 37 Vehicles */}
+            {/* DENAGO Vehicles (6 models) */}
             <Route path="/vehicles/denago-ev-city" component={DenagoEvCityPage} />
             <Route path="/vehicles/denago-ev-nomad" component={DenagoEvNomadPage} />
             <Route path="/vehicles/denago-ev-nomad-xl" component={DenagoEvNomadXlPage} />
@@ -177,13 +189,53 @@ function App() {
             <Route path="/vehicles/denago-ev-rover-xl6" component={DenagoEvRoverXl6Page} />
             <Route path="/vehicles/denago-ev-rover-xxl" component={DenagoEvRoverXxlPage} />
             
-            {/* EVOLUTION Vehicles */}
-            <Route path="/vehicles/evolution-d5-ranger-4-plus" component={EvolutionD5Ranger4PlusPage} />
-            <Route path="/vehicles/evolution-d5-ranger-6-plus" component={EvolutionD5Ranger6PlusPage} />
-            <Route path="/vehicles/evolution-d5-maverick-4-plus" component={EvolutionD5Maverick4PlusPage} />
-            <Route path="/vehicles/evolution-classic-4-plus" component={EvolutionClassic4PlusPage} />
+            {/* EVOLUTION Vehicles (31 models) */}
+            {/* Carrier Series */}
             <Route path="/vehicles/evolution-carrier-6-plus" component={EvolutionCarrier6PlusPage} />
+            <Route path="/vehicles/evolution-carrier-8-plus" component={EvolutionCarrier8PlusPage} />
+            
+            {/* Classic Series */}
+            <Route path="/vehicles/evolution-classic-2-plus" component={EvolutionClassic2PlusPage} />
+            <Route path="/vehicles/evolution-classic-2-pro" component={EvolutionClassic2ProPage} />
+            <Route path="/vehicles/evolution-classic-4-plus" component={EvolutionClassic4PlusPage} />
+            <Route path="/vehicles/evolution-classic-4-pro" component={EvolutionClassic4ProPage} />
+            
+            {/* D3 Series */}
+            <Route path="/vehicles/evolution-d3-standard" component={EvolutionD3StandardPage} />
+            <Route path="/vehicles/evolution-d3-lifted" component={EvolutionD3LiftedPage} />
+            
+            {/* D5 Maverick Series */}
+            <Route path="/vehicles/evolution-d5-maverick-22" component={EvolutionD5Maverick22Page} />
+            <Route path="/vehicles/evolution-d5-maverick-22-plus" component={EvolutionD5Maverick22PlusPage} />
+            <Route path="/vehicles/evolution-d5-maverick-4" component={EvolutionD5Maverick4Page} />
+            <Route path="/vehicles/evolution-d5-maverick-4-plus" component={EvolutionD5Maverick4PlusPage} />
+            <Route path="/vehicles/evolution-d5-maverick-42-plus" component={EvolutionD5Maverick42PlusPage} />
+            <Route path="/vehicles/evolution-d5-maverick-6" component={EvolutionD5Maverick6Page} />
+            <Route path="/vehicles/evolution-d5-maverick-6-plus" component={EvolutionD5Maverick6PlusPage} />
+            
+            {/* D5 Ranger Series */}
+            <Route path="/vehicles/evolution-d5-ranger-22" component={EvolutionD5Ranger22Page} />
+            <Route path="/vehicles/evolution-d5-ranger-22-plus" component={EvolutionD5Ranger22PlusPage} />
+            <Route path="/vehicles/evolution-d5-ranger-4" component={EvolutionD5Ranger4Page} />
+            <Route path="/vehicles/evolution-d5-ranger-4-plus" component={EvolutionD5Ranger4PlusPage} />
+            <Route path="/vehicles/evolution-d5-ranger-42-plus" component={EvolutionD5Ranger42PlusPage} />
+            <Route path="/vehicles/evolution-d5-ranger-6" component={EvolutionD5Ranger6Page} />
+            <Route path="/vehicles/evolution-d5-ranger-6-plus" component={EvolutionD5Ranger6PlusPage} />
+            
+            {/* D6 Max Series */}
+            <Route path="/vehicles/evolution-d6-max-gt4" component={EvolutionD6MaxGT4Page} />
+            <Route path="/vehicles/evolution-d6-max-gt6" component={EvolutionD6MaxGT6Page} />
             <Route path="/vehicles/evolution-d6-max-xt4" component={EvolutionD6MaxXt4Page} />
+            <Route path="/vehicles/evolution-d6-max-xt6" component={EvolutionD6MaxXT6Page} />
+            
+            {/* Forester Series */}
+            <Route path="/vehicles/evolution-forester-4-plus" component={EvolutionForester4PlusPage} />
+            <Route path="/vehicles/evolution-forester-6-plus" component={EvolutionForester6PlusPage} />
+            
+            {/* Turfman Series */}
+            <Route path="/vehicles/evolution-turfman-200" component={EvolutionTurfman200Page} />
+            <Route path="/vehicles/evolution-turfman-800" component={EvolutionTurfman800Page} />
+            <Route path="/vehicles/evolution-turfman-1000" component={EvolutionTurfman1000Page} />
             
             {/* Montgomery County routes removed - now focusing on Ocean County, New Jersey */}
             
