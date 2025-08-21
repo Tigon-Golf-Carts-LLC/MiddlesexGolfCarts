@@ -27,12 +27,17 @@ export default function Navigation() {
     <nav className="bg-white shadow-sm sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
-          <Link href="/" className="flex items-center">
+          <Link href="/" className="flex items-center space-x-3">
             <img 
               src="/attached_assets/Waretown Golf Carts (1)_1755787852419.png" 
               alt="Waretown Golf Carts Logo" 
               className="h-16 w-auto"
             />
+            <div className="cursor-pointer">
+              <div className="text-xl font-bold text-theme-primary">WARETOWN</div>
+              <div className="text-xl font-bold text-theme-primary -mt-1">GOLF CARTS</div>
+              <div className="text-sm text-gray-600 -mt-1">Premium Electric Golf Cart Dealership</div>
+            </div>
           </Link>
 
           {/* Desktop Navigation */}
