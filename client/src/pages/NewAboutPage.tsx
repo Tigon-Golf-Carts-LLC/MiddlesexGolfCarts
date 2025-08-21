@@ -105,29 +105,28 @@ export default function NewAboutPage() {
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
                 <div className="space-y-4 text-gray-600">
                   <p>
-                    Founded in 2010 in Atlantic County, New Jersey, Atlantic County Golf Carts began with a simple mission: 
-                    to provide high-quality golf carts and exceptional service to customers throughout southern New Jersey's 
-                    most vibrant coastal county.
+                    Founded in 2010 in Waretown, New Jersey, Waretown Golf Carts began with a simple mission: 
+                    to provide high-quality golf carts and exceptional service to customers throughout Ocean County and 
+                    the surrounding central New Jersey region.
                   </p>
                   <p>
-                    Atlantic County stands as one of New Jersey's most dynamic and diverse regions, encompassing 
-                    everything from the world-famous Atlantic City Boardwalk to the charming historic town of Hammonton, from the 
-                    pristine beaches of Brigantine and Longport to the family-friendly communities of Egg Harbor Township and Northfield.
+                    Waretown stands as a charming community in Ocean County, perfectly positioned near the Pinelands National Reserve, 
+                    the Jersey Shore coastline, and historic Barnegat Bay. Our location provides easy access to some of New Jersey's 
+                    most pristine recreational areas and vibrant coastal communities.
                   </p>
                   <p>
-                    Our county holds a special place in American leisure history as the birthplace of the modern casino resort industry and 
-                    home to Atlantic City's iconic Steel Pier and Boardwalk. Today, Atlantic County is equally 
-                    renowned for its championship golf courses, luxury beachfront resorts, and thriving businesses that appreciate 
-                    premium recreational vehicles.
+                    Ocean County holds a special place in New Jersey's recreational landscape, home to beautiful beaches, 
+                    world-class golf courses, and thriving communities that appreciate premium recreational vehicles. 
+                    From the shore towns to the inland pine forests, our region offers diverse terrain perfect for golf cart exploration.
                   </p>
                   <p>
-                    With Atlantic City's revitalized entertainment district, proximity to the Garden State Parkway and Atlantic City 
-                    International Airport, and some of South Jersey's most beautiful coastal communities, Atlantic County attracts residents who 
-                    demand excellence in every aspect of their lives—including their golf cart experience.
+                    With proximity to the Garden State Parkway, Route 9, and major shore destinations like Toms River, 
+                    Seaside Heights, and Island Beach State Park, Waretown attracts residents and visitors who 
+                    demand excellence in every aspect of their recreational experience—including their golf cart ownership.
                   </p>
                   <p>
-                    From the coastal barrier islands of Brigantine and Longport to the pine forests of Hammonton and Buena, we proudly serve all 
-                    27 municipalities with premium EVOLUTION and DENAGO golf carts, understanding that our customers expect nothing 
+                    From the coastal communities along Barnegat Bay to the Pine Barrens wilderness areas, we proudly serve 
+                    Ocean County and beyond with premium EVOLUTION and DENAGO golf carts, understanding that our customers expect nothing 
                     less than the finest quality and service.
                   </p>
                 </div>
@@ -135,14 +134,14 @@ export default function NewAboutPage() {
                 <div className="mt-8 grid grid-cols-3 gap-4">
                   <div className="text-center">
                     <div className="text-2xl font-bold text-theme-orange">15+</div>
-                    <div className="text-sm text-gray-600">Years Serving Atlantic County</div>
+                    <div className="text-sm text-gray-600">Years Serving Ocean County</div>
                   </div>
                   <div className="text-center">
                     <div className="text-2xl font-bold text-theme-orange">500+</div>
                     <div className="text-sm text-gray-600">Satisfied Customers</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-theme-orange">27</div>
+                    <div className="text-2xl font-bold text-theme-orange">15+</div>
                     <div className="text-sm text-gray-600">Municipalities Served</div>
                   </div>
                 </div>
@@ -151,24 +150,24 @@ export default function NewAboutPage() {
               <div className="relative">
                 <div className="h-96 rounded-2xl overflow-hidden shadow-lg">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d200550.43524843836!2d-74.65!3d39.55!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c0e7e1e7e1e7e1%3A0x7e7e7e7e7e7e7e7e!2sAtlantic%20County%2C%20NJ%2C%20USA!5e0!3m2!1sen!2sus!4v1753386600000!5m2!1sen!2sus"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12073.45!2d-74.20!3d39.79!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c19c8e8e8e8e8e%3A0x8e8e8e8e8e8e8e8e!2sWaretown%2C%20NJ%2C%20USA!5e0!3m2!1sen!2sus!4v1753386600000!5m2!1sen!2sus"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Atlantic County Service Area Map"
+                    title="Waretown Service Area Map"
                   ></iframe>
                 </div>
                 <div className="mt-6 text-center">
-                  <h3 className="text-xl font-semibold mb-2 text-gray-900">Atlantic County Golf Carts Service</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-gray-900">Waretown Golf Carts Service</h3>
                   <div className="grid md:grid-cols-1 gap-4 text-sm">
                     <div className="bg-white p-4 rounded-lg shadow">
-                      <h4 className="font-semibold text-theme-orange">Atlantic County Golf Carts</h4>
-                      <p className="text-gray-600">Serving all Atlantic County, NJ</p>
+                      <h4 className="font-semibold text-theme-orange">Waretown Golf Carts</h4>
+                      <p className="text-gray-600">Serving Waretown & Ocean County, NJ</p>
                       <p className="text-gray-700">1-844-844-6638</p>
-                      <p className="text-gray-600">info@AtlanticCountyGolfCarts.com</p>
+                      <p className="text-gray-600">info@WaretownGolfCarts.com</p>
                     </div>
                   </div>
                 </div>
@@ -236,18 +235,18 @@ export default function NewAboutPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Service Area</h2>
-              <p className="text-lg text-gray-600">Proudly serving all of Atlantic County, New Jersey</p>
+              <p className="text-lg text-gray-600">Proudly serving Waretown and all of Ocean County, New Jersey</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-6 mb-12">
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Northern Atlantic County</CardTitle>
+                  <CardTitle>Northern Ocean County</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">Hammonton, Buena, Cologne, Newtonville, and inland communities</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
+                  <p className="text-gray-600 mb-4">Waretown, Forked River, Lanoka Harbor, Toms River, and inland communities</p>
+                  <Badge variant="secondary">8 Municipalities</Badge>
                 </CardContent>
               </Card>
 

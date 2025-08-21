@@ -81,9 +81,9 @@ export default function AboutPage() {
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_8elKPzmBTsyxj7iHgPaXpg_gCWvAKP5Rm65AC6RGdU8FA_1753302323501.png')"}}>
         <div className="max-w-7xl mx-auto text-center">
-          <h1 className="text-5xl font-bold mb-6">About Atlantic County Golf Carts</h1>
+          <h1 className="text-5xl font-bold mb-6">About Waretown Golf Carts</h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Atlantic County's premier golf cart dealership, serving southern New Jersey 
+            Waretown's premier golf cart dealership, serving Ocean County and central New Jersey 
             and dedicated to providing exceptional service since 2010.
           </p>
         </div>
@@ -96,22 +96,22 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">Our Story</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Founded in 2010 in Montgomery County, Pennsylvania, Montgomery County Golf Carts began with a simple mission: 
-                to provide high-quality golf carts and exceptional service to customers throughout southeastern Pennsylvania.
+                Founded in 2010 in Waretown, New Jersey, Waretown Golf Carts began with a simple mission: 
+                to provide high-quality golf carts and exceptional service to customers throughout Ocean County and central New Jersey.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Montgomery County is home to some of Pennsylvania's most vibrant communities, from the bustling King of Prussia 
-                to historic Norristown, from the suburban neighborhoods of Lansdale to the Main Line communities. Our location 
-                in one of Pennsylvania's most dynamic counties drives our commitment to excellence.
+                Waretown is located in the heart of Ocean County, positioned perfectly between the Jersey Shore coastline 
+                and the Pine Barrens. Our location provides easy access to some of New Jersey's most beautiful recreational areas 
+                and vibrant coastal communities.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Our county is known for innovation and business excellence, home to major corporations and thriving small businesses. 
-                This tradition of excellence continues in our approach to golf cart sales and service, where we combine cutting-edge 
-                technology with personalized customer care.
+                Our community is known for its natural beauty and outdoor recreation opportunities, from boating on Barnegat Bay 
+                to exploring the Pine Barrens. This tradition of outdoor excellence continues in our approach to golf cart sales and service, 
+                where we combine cutting-edge technology with personalized customer care.
               </p>
               <p className="text-lg text-gray-600 mb-8">
-                Today, we're proud to serve the diverse communities across Montgomery County's 62 municipalities, from Norristown 
-                to King of Prussia, from Pottstown to Abington, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
+                Today, we're proud to serve the diverse communities across Ocean County and beyond, from Toms River 
+                to Point Pleasant, from Brick to Seaside Heights, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
               </p>
               <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
                 Learn More About Our Services
@@ -129,7 +129,7 @@ export default function AboutPage() {
                     <div className="text-gray-700">Years Experience</div>
                   </div>
                   <div>
-                    <div className="text-4xl font-bold text-blue-600 mb-2">5+</div>
+                    <div className="text-4xl font-bold text-blue-600 mb-2">3+</div>
                     <div className="text-gray-700">Counties Served</div>
                   </div>
                   <div>

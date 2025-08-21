@@ -52,7 +52,7 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
               <ol className="flex items-center space-x-2">
                 <li><Link href="/" className="text-gray-500 hover:text-gray-700">Home</Link></li>
                 <li className="text-gray-400">/</li>
-                <li><Link href="/locations" className="text-gray-500 hover:text-gray-700">Montgomery County Locations</Link></li>
+                <li><Link href="/locations" className="text-gray-500 hover:text-gray-700">Ocean County Locations</Link></li>
                 <li className="text-gray-400">/</li>
                 <li className="text-gray-900 font-medium">{communityName}</li>
               </ol>
@@ -63,12 +63,12 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
         {/* Hero Section */}
         <section className="py-16 px-4 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
           <div className="max-w-7xl mx-auto text-center">
-            <Badge className="mb-4 bg-blue-100 text-blue-800">Montgomery County Golf Carts</Badge>
+            <Badge className="mb-4 bg-blue-100 text-blue-800">Waretown Golf Carts</Badge>
             <h1 className="text-5xl font-bold mb-6">
               Premium Golf Carts in {communityName}
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto leading-relaxed">
-              Montgomery County's trusted source for premium electric golf carts. Professional sales, 
+              Ocean County's trusted source for premium electric golf carts. Professional sales, 
               service, and rental solutions delivered directly to {communityName} residents.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -97,13 +97,13 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
                   Serving {communityName} with Premium Golf Carts
                 </h2>
                 <p className="text-lg text-gray-600 mb-6">
-                  {locationDescription} Our team at Montgomery County Golf Carts is proud to serve 
+                  {locationDescription} Our team at Waretown Golf Carts is proud to serve 
                   this wonderful community with the highest quality electric golf carts and 
                   professional service you can trust.
                 </p>
                 <p className="text-lg text-gray-600 mb-8">
                   We offer comprehensive sales, service, and rental solutions with same-day delivery 
-                  available throughout {communityName} and the greater Montgomery County area.
+                  available throughout {communityName} and the greater Ocean County area.
                 </p>
                 <div className="grid grid-cols-2 gap-8 mb-8">
                   <div className="text-center">
@@ -129,7 +129,7 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
                     allowFullScreen={true} 
                     loading="lazy" 
                     referrerPolicy="no-referrer-when-downgrade"
-                    title={`${communityName}, Montgomery County, PA Map`}
+                    title={`${communityName}, Ocean County, NJ Map`}
                   />
                 </div>
               </div>

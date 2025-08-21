@@ -40,10 +40,10 @@ export default function NewServicesPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Services & Repair | Montgomery County Golf Carts"
-        description="Professional golf cart services including maintenance, repair, battery service, and custom modifications. Serving Montgomery County, PA with certified technicians."
-        keywords="golf cart service, golf cart repair, battery replacement, maintenance, Montgomery County"
-        canonicalUrl="https://montcogolfcarts.com/services"
+        title="Golf Cart Services & Repair | Waretown Golf Carts"
+        description="Professional golf cart services including maintenance, repair, battery service, and custom modifications. Serving Waretown and Ocean County, NJ with certified technicians."
+        keywords="golf cart service, golf cart repair, battery replacement, maintenance, Waretown, Ocean County"
+        canonicalUrl="https://WaretownGolfCarts.com/services"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
