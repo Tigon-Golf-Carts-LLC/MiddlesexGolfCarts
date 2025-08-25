@@ -9,25 +9,25 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Atlantic County Golf Carts",
-      "description": "Premier golf cart dealership in Atlantic County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
-      "url": "https://AtlanticCountyGolfCarts.com",
-      "logo": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
-      "image": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
+      "name": "Middlesex Golf Carts",
+      "description": "Premier golf cart dealership in Middlesex County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
+      "url": "https://MiddlesexGolfCarts.com",
+      "logo": "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png",
+      "image": "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png",
       "telephone": "1-844-844-6638",
-      "email": "info@AtlanticCountyGolfCarts.com",
+      "email": "info@MiddlesexGolfCarts.com",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "123 Golf Cart Lane",
-        "addressLocality": "Atlantic City",
+        "addressLocality": "Middlesex County",
         "addressRegion": "NJ",
-        "postalCode": "19406",
+        "postalCode": "08901",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "40.0896",
-        "longitude": "-75.3857"
+        "latitude": "40.4481",
+        "longitude": "-74.4419"
       },
       "openingHours": [
         "Mo-Fr 09:00-18:00",

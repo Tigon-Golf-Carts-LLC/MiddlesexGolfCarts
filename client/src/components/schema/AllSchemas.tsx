@@ -61,10 +61,10 @@ interface AllSchemasProps {
 
 export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps) {
   const {
-    title = "Atlantic County Golf Carts",
-    description = "Premier golf cart dealership in Atlantic County, New Jersey",
-    url = "https://AtlanticCountyGolfCarts.com",
-    breadcrumbs = [{ name: "Home", url: "https://AtlanticCountyGolfCarts.com/" }],
+    title = "Middlesex Golf Carts",
+    description = "Premier golf cart dealership in Middlesex County, New Jersey",
+    url = "https://MiddlesexGolfCarts.com",
+    breadcrumbs = [{ name: "Home", url: "https://MiddlesexGolfCarts.com/" }],
     vehicleName,
     vehicleBrand,
     vehicleModel,
@@ -99,7 +99,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             name={vehicleName}
             brand={vehicleBrand}
             model={vehicleModel}
-            description={`${vehicleBrand} ${vehicleModel} electric golf cart available at Atlantic County Golf Carts`}
+            description={`${vehicleBrand} ${vehicleModel} electric golf cart available at Middlesex Golf Carts`}
             image={vehicleImage}
             price={vehiclePrice}
             features={vehicleFeatures}
@@ -145,7 +145,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
           />
           <PlaceSchema
             name={`${locationName} ${locationType}`}
-            description={`Golf cart sales and service in ${locationName} ${locationType}, Atlantic County, New Jersey`}
+            description={`Golf cart sales and service in ${locationName} ${locationType}, Middlesex County, New Jersey`}
             address={{
               addressLocality: locationName,
               addressRegion: "NJ",
@@ -158,14 +158,14 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             telephone="1-844-844-6638"
             url={url}
             containedInPlace={{
-              name: "Atlantic County",
+              name: "Middlesex County",
               type: "AdministrativeArea"
             }}
           />
           <ServiceSchema
             serviceName={`Golf Cart Services in ${locationName} ${locationType}`}
-            description={`Professional golf cart sales, service, and rentals serving ${locationName} ${locationType}, Atlantic County, NJ`}
-            areaServed={`${locationName} ${locationType}, Atlantic County, NJ`}
+            description={`Professional golf cart sales, service, and rentals serving ${locationName} ${locationType}, Middlesex County, NJ`}
+            areaServed={`${locationName} ${locationType}, Middlesex County, NJ`}
           />
         </>
       )}
@@ -182,7 +182,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
           <ServiceSchema
             serviceName={`Golf Cart Rentals in ${locationName} ${locationType}`}
             description={`Professional golf cart rental services in ${locationName} ${locationType}, Atlantic County, New Jersey`}
-            areaServed={`${locationName} ${locationType}, Atlantic County, NJ`}
+            areaServed={`${locationName} ${locationType}, Middlesex County, NJ`}
             offers={[
               { price: "$199", description: "4-Seater Golf Cart Daily Rental" },
               { price: "$249", description: "6-Seater Golf Cart Daily Rental" },
@@ -209,7 +209,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
         <>
           <ServiceSchema
             serviceName="Golf Cart Services"
-            description="Comprehensive golf cart sales, service, repair, and maintenance in Atlantic County, New Jersey"
+            description="Comprehensive golf cart sales, service, repair, and maintenance in Middlesex County, New Jersey"
             offers={serviceOffers}
           />
           <OfferSchema
@@ -227,7 +227,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
         <>
           <ServiceSchema
             serviceName="Golf Cart Sales"
-            description="New and used electric golf cart sales in Atlantic County, New Jersey"
+            description="New and used electric golf cart sales in Middlesex County, New Jersey"
           />
           <OfferSchema
             itemOffered={{
@@ -244,7 +244,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
         <>
           <ServiceSchema
             serviceName="Golf Cart Rentals"
-            description="Golf cart rental services throughout Atlantic County, New Jersey"
+            description="Golf cart rental services throughout Middlesex County, New Jersey"
             offers={[
               { price: "$199", description: "4-Seater Golf Cart Daily Rental" },
               { price: "$249", description: "6-Seater Golf Cart Daily Rental" },
@@ -305,9 +305,9 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       
       {/* Always include main company image */}
       <ImageObjectSchema
-        url="/attached_assets/Waretown Golf Carts (1)_1755787852419.png"
-        name="Waretown Golf Carts Logo"
-        description="Waretown Golf Carts company logo featuring golf cart and lighthouse design"
+        url="/attached_assets/Middlesex Golf Carts_1756137779516.png"
+        name="Middlesex Golf Carts Logo"
+        description="Middlesex Golf Carts company logo featuring golf cart and building design"
         width={400}
         height={400}
       />

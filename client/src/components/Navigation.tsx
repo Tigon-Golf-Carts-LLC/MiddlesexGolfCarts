@@ -29,7 +29,7 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-20">
           <Link href="/" className="flex items-center space-x-3">
             <img 
-              src="/attached_assets/Waretown Golf Carts (1)_1755787852419.png" 
+              src="/attached_assets/Middlesex Golf Carts_1756137779516.png" 
               alt="Middlesex Golf Carts Logo" 
               className="h-16 w-auto"
             />

@@ -19,10 +19,9 @@ export const generateOrganizationSchema = () => ({
   "alternateName": "MGC",
   "description": "Premier golf cart dealer in Middlesex County, New Jersey specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
   "url": "https://MiddlesexGolfCarts.com",
-  "logo": "https://bucksgolfcarts.com/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg",
+  "logo": "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png",
   "image": [
-    "https://bucksgolfcarts.com/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg",
-    "https://bucksgolfcarts.com/attached_assets/OCEAN COUNTY GOLF CARTS_1753196019170.jpeg"
+    "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png"
   ],
   "telephone": "1-844-844-6638",
   "email": "sales@tigongolfcarts.com",

@@ -7,9 +7,9 @@ interface WebsiteSchemaProps {
 }
 
 export default function WebsiteSchema({ 
-  url = "https://WaretownGolfCarts.com",
-  name = "Waretown Golf Carts",
-  description = "Premier golf cart dealership in Waretown, New Jersey"
+  url = "https://MiddlesexGolfCarts.com",
+  name = "Middlesex Golf Carts",
+  description = "Premier golf cart dealership in Middlesex County, New Jersey"
 }: WebsiteSchemaProps) {
   useEffect(() => {
     const structuredData = {
@@ -20,10 +20,10 @@ export default function WebsiteSchema({
       "url": url,
       "publisher": {
         "@type": "Organization",
-        "name": "Waretown Golf Carts",
+        "name": "Middlesex Golf Carts",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
+          "url": "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png",
           "width": 400,
           "height": 400
         }
@@ -37,9 +37,9 @@ export default function WebsiteSchema({
         "query-input": "required name=search_term_string"
       },
       "sameAs": [
-        "https://www.facebook.com/WaretownGolfCarts",
-        "https://twitter.com/WaretownGolfCarts",
-        "https://www.instagram.com/WaretownGolfCarts"
+        "https://www.facebook.com/MiddlesexGolfCarts",
+        "https://twitter.com/MiddlesexGolfCarts",
+        "https://www.instagram.com/MiddlesexGolfCarts"
       ]
     };
     

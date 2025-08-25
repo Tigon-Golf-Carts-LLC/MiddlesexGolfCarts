@@ -64,7 +64,7 @@ export default function PlaceSchema({
       }),
       "image": {
         "@type": "ImageObject",
-        "url": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png"
+        "url": "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png"
       }
     };
     

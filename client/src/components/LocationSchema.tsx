@@ -22,8 +22,8 @@ export default function LocationSchema({
       "name": `Middlesex Golf Carts - ${municipalityName} ${municipalityType}`,
       "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Middlesex County, New Jersey. Premium DENAGO and Evolution electric golf carts available.`,
       "url": `https://MiddlesexGolfCarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
-      "logo": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
-      "image": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
+      "logo": "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png",
+      "image": "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png",
       "telephone": "1-844-844-6638",
       "email": "info@MiddlesexGolfCarts.com",
       "address": {

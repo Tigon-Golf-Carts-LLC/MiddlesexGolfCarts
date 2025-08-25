@@ -16,7 +16,7 @@ export default function SEOHead({
   keywords = "golf carts, Middlesex County, electric golf carts, golf cart sales, golf cart service", 
   canonicalUrl,
   townName,
-  ogImage = "/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
+  ogImage = "/attached_assets/Middlesex Golf Carts_1756137779516.png",
   ogType = "website"
 }: SEOHeadProps) {
   useEffect(() => {
@@ -61,23 +61,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/Waretown Golf Carts (1)_1755787852419.png");
+      existingFavicon.setAttribute("href", "/attached_assets/Middlesex Golf Carts_1756137779516.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/Waretown Golf Carts (1)_1755787852419.png";
+      favicon.href = "/attached_assets/Middlesex Golf Carts_1756137779516.png";
       document.head.appendChild(favicon);
     }
     
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/Waretown Golf Carts (1)_1755787852419.png");
+      existingAppleIcon.setAttribute("href", "/attached_assets/Middlesex Golf Carts_1756137779516.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/Waretown Golf Carts (1)_1755787852419.png";
+      appleIcon.href = "/attached_assets/Middlesex Golf Carts_1756137779516.png";
       document.head.appendChild(appleIcon);
     }
     
@@ -97,8 +97,8 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", `https://WaretownGolfCarts.com${ogImage}`);
-    updateOGTag("og:site_name", "Waretown Golf Carts");
+    updateOGTag("og:image", `https://MiddlesexGolfCarts.com${ogImage}`);
+    updateOGTag("og:site_name", "Middlesex Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
@@ -120,16 +120,16 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", `https://WaretownGolfCarts.com${ogImage}`);
-    updateTwitterTag("twitter:site", "@AtlanticCountyGolfCarts");
-    updateTwitterTag("twitter:creator", "@AtlanticCountyGolfCarts");
+    updateTwitterTag("twitter:image", `https://MiddlesexGolfCarts.com${ogImage}`);
+    updateTwitterTag("twitter:site", "@MiddlesexGolfCarts");
+    updateTwitterTag("twitter:creator", "@MiddlesexGolfCarts");
     
     // Structured Data (JSON-LD)
     if (townName) {
       const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": `Atlantic County Golf Carts - ${townName}`,
+        "name": `Middlesex Golf Carts - ${townName}`,
         "description": description,
         "address": {
           "@type": "PostalAddress",
@@ -138,10 +138,10 @@ export default function SEOHead({
           "addressCountry": "US"
         },
         "telephone": "1-844-844-6638",
-        "email": "info@AtlanticCountyGolfCarts.com",
+        "email": "info@MiddlesexGolfCarts.com",
         "url": canonicalUrl,
-        "logo": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
-        "image": `https://WaretownGolfCarts.com${ogImage}`,
+        "logo": "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png",
+        "image": `https://MiddlesexGolfCarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {

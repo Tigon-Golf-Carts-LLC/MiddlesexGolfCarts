@@ -24,22 +24,22 @@ interface LocalBusinessSchemaProps {
 }
 
 export default function LocalBusinessSchema({
-  name = "Atlantic County Golf Carts",
-  description = "Premier golf cart dealership in Atlantic County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
+  name = "Middlesex Golf Carts",
+  description = "Premier golf cart dealership in Middlesex County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
     streetAddress: "123 Golf Cart Lane",
-    addressLocality: "Atlantic City",
+    addressLocality: "Middlesex County",
     addressRegion: "NJ",
-    postalCode: "08401",
+    postalCode: "08901",
     addressCountry: "US"
   },
   geo = {
-    latitude: "39.3643",
-    longitude: "-74.4229"
+    latitude: "40.4481",
+    longitude: "-74.4419"
   },
   telephone = "1-844-844-6638",
-  email = "info@AtlanticCountyGolfCarts.com",
-  url = "https://AtlanticCountyGolfCarts.com",
+  email = "info@MiddlesexGolfCarts.com",
+  url = "https://MiddlesexGolfCarts.com",
   openingHours = [
     "Mo-Fr 09:00-18:00",
     "Sa 09:00-17:00",
@@ -47,7 +47,7 @@ export default function LocalBusinessSchema({
   ],
   paymentAccepted = ["Cash", "Credit Card", "Debit Card", "Check", "Financing"],
   businessType = "Golf Cart Dealership",
-  areaServed = "Atlantic County, NJ"
+  areaServed = "Middlesex County, NJ"
 }: LocalBusinessSchemaProps) {
   useEffect(() => {
     const structuredData = {
@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
+        "url": "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
+        "url": "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png",
         "width": 400,
         "height": 400
       },
@@ -106,9 +106,9 @@ export default function LocalBusinessSchema({
         "name": areaServed
       },
       "sameAs": [
-        "https://www.facebook.com/AtlanticCountyGolfCarts",
-        "https://twitter.com/AtlanticCountyGolfCarts",
-        "https://www.instagram.com/AtlanticCountyGolfCarts"
+        "https://www.facebook.com/MiddlesexGolfCarts",
+        "https://twitter.com/MiddlesexGolfCarts",
+        "https://www.instagram.com/MiddlesexGolfCarts"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

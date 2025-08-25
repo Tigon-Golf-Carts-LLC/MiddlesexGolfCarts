@@ -18,8 +18,8 @@ export default function ServiceSchema({
   serviceName,
   description,
   serviceType = "Golf Cart Service",
-  provider = "Atlantic County Golf Carts",
-  areaServed = "Atlantic County, NJ",
+  provider = "Middlesex Golf Carts",
+  areaServed = "Middlesex County, NJ",
   availableChannel = ["https://schema.org/OnlineChannel", "https://schema.org/InStoreChannel"],
   offers = []
 }: ServiceSchemaProps) {
@@ -34,16 +34,16 @@ export default function ServiceSchema({
         "@type": "LocalBusiness",
         "name": provider,
         "telephone": "1-844-844-6638",
-        "email": "info@AtlanticCountyGolfCarts.com",
+        "email": "info@MiddlesexGolfCarts.com",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Atlantic City",
+          "addressLocality": "Middlesex County",
           "addressRegion": "NJ",
           "addressCountry": "US"
         },
         "logo": {
           "@type": "ImageObject",
-          "url": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png"
+          "url": "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png"
         }
       },
       "areaServed": {
@@ -52,7 +52,7 @@ export default function ServiceSchema({
       },
       "availableChannel": availableChannel.map(channel => ({
         "@type": "ServiceChannel",
-        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://AtlanticCountyGolfCarts.com" : undefined,
+        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://MiddlesexGolfCarts.com" : undefined,
         "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "1-844-844-6638" : undefined
       })),
       ...(offers.length > 0 && {
