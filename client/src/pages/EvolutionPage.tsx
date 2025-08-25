@@ -238,7 +238,7 @@ export default function EvolutionPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-blue-900 to-blue-700 text-white overflow-hidden">
           <div 
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-            style={{backgroundImage: `url('${evolutionD6MaxXT4Image}')`}}
+            style={{backgroundImage: "url('/attached_assets/ChatGPT Image Aug 25, 2025, 10_49_30 AM_1756144681585.png')"}}
           ></div>
           <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/40"></div>
           <div className="relative max-w-7xl mx-auto text-center z-10">

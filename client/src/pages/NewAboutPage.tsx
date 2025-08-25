@@ -72,7 +72,7 @@ export default function NewAboutPage() {
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat overflow-hidden" 
-                 style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-showcases-a-bright-and-airy_KLCmY5s5QiKKADsKWotQgQ_aPHefw6iTwyODp0BIbSjyA_1755790728011.jpeg')"}}>
+                 style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/ChatGPT Image Aug 25, 2025, 10_57_02 AM_1756144681585.png')"}}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg">
               About Waretown Golf Carts

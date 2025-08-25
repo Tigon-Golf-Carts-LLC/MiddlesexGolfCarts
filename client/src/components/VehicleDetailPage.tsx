@@ -57,14 +57,13 @@ export default function VehicleDetailPage({
     EVOLUTION: "from-blue-900 to-blue-700"
   };
 
-  // Array of new professional dealership background images
+  // Array of new professional Middlesex Golf Carts branded background images
   const backgroundImages = [
-    '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_eBEGPRvJS_eOCP1QSxu5sQ_aPHefw6iTwyODp0BIbSjyA_1755790728010.jpeg',
-    '/attached_assets/a-photograph-showcases-a-bright-and-airy_KLCmY5s5QiKKADsKWotQgQ_aPHefw6iTwyODp0BIbSjyA_1755790728011.jpeg',
-    '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_9pIjJqhrQV2BGqt3PjNAhQ_aPHefw6iTwyODp0BIbSjyA_1755790728011.jpeg',
-    '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_4T0n9Zz9Tx2IT2zj2mEXfg_aPHefw6iTwyODp0BIbSjyA_1755790728011.jpeg',
-    '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_JQ6wIpjLSw62z7f8L_LUzA_zjGEXAMiQ36SnuOZJX501w_1755790728012.jpeg',
-    '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_34pATkssT1-b9OiCrKaSYA_zjGEXAMiQ36SnuOZJX501w_1755790728012.jpeg'
+    '/attached_assets/ChatGPT Image Aug 25, 2025, 10_57_02 AM_1756144681585.png',
+    '/attached_assets/ChatGPT Image Aug 25, 2025, 10_49_30 AM_1756144681585.png',
+    '/attached_assets/ChatGPT Image Aug 25, 2025, 10_44_10 AM_1756144681586.png',
+    '/attached_assets/ChatGPT Image Aug 25, 2025, 10_59_33 AM_1756144797137.png',
+    '/attached_assets/ChatGPT Image Aug 25, 2025, 11_02_10 AM_1756144936686.png'
   ];
 
   // Generate a consistent random background based on vehicle name (so it stays the same for each vehicle)
