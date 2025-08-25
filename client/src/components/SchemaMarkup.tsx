@@ -15,10 +15,10 @@ export default function SchemaMarkup({ schema }: SchemaMarkupProps) {
 export const generateOrganizationSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Bucks County Golf Carts",
-  "alternateName": "BCGC",
-  "description": "Premier golf cart dealer in Bucks County, Pennsylvania specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
-  "url": "https://bucksgolfcarts.com",
+  "name": "Middlesex Golf Carts",
+  "alternateName": "MGC",
+  "description": "Premier golf cart dealer in Middlesex County, New Jersey specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
+  "url": "https://MiddlesexGolfCarts.com",
   "logo": "https://bucksgolfcarts.com/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg",
   "image": [
     "https://bucksgolfcarts.com/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg",
@@ -28,20 +28,20 @@ export const generateOrganizationSchema = () => ({
   "email": "sales@tigongolfcarts.com",
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "PA",
+    "addressRegion": "NJ",
     "addressCountry": "US",
-    "addressLocality": "Bucks County"
+    "addressLocality": "Middlesex County"
   },
   "areaServed": {
     "@type": "State",
-    "name": "Pennsylvania"
+    "name": "New Jersey"
   },
   "serviceArea": {
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 40.3059,
-      "longitude": -75.3168
+      "latitude": 40.4481,
+      "longitude": -74.4419
     },
     "geoRadius": "50000"
   },
@@ -85,10 +85,10 @@ export const generateOrganizationSchema = () => ({
 export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://oceancountygolfcarts.com/#localbusiness",
-  "name": "Ocean County Golf Carts",
-  "description": "Premier golf cart dealer serving all 33 Ocean County municipalities with electric vehicle sales, service, and rentals.",
-  "url": "https://oceancountygolfcarts.com",
+  "@id": "https://MiddlesexGolfCarts.com/#localbusiness",
+  "name": "Middlesex Golf Carts",
+  "description": "Premier golf cart dealer serving all 25 Middlesex County municipalities with electric vehicle sales, service, and rentals.",
+  "url": "https://MiddlesexGolfCarts.com",
   "telephone": "1-844-844-6638",
   "email": "sales@tigongolfcarts.com",
   "priceRange": "$$$",
@@ -102,12 +102,12 @@ export const generateLocalBusinessSchema = () => ({
     "@type": "PostalAddress",
     "addressRegion": "NJ",
     "addressCountry": "US",
-    "addressLocality": "Ocean County"
+    "addressLocality": "Middlesex County"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 39.8238,
-    "longitude": -74.5889
+    "latitude": 40.4481,
+    "longitude": -74.4419
   },
   "areaServed": [
     "Toms River Township", "Lakewood Township", "Brick Township", "Jackson Township",

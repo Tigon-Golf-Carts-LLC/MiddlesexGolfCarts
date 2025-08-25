@@ -23,16 +23,15 @@ import { PrivacyPolicyPage } from "@/pages/PrivacyPolicyPage";
 import { TermsOfServicePage } from "@/pages/TermsOfServicePage";
 // Policy Pages
 import TermsConditionsPage from "@/pages/policies/TermsConditionsPage";
-// Ocean County Town Pages
+// Middlesex County Town Pages
 import {
-  TomsRiverPage, BrickPage, LakewoodPage, JacksonPage, PointPleasantPage, WaretownPage,
-  SeasideHeightsPage, SeasideParkPage, LavallettePage, BayHeadPage, MantolokingPage,
-  OrtleyBeachPage, BarnegatPage, BarnegatLightPage, ForkedRiverPage, LanokaHarborPage,
-  IslandHeightsPage, BeachwoodPage, SouthTomsRiverPage, PineBeachPage, OceanGatePage,
-  BerkeleyPage, ManchesterPage, LaceyPage, PlumstedPage, NewEgyptPage, WhitingPage,
-  BrownsMillsPage, BayvillePage, CrestwoodVillagePage, ShipBottomPage, SurfCityPage,
-  HarveyCedarsPage, LongBeachTownshipPage, BeachHavenPage
-} from "@/pages/towns/OceanCountyTownPages";
+  NewBrunswickPage, SouthAmboyPage, CranburyTownshipPage, EastBrunswickTownshipPage,
+  EdisonTownshipPage, MonroeTownshipPage, NorthBrunswickTownshipPage, OldBridgeTownshipPage,
+  PiscatawayTownshipPage, PlainsboroTownshipPage, SouthBrunswickTownshipPage, WoodbridgeTownshipPage,
+  CarteretPage, DunellenPage, HelmettaPage, HighlandParkPage, JamesburgPage, MetuchenPage,
+  MiddlesexPage, MilltownPage, PerthAmboyPage, SayrevillePage, SouthPlainfieldPage,
+  SouthRiverPage, SpotswoodPage
+} from "@/pages/towns/MiddlesexCountyTownPages";
 // Ocean County Rental Pages - Using existing infrastructure
 // Note: These will be automatically handled by the existing rental page component structure
 import ReturnPolicyPage from "@/pages/policies/ReturnPolicyPage";
@@ -140,45 +139,40 @@ function App() {
             <Route path="/policies/ethics-policy" component={EthicsPolicyPage} />
             <Route path="/policies/staffing-report" component={StaffingReportPage} />
             
-            {/* Ocean County Municipality Pages */}
-            <Route path="/toms-river" component={TomsRiverPage} />
-            <Route path="/brick" component={BrickPage} />
-            <Route path="/lakewood" component={LakewoodPage} />
-            <Route path="/jackson" component={JacksonPage} />
-            <Route path="/point-pleasant" component={PointPleasantPage} />
-            <Route path="/waretown" component={WaretownPage} />
-            <Route path="/seaside-heights" component={SeasideHeightsPage} />
-            <Route path="/seaside-park" component={SeasideParkPage} />
-            <Route path="/lavallette" component={LavallettePage} />
-            <Route path="/bay-head" component={BayHeadPage} />
-            <Route path="/mantoloking" component={MantolokingPage} />
-            <Route path="/ortley-beach" component={OrtleyBeachPage} />
-            <Route path="/barnegat" component={BarnegatPage} />
-            <Route path="/barnegat-light" component={BarnegatLightPage} />
-            <Route path="/forked-river" component={ForkedRiverPage} />
-            <Route path="/lanoka-harbor" component={LanokaHarborPage} />
-            <Route path="/island-heights" component={IslandHeightsPage} />
-            <Route path="/beachwood" component={BeachwoodPage} />
-            <Route path="/south-toms-river" component={SouthTomsRiverPage} />
-            <Route path="/pine-beach" component={PineBeachPage} />
-            <Route path="/ocean-gate" component={OceanGatePage} />
-            <Route path="/berkeley" component={BerkeleyPage} />
-            <Route path="/manchester" component={ManchesterPage} />
-            <Route path="/lacey" component={LaceyPage} />
-            <Route path="/plumsted" component={PlumstedPage} />
-            <Route path="/new-egypt" component={NewEgyptPage} />
-            <Route path="/whiting" component={WhitingPage} />
-            <Route path="/browns-mills" component={BrownsMillsPage} />
-            <Route path="/bayville" component={BayvillePage} />
-            <Route path="/crestwood-village" component={CrestwoodVillagePage} />
-            <Route path="/ship-bottom" component={ShipBottomPage} />
-            <Route path="/surf-city" component={SurfCityPage} />
-            <Route path="/harvey-cedars" component={HarveyCedarsPage} />
-            <Route path="/long-beach-township" component={LongBeachTownshipPage} />
-            <Route path="/beach-haven" component={BeachHavenPage} />
+            {/* Middlesex County Municipality Pages */}
+            {/* Cities */}
+            <Route path="/new-brunswick" component={NewBrunswickPage} />
+            <Route path="/south-amboy" component={SouthAmboyPage} />
             
-            {/* Ocean County Rental Pages - Dynamically handled */}
-            {/* Note: Rental pages for Ocean County towns are automatically generated using the existing infrastructure */}
+            {/* Townships */}
+            <Route path="/cranbury-township" component={CranburyTownshipPage} />
+            <Route path="/east-brunswick-township" component={EastBrunswickTownshipPage} />
+            <Route path="/edison-township" component={EdisonTownshipPage} />
+            <Route path="/monroe-township" component={MonroeTownshipPage} />
+            <Route path="/north-brunswick-township" component={NorthBrunswickTownshipPage} />
+            <Route path="/old-bridge-township" component={OldBridgeTownshipPage} />
+            <Route path="/piscataway-township" component={PiscatawayTownshipPage} />
+            <Route path="/plainsboro-township" component={PlainsboroTownshipPage} />
+            <Route path="/south-brunswick-township" component={SouthBrunswickTownshipPage} />
+            <Route path="/woodbridge-township" component={WoodbridgeTownshipPage} />
+            
+            {/* Boroughs */}
+            <Route path="/carteret" component={CarteretPage} />
+            <Route path="/dunellen" component={DunellenPage} />
+            <Route path="/helmetta" component={HelmettaPage} />
+            <Route path="/highland-park" component={HighlandParkPage} />
+            <Route path="/jamesburg" component={JamesburgPage} />
+            <Route path="/metuchen" component={MetuchenPage} />
+            <Route path="/middlesex" component={MiddlesexPage} />
+            <Route path="/milltown" component={MilltownPage} />
+            <Route path="/perth-amboy" component={PerthAmboyPage} />
+            <Route path="/sayreville" component={SayrevillePage} />
+            <Route path="/south-plainfield" component={SouthPlainfieldPage} />
+            <Route path="/south-river" component={SouthRiverPage} />
+            <Route path="/spotswood" component={SpotswoodPage} />
+            
+            {/* Middlesex County Rental Pages - Dynamically handled */}
+            {/* Note: Rental pages for Middlesex County towns are automatically generated using the existing infrastructure */}
             
             {/* Vehicle Detail Pages - All 37 Vehicles */}
             {/* DENAGO Vehicles (6 models) */}

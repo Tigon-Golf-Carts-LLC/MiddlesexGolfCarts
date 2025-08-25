@@ -29,33 +29,33 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2010", event: "Waretown Golf Carts founded in Waretown, NJ" },
+    { year: "2010", event: "Middlesex Golf Carts founded in Middlesex County, NJ" },
     { year: "2012", event: "Became authorized EVOLUTION dealer" },
-    { year: "2015", event: "Expanded to serve all of Ocean County" },
+    { year: "2015", event: "Expanded to serve all of Middlesex County" },
     { year: "2018", event: "Added DENAGO to our brand portfolio" },
     { year: "2020", event: "Opened second service location" },
     { year: "2023", event: "Reached 500+ satisfied customers" },
-    { year: "2025", event: "Rebranded as Waretown Golf Carts" }
+    { year: "2025", event: "Rebranded as Middlesex Golf Carts" }
   ];
 
   return (
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Waretown Golf Carts - Premier Golf Cart Dealership Since 2010"
-        description="Learn about Waretown Golf Carts, Ocean County's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service."
-        keywords="about Waretown Golf Carts, golf cart dealership Ocean County NJ, Denago Evolution dealer, golf cart service team"
-        canonicalUrl="https://WaretownGolfCarts.com/about"
+        title="About Middlesex Golf Carts - Premier Golf Cart Dealership Since 2010"
+        description="Learn about Middlesex Golf Carts, Middlesex County's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service."
+        keywords="about Middlesex Golf Carts, golf cart dealership Middlesex County NJ, Denago Evolution dealer, golf cart service team"
+        canonicalUrl="https://MiddlesexGolfCarts.com/about"
       />
       <AllSchemas 
         pageType="about" 
         pageData={{
-          title: "About Waretown Golf Carts",
-          description: "Learn about Waretown Golf Carts, New Jersey's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
-          url: "https://WaretownGolfCarts.com/about",
+          title: "About Middlesex Golf Carts",
+          description: "Learn about Middlesex Golf Carts, New Jersey's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
+          url: "https://MiddlesexGolfCarts.com/about",
           breadcrumbs: [
-            { name: "Home", url: "https://WaretownGolfCarts.com/" },
-            { name: "About", url: "https://WaretownGolfCarts.com/about" }
+            { name: "Home", url: "https://MiddlesexGolfCarts.com/" },
+            { name: "About", url: "https://MiddlesexGolfCarts.com/about" }
           ],
           people: [
             {
@@ -82,9 +82,9 @@ export default function AboutPage() {
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_eBEGPRvJS_eOCP1QSxu5sQ_aPHefw6iTwyODp0BIbSjyA_1755790728010.jpeg')"}}>
         <div className="max-w-7xl mx-auto text-center">
-          <h1 className="text-5xl font-bold mb-6">About Waretown Golf Carts</h1>
+          <h1 className="text-5xl font-bold mb-6">About Middlesex Golf Carts</h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Waretown's premier golf cart dealership, serving Ocean County and central New Jersey 
+            Middlesex County's premier golf cart dealership, serving Middlesex County and central New Jersey 
             and dedicated to providing exceptional service since 2010.
           </p>
         </div>
@@ -97,22 +97,22 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">Our Story</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Founded in 2010 in Waretown, New Jersey, Waretown Golf Carts began with a simple mission: 
-                to provide high-quality golf carts and exceptional service to customers throughout Ocean County and central New Jersey.
+                Founded in 2010 in Middlesex County, New Jersey, Middlesex Golf Carts began with a simple mission: 
+                to provide high-quality golf carts and exceptional service to customers throughout Middlesex County and central New Jersey.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Waretown is located in the heart of Ocean County, positioned perfectly between the Jersey Shore coastline 
-                and the Pine Barrens. Our location provides easy access to some of New Jersey's most beautiful recreational areas 
-                and vibrant coastal communities.
+                Middlesex County is strategically located in central New Jersey, with easy access to major metropolitan areas 
+                and transportation corridors. Our location provides convenient service to diverse communities throughout 
+                the region, from urban centers to suburban neighborhoods.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Our community is known for its natural beauty and outdoor recreation opportunities, from boating on Barnegat Bay 
-                to exploring the Pine Barrens. This tradition of outdoor excellence continues in our approach to golf cart sales and service, 
+                Our region is known for its diverse communities and excellent transportation infrastructure. This accessibility 
+                and community focus continues in our approach to golf cart sales and service, 
                 where we combine cutting-edge technology with personalized customer care.
               </p>
               <p className="text-lg text-gray-600 mb-8">
-                Today, we're proud to serve the diverse communities across Ocean County and beyond, from Toms River 
-                to Point Pleasant, from Brick to Seaside Heights, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
+                Today, we're proud to serve all 25 municipalities across Middlesex County, from New Brunswick 
+                to Edison, from Woodbridge to Perth Amboy, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
               </p>
               <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
                 Learn More About Our Services

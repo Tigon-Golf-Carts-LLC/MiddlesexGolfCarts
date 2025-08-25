@@ -19,13 +19,13 @@ export default function LocationSchema({
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": `Atlantic County Golf Carts - ${municipalityName} ${municipalityType}`,
-      "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Atlantic County, New Jersey. Premium DENAGO and Evolution electric golf carts available.`,
-      "url": `https://AtlanticCountyGolfCarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
+      "name": `Middlesex Golf Carts - ${municipalityName} ${municipalityType}`,
+      "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Middlesex County, New Jersey. Premium DENAGO and Evolution electric golf carts available.`,
+      "url": `https://MiddlesexGolfCarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
       "logo": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
       "image": "https://WaretownGolfCarts.com/attached_assets/Waretown Golf Carts (1)_1755787852419.png",
       "telephone": "1-844-844-6638",
-      "email": "info@AtlanticCountyGolfCarts.com",
+      "email": "info@MiddlesexGolfCarts.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": municipalityName,
@@ -42,7 +42,7 @@ export default function LocationSchema({
         "name": `${municipalityName} ${municipalityType}`,
         "containedInPlace": {
           "@type": "AdministrativeArea",
-          "name": "Atlantic County",
+          "name": "Middlesex County",
           "containedInPlace": {
             "@type": "State",
             "name": "New Jersey"
@@ -96,8 +96,8 @@ export default function LocationSchema({
         ...baseStructuredData,
         "@type": ["LocalBusiness", "RentalCarAgency"],
         "name": `Golf Cart Rentals - ${municipalityName} ${municipalityType}`,
-        "description": `Professional golf cart rentals in ${municipalityName} ${municipalityType}, Montgomery County. Daily, weekly, and monthly rental options available for events, recreation, and personal use.`,
-        "url": `https://montcogolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-rentals`,
+        "description": `Professional golf cart rentals in ${municipalityName} ${municipalityType}, Middlesex County. Daily, weekly, and monthly rental options available for events, recreation, and personal use.`,
+        "url": `https://MiddlesexGolfCarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-rentals`,
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": `Golf Cart Rental Services in ${municipalityName} ${municipalityType}`,

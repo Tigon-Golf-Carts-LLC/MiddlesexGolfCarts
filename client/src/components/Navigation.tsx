@@ -30,11 +30,11 @@ export default function Navigation() {
           <Link href="/" className="flex items-center space-x-3">
             <img 
               src="/attached_assets/Waretown Golf Carts (1)_1755787852419.png" 
-              alt="Waretown Golf Carts Logo" 
+              alt="Middlesex Golf Carts Logo" 
               className="h-16 w-auto"
             />
             <div className="cursor-pointer">
-              <div className="text-xl font-bold text-theme-primary">WARETOWN</div>
+              <div className="text-xl font-bold text-theme-primary">MIDDLESEX</div>
               <div className="text-xl font-bold text-theme-primary -mt-1">GOLF CARTS</div>
               <div className="text-sm text-gray-600 -mt-1">Premium Electric Golf Cart Dealership</div>
             </div>

@@ -18,9 +18,9 @@ export default function MunicipalityRentalPage({
   slug 
 }: MunicipalityRentalPageProps) {
   const fullLocationName = `${municipalityName} ${municipalityType}`;
-  const pageTitle = `Golf Cart Rentals in ${fullLocationName}, NJ | Waretown Golf Carts`;
-  const pageDescription = `Rent premium golf carts in ${fullLocationName}, Ocean County, NJ. Daily, weekly, monthly rentals available. 4-seater, 6-seater, and utility golf carts. Free delivery within ${fullLocationName}.`;
-  const keywords = `golf cart rental ${municipalityName}, ${fullLocationName} golf cart rental, Ocean County golf cart rental, New Jersey golf cart rental, street legal golf cart rental`;
+  const pageTitle = `Golf Cart Rentals in ${fullLocationName}, NJ | Middlesex Golf Carts`;
+  const pageDescription = `Rent premium golf carts in ${fullLocationName}, Middlesex County, NJ. Daily, weekly, monthly rentals available. 4-seater, 6-seater, and utility golf carts. Free delivery within ${fullLocationName}.`;
+  const keywords = `golf cart rental ${municipalityName}, ${fullLocationName} golf cart rental, Middlesex County golf cart rental, New Jersey golf cart rental, street legal golf cart rental`;
 
   const rentalFeatures = [
     "Street legal with seat belts and safety features",

@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { ATLANTIC_COUNTY_MUNICIPALITIES } from "@/data/atlanticCountyMunicipalities";
+import { MIDDLESEX_COUNTY_MUNICIPALITIES } from "@/data/middlesexCountyMunicipalities";
 
 export default function Footer() {
   return (
@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Company Description */}
           <div className="md:hidden">
             <p className="text-gray-600 text-sm leading-relaxed">
-              Atlantic County's premier golf cart dealership serving customers across 
+              Middlesex County's premier golf cart dealership serving customers across 
               the region with quality carts and expert service.
             </p>
           </div>
@@ -51,7 +51,7 @@ export default function Footer() {
           <div className="md:hidden">
             <div className="space-y-2">
               <p className="text-gray-900 font-semibold text-sm">Phone: 1-844-844-6638</p>
-              <p className="text-gray-600 text-sm">Email: info@AtlanticCountyGolfCarts.com</p>
+              <p className="text-gray-600 text-sm">Email: info@MiddlesexGolfCarts.com</p>
               <div className="text-gray-600 text-sm">
                 <p>Mon-Fri: 9AM-5PM</p>
                 <p>Sat: 9AM-5PM</p>
@@ -126,7 +126,7 @@ export default function Footer() {
               </ul>
               <div className="space-y-2">
                 <p className="text-gray-900 font-semibold text-sm">Phone: 1-844-844-6638</p>
-                <p className="text-gray-600 text-sm">Email: info@AtlanticCountyGolfCarts.com</p>
+                <p className="text-gray-600 text-sm">Email: info@MiddlesexGolfCarts.com</p>
                 <div className="text-gray-600 text-sm">
                   <p>Mon-Fri: 9AM-5PM</p>
                   <p>Sat: 9AM-5PM</p>
@@ -140,10 +140,10 @@ export default function Footer() {
         {/* Towns Served - Atlantic County */}
         <div className="border-t border-gray-200 pt-8 mb-8">
           <h3 className="text-lg font-semibold text-gray-900 mb-6 text-center">
-            Atlantic County Municipalities We Serve
+            Middlesex County Municipalities We Serve
           </h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-center">
-            {ATLANTIC_COUNTY_MUNICIPALITIES.slice(0, 24).map((municipality) => (
+            {MIDDLESEX_COUNTY_MUNICIPALITIES.slice(0, 24).map((municipality) => (
               <Link 
                 key={municipality.slug}
                 href={municipality.url} 
@@ -159,12 +159,12 @@ export default function Footer() {
         <div className="border-t border-gray-200 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-600 text-sm">
-              © 2025 Atlantic County Golf Carts. All rights reserved. | 
+              © 2025 Middlesex Golf Carts. All rights reserved. | 
               <Link href="/privacy-policy" className="hover:text-gray-900 ml-1">Privacy Policy</Link> | 
               <Link href="/terms-of-service" className="hover:text-gray-900 ml-1">Terms of Service</Link>
             </div>
             <div className="text-gray-600 text-sm">
-              Atlantic County Golf Carts - Serving all 27 Atlantic County municipalities with premium golf carts and exceptional service.
+              Middlesex Golf Carts - Serving all 25 Middlesex County municipalities with premium golf carts and exceptional service.
             </div>
           </div>
         </div>
