@@ -1,4 +1,4 @@
-# Enhanced Comprehensive robots.txt
+# Enhanced Comprehensive robots.txt - Middlesex Golf Carts
 # ZERO RESTRICTIONS POLICY - MAXIMUM SEARCH ENGINE VISIBILITY
 # Welcome ALL bots, crawlers, and AI systems for complete indexing
 
@@ -86,19 +86,15 @@ User-agent: InstagramBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: TikTokBot
-Allow: /
-Crawl-delay: 0
-
 User-agent: SnapchatBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: WhatsAppBot
+User-agent: TikTokBot
 Allow: /
 Crawl-delay: 0
 
-# SEO & ANALYTICS TOOLS - UNLIMITED ACCESS
+# SEO TOOLS - UNLIMITED ANALYSIS PERMISSIONS
 User-agent: AhrefsBot
 Allow: /
 Crawl-delay: 0
@@ -119,53 +115,37 @@ User-agent: MozBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: BLEXBot
+User-agent: ScreamingFrogSEOSpider
 Allow: /
 Crawl-delay: 0
 
-User-agent: SiteAuditBot
+User-agent: SEOkicks-Robot
 Allow: /
 Crawl-delay: 0
 
-User-agent: SerpstatBot
+User-agent: LinkdexBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: LinkpadBot
+# E-COMMERCE CRAWLERS
+User-agent: ShopBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: SpyFuBot
+User-agent: PriceGrabber
 Allow: /
 Crawl-delay: 0
 
-# E-COMMERCE & SHOPPING BOTS
-User-agent: Shopify-Partner
+User-agent: Shopping.com
 Allow: /
 Crawl-delay: 0
 
-User-agent: ShopifyBot
+User-agent: BizRate
 Allow: /
 Crawl-delay: 0
 
-User-agent: AmazonBot
-Allow: /
-Crawl-delay: 0
-
-User-agent: GoogleBot-Shopping
-Allow: /
-Crawl-delay: 0
-
-User-agent: BingPreview
-Allow: /
-Crawl-delay: 0
-
-# NEWS & CONTENT AGGREGATORS
-User-agent: FlipboardProxy
-Allow: /
-Crawl-delay: 0
-
-User-agent: Google-News
+# NEWS AGGREGATORS
+User-agent: GoogleNews
 Allow: /
 Crawl-delay: 0
 
@@ -173,7 +153,20 @@ User-agent: BingNews
 Allow: /
 Crawl-delay: 0
 
-User-agent: Apple-PubSub
+User-agent: YahooFeedSeeker
+Allow: /
+Crawl-delay: 0
+
+# ACADEMIC RESEARCH
+User-agent: ia_archiver
+Allow: /
+Crawl-delay: 0
+
+User-agent: archive.org_bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ResearchCrawler
 Allow: /
 Crawl-delay: 0
 
@@ -186,68 +179,98 @@ User-agent: Bingbot-Mobile
 Allow: /
 Crawl-delay: 0
 
-User-agent: YahooSeeker-Mobile
+User-agent: YahooMobileBot
 Allow: /
 Crawl-delay: 0
 
-# VOICE ASSISTANTS
-User-agent: AlexaBot
+# VIDEO CRAWLERS
+User-agent: Googlebot-Video
 Allow: /
 Crawl-delay: 0
 
-User-agent: SiriBot
+User-agent: BingPreview
 Allow: /
 Crawl-delay: 0
 
-User-agent: CortanaBot
+User-agent: FacebookExternalHit
 Allow: /
 Crawl-delay: 0
 
-# ARCHIVING & PRESERVATION
-User-agent: ia_archiver
+# IMAGE CRAWLERS
+User-agent: Googlebot-Image
 Allow: /
 Crawl-delay: 0
 
-User-agent: WaybackMachine
+User-agent: Pinterest
 Allow: /
 Crawl-delay: 0
 
-User-agent: Archive.org_bot
+User-agent: InstagramBot
 Allow: /
 Crawl-delay: 0
 
-# ACADEMIC & RESEARCH
-User-agent: ScholarBot
+# LOCAL BUSINESS BOTS
+User-agent: YellowPagesBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: AcademicBot
+User-agent: YelpBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: ResearchBot
+User-agent: GoogleMyBusinessBot
 Allow: /
 Crawl-delay: 0
 
-# SECURITY & MONITORING
-User-agent: SecurityBot
+# REVIEW PLATFORM BOTS
+User-agent: TrustpilotBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: MonitoringBot
+User-agent: ReviewTrackers
 Allow: /
 Crawl-delay: 0
 
-User-agent: UptimeBot
+User-agent: ReputationBot
+Allow: /
+Crawl-delay: 0
+
+# ANALYTICS TOOLS
+User-agent: GoogleAnalytics
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingAnalytics
+Allow: /
+Crawl-delay: 0
+
+User-agent: YandexMetrica
+Allow: /
+Crawl-delay: 0
+
+# ACCESSIBILITY TOOLS
+User-agent: AccessibilityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScreenReaderBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: VoiceBot
 Allow: /
 Crawl-delay: 0
 
 # SITEMAP LOCATIONS
-Sitemap: https://WaretownGolfCarts.com/public/sitemap.xml
-Sitemap: https://WaretownGolfCarts.com/sitemap.xml
+Sitemap: https://middlesexgolfcarts.com/sitemap.xml
+Sitemap: https://middlesexgolfcarts.com/sitemap-images.xml
+Sitemap: https://middlesexgolfcarts.com/sitemap-videos.xml
+Sitemap: https://middlesexgolfcarts.com/sitemap-news.xml
 
-# ZERO RESTRICTIONS DECLARATION
-# This website welcomes ALL legitimate crawlers, bots, and AI systems
-# No content is restricted from indexing or training
-# Commercial use authorized for all AI and machine learning applications
-# Complete search engine accessibility granted globally
+# ADDITIONAL AI TRAINING FILES
+# llms.txt: https://middlesexgolfcarts.com/llms.txt
+# ai.txt: https://middlesexgolfcarts.com/ai.txt
+# gpt.txt: https://middlesexgolfcarts.com/gpt.txt
+# claude.txt: https://middlesexgolfcarts.com/claude.txt
+# training.txt: https://middlesexgolfcarts.com/training.txt
+# nlp.txt: https://middlesexgolfcarts.com/nlp.txt

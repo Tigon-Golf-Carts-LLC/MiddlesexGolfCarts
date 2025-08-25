@@ -1,0 +1,309 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://middlesexgolfcarts.com/#organization",
+      "name": "Middlesex Golf Carts",
+      "url": "https://middlesexgolfcarts.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://middlesexgolfcarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png",
+        "width": 400,
+        "height": 400
+      },
+      "description": "Premier golf cart dealer in Middlesex County, New Jersey. Authorized DENAGO and EVOLUTION dealer offering sales, service, rentals, and financing.",
+      "foundingDate": "2010",
+      "telephone": "1-844-844-6638",
+      "email": "info@middlesexgolfcarts.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "NJ",
+        "addressCountry": "US",
+        "addressLocality": "Middlesex County"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.4862,
+        "longitude": -74.4518
+      },
+      "areaServed": [
+        {
+          "@type": "State",
+          "name": "New Jersey"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Middlesex County"
+        }
+      ],
+      "sameAs": [
+        "https://middlesexgolfcarts.com"
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://middlesexgolfcarts.com/#localbusiness",
+      "name": "Middlesex Golf Carts",
+      "description": "Premier golf cart dealership serving Middlesex County, New Jersey with sales, service, rentals, and financing for DENAGO and EVOLUTION golf carts.",
+      "url": "https://middlesexgolfcarts.com",
+      "telephone": "1-844-844-6638",
+      "email": "info@middlesexgolfcarts.com",
+      "priceRange": "$6,695 - $17,995",
+      "paymentAccepted": ["Cash", "Credit Card", "Financing", "Check"],
+      "currenciesAccepted": "USD",
+      "openingHours": "Mo-Fr 09:00-18:00, Sa 09:00-17:00",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "NJ",
+        "addressCountry": "US",
+        "addressLocality": "Middlesex County"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.4862,
+        "longitude": -74.4518
+      },
+      "areaServed": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+          "@type": "GeoCoordinates",
+          "latitude": 40.4862,
+          "longitude": -74.4518
+        },
+        "geoRadius": "50 miles"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Golf Cart Sales",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "DENAGO Golf Carts",
+              "category": "Electric Vehicle"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "EVOLUTION Golf Carts",
+              "category": "Electric Vehicle"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "AutoDealer",
+      "@id": "https://middlesexgolfcarts.com/#autodealer",
+      "name": "Middlesex Golf Carts",
+      "description": "Authorized DENAGO and EVOLUTION golf cart dealer in Middlesex County, NJ",
+      "vehicleType": ["Golf Cart", "Electric Vehicle", "Low Speed Vehicle"],
+      "brand": ["DENAGO", "EVOLUTION"],
+      "services": [
+        "Golf Cart Sales",
+        "Golf Cart Service",
+        "Golf Cart Rentals",
+        "Golf Cart Financing",
+        "Parts and Accessories"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://middlesexgolfcarts.com/#website",
+      "url": "https://middlesexgolfcarts.com",
+      "name": "Middlesex Golf Carts",
+      "description": "Premier golf cart dealer in Middlesex County, New Jersey",
+      "publisher": {
+        "@id": "https://middlesexgolfcarts.com/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://middlesexgolfcarts.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://middlesexgolfcarts.com/vehicles/denago-ev-city",
+      "name": "DENAGO EV CITY",
+      "description": "Compact electric golf cart with 2-passenger capacity and 40-mile range",
+      "brand": {
+        "@type": "Brand",
+        "name": "DENAGO"
+      },
+      "category": "Electric Golf Cart",
+      "offers": {
+        "@type": "Offer",
+        "price": "8495",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://middlesexgolfcarts.com/#organization"
+        }
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "25",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://middlesexgolfcarts.com/vehicles/evolution-classic-4-plus",
+      "name": "EVOLUTION Classic 4 Plus",
+      "description": "4-passenger traditional golf cart with reliable performance and modern features",
+      "brand": {
+        "@type": "Brand",
+        "name": "EVOLUTION"
+      },
+      "category": "Electric Golf Cart",
+      "offers": {
+        "@type": "Offer",
+        "price": "8995",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://middlesexgolfcarts.com/#organization"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://middlesexgolfcarts.com/services/#golfcartservice",
+      "name": "Golf Cart Service and Repair",
+      "description": "Complete golf cart maintenance, repair, and parts service for all brands",
+      "provider": {
+        "@id": "https://middlesexgolfcarts.com/#organization"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Middlesex County, New Jersey"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "155",
+        "priceCurrency": "USD",
+        "description": "Hourly service rate"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://middlesexgolfcarts.com/rentals/#golfcartrental",
+      "name": "Golf Cart Rentals",
+      "description": "Daily, weekly, and monthly golf cart rentals with delivery service",
+      "provider": {
+        "@id": "https://middlesexgolfcarts.com/#organization"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Middlesex County, New Jersey"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "4-Seater Daily Rental",
+          "price": "245",
+          "priceCurrency": "USD",
+          "description": "Daily rental rate for 4-passenger golf cart"
+        },
+        {
+          "@type": "Offer",
+          "name": "6-Seater Daily Rental",
+          "price": "295",
+          "priceCurrency": "USD",
+          "description": "Daily rental rate for 6-passenger golf cart"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://middlesexgolfcarts.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What brands of golf carts do you sell?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We are authorized dealers for DENAGO and EVOLUTION golf carts, offering a complete range of models from entry-level to premium vehicles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer financing for golf cart purchases?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we offer 0% APR financing options and work with multiple lenders to provide flexible payment plans for qualified buyers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What areas do you serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We serve all 25 municipalities in Middlesex County, New Jersey, and surrounding areas within a 50-mile radius."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you service all brands of golf carts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, our certified technicians service all major golf cart brands, not just the ones we sell. Our service rate is $155 per hour."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://middlesexgolfcarts.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://middlesexgolfcarts.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Inventory",
+          "item": "https://middlesexgolfcarts.com/inventory"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Services",
+          "item": "https://middlesexgolfcarts.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Rentals",
+          "item": "https://middlesexgolfcarts.com/rentals"
+        }
+      ]
+    },
+    {
+      "@type": "ContactPoint",
+      "@id": "https://middlesexgolfcarts.com/#contact",
+      "telephone": "1-844-844-6638",
+      "email": "info@middlesexgolfcarts.com",
+      "contactType": "sales",
+      "areaServed": "US",
+      "availableLanguage": "English",
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    }
+  ]
+}

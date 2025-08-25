@@ -1,0 +1,41 @@
+# Advertising Authorization File - Middlesex Golf Carts
+# Authorized Digital Seller Information and Advertising Network Permissions
+
+## AUTHORIZED ADVERTISING NETWORKS
+
+# Direct Sales - Middlesex Golf Carts
+# Currently no programmatic advertising partnerships
+# All advertising sold directly through business channels
+
+## FUTURE ADVERTISING AUTHORIZATIONS
+# Placeholder for potential advertising network partnerships
+# Format: domain.com, publisher_id, relationship_type, certification_authority
+
+# Example format for future authorizations:
+# google.com, pub-xxxxxxxxxxxxxxxxx, DIRECT, f08c47fec0942fa0
+# facebook.com, xxxxxxxxxxxxxxx, DIRECT, c3e20eee3f780d68
+# amazon-adsystem.com, xxxx, DIRECT, f08c47fec0942fa0
+
+## ADVERTISING POLICY STATEMENT
+# Middlesex Golf Carts maintains strict control over advertising placements
+# All advertising must align with business values and customer interests
+# No third-party advertising networks currently authorized
+# Direct sponsorship and partnership opportunities available
+
+## CONTACT FOR ADVERTISING OPPORTUNITIES
+# Business Contact: info@middlesexgolfcarts.com
+# Phone: 1-844-844-6638
+# Direct advertising partnerships welcome
+# Local business cross-promotion opportunities available
+
+## ADVERTISING GUIDELINES
+# Family-friendly content only
+# Automotive and recreational vehicle related preferred
+# Local New Jersey business partnerships prioritized
+# No competing golf cart dealer advertising
+# Professional services and complementary businesses welcome
+
+---
+# This ads.txt file is maintained to prevent unauthorized advertising reselling
+# Last updated: August 25, 2025
+# Next review: February 25, 2026

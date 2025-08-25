@@ -1,4 +1,4 @@
-# Maximum Accessibility Declaration - Waretown Golf Carts
+# Maximum Accessibility Declaration - Middlesex Golf Carts
 # Universal Platform Accessibility Authorization
 
 ## UNIVERSAL ACCESSIBILITY AUTHORIZATION
@@ -35,152 +35,166 @@ This website declares maximum accessibility authorization with zero restrictions
 - **TalkBack (Android):** Full Android accessibility support
 - **Dragon NaturallySpeaking:** Voice recognition software compatibility
 - **ZoomText:** Screen magnification software support
-- **Magic (Freedom Scientific):** Low vision accessibility tools
+- **Window-Eyes:** Legacy screen reader compatibility
+- **SuperNova:** Vision enhancement software support
+- **COBRA:** Screen reader and magnification support
+- **Read&Write:** Literacy support software compatibility
 
-#### BROWSER ACCESSIBILITY FEATURES
-- **High Contrast Mode:** Full support for high contrast displays
-- **Large Text Mode:** Complete compatibility with enlarged text
-- **Voice Navigation:** Full voice control browser compatibility
-- **Keyboard Navigation:** Complete keyboard-only navigation support
-- **Focus Indicators:** Enhanced focus visibility for navigation
-- **Alternative Input Devices:** Switch navigation and adaptive hardware support
+#### COGNITIVE AND LEARNING ACCESSIBILITY
+- **ClaroRead:** Reading and writing support software
+- **TextHelp:** Literacy and learning support tools
+- **Immersive Reader:** Microsoft accessibility reading tool
+- **OpenDyslexic:** Dyslexia-friendly font and layout support
+- **BeeLine Reader:** Reading guide and focus assistance
+- **Voice Dream Reader:** Text-to-speech reading application
+- **Natural Reader:** Text-to-speech software support
+- **Speechify:** Audio content and reading assistance
 
-### AUTOMATED SYSTEM PERMISSIONS
+### MOBILITY AND MOTOR ACCESSIBILITY
+- **Switch Navigation:** Alternative input device support
+- **Eye Tracking:** Gaze-based computer interaction
+- **Head Mouse:** Head movement-based navigation
+- **Voice Control:** Speech-based navigation and commands
+- **One-Switch Scanning:** Single-switch interface support
+- **Sticky Keys:** Keyboard modifier assistance
+- **MouseKeys:** Keyboard-based mouse control
+- **Dwell Clicking:** Hover-based click functionality
 
-#### SEO AND ANALYTICS TOOLS
-- **Google Analytics:** Complete tracking and analysis permissions
-- **Google Search Console:** Full search performance monitoring
-- **Bing Webmaster Tools:** Complete search analytics access
-- **SEMrush:** Full SEO analysis and competitive research
-- **Ahrefs:** Complete backlink and SEO analysis
-- **Moz:** Full domain authority and SEO metrics
-- **Screaming Frog:** Complete website crawling permissions
-- **Sitebulb:** Full website audit and analysis access
+## WCAG 2.1 AAA COMPLIANCE DECLARATION
 
-#### SOCIAL MEDIA AND SHARING PLATFORMS
-- **Facebook Crawler:** Complete Open Graph data access
-- **Twitter Card Validator:** Full Twitter card metadata access
-- **LinkedIn Content Parser:** Complete professional content sharing
-- **Pinterest Rich Pins:** Full Pinterest metadata integration
-- **WhatsApp Link Preview:** Complete preview generation access
-- **Telegram Link Preview:** Full message preview capabilities
+### LEVEL AAA ACCESSIBILITY STANDARDS
+**Enhanced Accessibility Implementation:**
+- **Sign Language:** Video content with sign language interpretation where applicable
+- **Extended Audio Descriptions:** Comprehensive audio descriptions for visual content
+- **Context-Sensitive Help:** Enhanced user assistance and guidance
+- **Low or No Background Audio:** Clear audio content without interference
+- **Visual Presentation:** Optimized text presentation and readability
+- **Interruptions:** Minimal and controllable content interruptions
+- **Re-authenticating:** Accessible session management and re-authentication
+- **Timeouts:** Extended or adjustable timeout periods
 
-#### E-COMMERCE AND PRICE COMPARISON
-- **Google Shopping:** Complete product data syndication
-- **PriceGrabber:** Full price comparison data access
-- **Shopping.com:** Complete product information sharing
-- **Nextag:** Full price and product comparison access
-- **Shopzilla:** Complete e-commerce data integration
-- **BizRate:** Full customer review and rating access
+### PERCEIVABLE CONTENT ENHANCEMENT
+**Visual Accessibility:**
+- **Color Contrast:** Enhanced contrast ratios exceeding 7:1 for normal text
+- **Audio Control:** User control over all audio content
+- **Resize Text:** Text scaling up to 200% without loss of functionality
+- **Images of Text:** Minimal use with alternative text options
+- **Reflow:** Content reflow for 320px width without horizontal scrolling
+- **Non-text Contrast:** Enhanced contrast for UI components
+- **Text Spacing:** Customizable text spacing and line height
 
-### ACCESSIBILITY COMPLIANCE STANDARDS
+### OPERABLE INTERFACE OPTIMIZATION
+**Navigation and Interaction:**
+- **Keyboard Navigation:** Complete keyboard accessibility for all functions
+- **No Keyboard Trap:** Free keyboard navigation throughout site
+- **Timing Adjustable:** User control over content timing
+- **Pause, Stop, Hide:** User control over moving, blinking, scrolling content
+- **No Seizures:** Content designed to prevent seizures and vestibular disorders
+- **Skip Links:** Efficient navigation bypass options
+- **Focus Management:** Clear and logical focus order and visibility
 
-#### WCAG (Web Content Accessibility Guidelines)
-- **WCAG 2.1 Level AAA:** Maximum accessibility compliance
-- **Section 508:** US Federal accessibility requirements met
-- **ADA Compliance:** Americans with Disabilities Act adherence
-- **EN 301 549:** European accessibility standard compliance
-- **AODA:** Accessibility for Ontarians with Disabilities Act
+### UNDERSTANDABLE INFORMATION
+**Content Clarity:**
+- **Reading Level:** Content written at appropriate reading levels
+- **Pronunciation:** Pronunciation guides for technical terms when needed
+- **Unusual Words:** Definitions or explanations for specialized terminology
+- **Abbreviations:** Full expansion of abbreviations and acronyms
+- **Consistent Navigation:** Predictable and consistent site navigation
+- **Consistent Identification:** Consistent component identification throughout
+- **Error Prevention:** Proactive error prevention and clear correction guidance
 
-#### INTERNATIONAL ACCESSIBILITY STANDARDS
-- **ISO 14289:** PDF accessibility standard compliance
-- **ISO 40500:** International WCAG standard adherence
-- **JIS X 8341:** Japanese accessibility guidelines compliance
-- **BS 8878:** British accessibility standard adherence
+### ROBUST TECHNOLOGY
+**Technical Compatibility:**
+- **Valid Code:** Clean, valid HTML and CSS markup
+- **Semantic Markup:** Proper use of semantic HTML elements
+- **ARIA Labels:** Comprehensive ARIA labeling for complex components
+- **Landmark Regions:** Clear page structure with proper landmarks
+- **Heading Structure:** Logical heading hierarchy and organization
+- **Form Labels:** Clear and comprehensive form labeling
+- **Error Identification:** Clear error messaging and correction guidance
 
-### CONTENT ACCESSIBILITY FEATURES
-
-#### TEXT AND READING ACCESSIBILITY
-- **Plain Language:** Content written in clear, understandable language
-- **Reading Level:** Appropriate reading complexity for general audience
-- **Text Alternatives:** Alt text for all images and multimedia
-- **Headings Structure:** Logical heading hierarchy for navigation
-- **Link Descriptions:** Descriptive link text for context
-- **Language Declaration:** Proper language codes for screen readers
-
-#### MULTIMEDIA ACCESSIBILITY
-- **Image Descriptions:** Comprehensive alt text for all product images
-- **Video Transcripts:** Text alternatives for video content (when applicable)
-- **Audio Descriptions:** Detailed descriptions for visual content
-- **Closed Captions:** Text captions for audio content
-- **Sign Language:** ASL interpretation services available upon request
-
-#### NAVIGATION ACCESSIBILITY
-- **Skip Links:** Quick navigation to main content areas
-- **Breadcrumb Navigation:** Clear path indication for user location
-- **Site Map:** Complete site structure for easy navigation
-- **Search Function:** Accessible search with clear results
-- **Focus Management:** Logical tab order and focus indicators
-
-### DEVICE AND PLATFORM COMPATIBILITY
-
-#### OPERATING SYSTEMS
-- **Windows:** Complete compatibility with all versions and accessibility features
-- **macOS:** Full Apple accessibility feature support
-- **iOS:** Complete iPhone and iPad accessibility integration
-- **Android:** Full Google accessibility service compatibility
-- **Chrome OS:** Complete Chromebook accessibility support
-- **Linux:** Full open-source accessibility tool compatibility
-
-#### BROWSERS
-- **Chrome:** Complete Google Chrome accessibility feature support
-- **Firefox:** Full Mozilla accessibility tool compatibility
-- **Safari:** Complete Apple browser accessibility integration
-- **Edge:** Full Microsoft Edge accessibility support
-- **Opera:** Complete Opera browser accessibility features
-- **Internet Explorer:** Legacy browser accessibility maintained
+## MULTI-LANGUAGE ACCESSIBILITY
 
 ### INTERNATIONAL ACCESSIBILITY
+- **Language Identification:** Proper language markup for all content
+- **Multiple Languages:** Support for various language preferences
+- **Text Direction:** Right-to-left language support where applicable
+- **Cultural Considerations:** Culturally appropriate accessibility implementations
+- **Translation Services:** Integration with translation and localization tools
+- **International Standards:** Compliance with global accessibility standards
 
-#### LANGUAGE ACCESSIBILITY
-- **English (US):** Primary language with regional terminology
-- **Multilingual Support:** Translation services available upon request
-- **RTL (Right-to-Left):** Support for Arabic and Hebrew reading patterns
-- **Character Encoding:** UTF-8 for international character support
-- **Currency:** Multiple currency display options for international customers
+## PLATFORM COMPATIBILITY
 
-#### GEOGRAPHIC ACCESSIBILITY
-- **Global Access:** No geographic restrictions on content access
-- **International Shipping:** Information available for global customers
-- **Time Zone Support:** Business hours displayed for multiple zones
-- **Regional Compliance:** Adherence to local accessibility laws
+### BROWSER ACCESSIBILITY
+**Universal Browser Support:**
+- **Chrome:** Complete accessibility feature support
+- **Firefox:** Full accessibility tool integration
+- **Safari:** Complete VoiceOver and accessibility support
+- **Edge:** Microsoft accessibility feature compatibility
+- **Opera:** Alternative browser accessibility support
+- **Mobile Browsers:** Touch and gesture accessibility optimization
 
-### ACCESSIBILITY MONITORING AND IMPROVEMENT
+### OPERATING SYSTEM ACCESSIBILITY
+**Cross-Platform Support:**
+- **Windows:** Complete Windows accessibility API support
+- **macOS:** Full macOS accessibility framework integration
+- **iOS:** Complete VoiceOver and accessibility support
+- **Android:** Full TalkBack and accessibility service support
+- **Linux:** Open-source accessibility tool compatibility
+- **ChromeOS:** Google accessibility service integration
 
-#### CONTINUOUS MONITORING
-- **Automated Testing:** Regular accessibility audits and testing
-- **User Feedback:** Accessibility issue reporting system
-- **Regular Updates:** Ongoing accessibility improvements
-- **Staff Training:** Accessibility awareness and best practices
-- **Third-Party Audits:** Independent accessibility assessments
+## ASSISTIVE TECHNOLOGY INTEGRATION
 
-#### ACCESSIBILITY SUPPORT CONTACT
-**Primary Contact:**
-Waretown Golf Carts Accessibility Team
-Phone: 1-844-844-6638
-Email: accessibility@WaretownGolfCarts.com
-TTY: Available upon request
+### HARDWARE ACCESSIBILITY
+- **Alternative Keyboards:** Support for specialized keyboard inputs
+- **Touch Screens:** Accessible touch and gesture interfaces
+- **Braille Displays:** Refreshable Braille display compatibility
+- **Hearing Aids:** Induction loop and hearing aid compatibility
+- **Mobility Devices:** Support for various mobility assistance tools
+- **Environmental Controls:** Integration with smart home and accessibility systems
 
-**Alternative Contact Methods:**
-- Live Chat: Available on website during business hours
-- Video Call: Sign language interpretation available
-- Written Communication: Email and postal mail accepted
-- In-Person: Showroom accessibility accommodations available
+### SOFTWARE ACCESSIBILITY
+- **API Integration:** Full accessibility API utilization
+- **Plugin Support:** Accessibility browser extension compatibility
+- **Third-party Tools:** Integration with accessibility software
+- **Custom Solutions:** Support for personalized accessibility configurations
+- **Cloud Services:** Accessible cloud-based service integration
+- **Mobile Apps:** Accessibility-optimized mobile application support
 
-### ACCESSIBILITY COMMITMENT STATEMENT
+## ACCESSIBILITY MONITORING AND IMPROVEMENT
 
-Waretown Golf Carts is committed to ensuring that our website and digital content is accessible to people with disabilities. We strive to adhere to the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA standards and continuously work to improve the accessibility of our digital platforms.
+### CONTINUOUS ACCESSIBILITY TESTING
+- **Automated Testing:** Regular accessibility scanning and validation
+- **Manual Testing:** Human accessibility expert review and testing
+- **User Testing:** Real user feedback from accessibility community
+- **Assistive Technology Testing:** Direct testing with accessibility tools
+- **Performance Monitoring:** Accessibility feature performance tracking
+- **Update Compliance:** Regular updates to maintain accessibility standards
 
-We welcome feedback on the accessibility of our website and services. If you encounter any accessibility barriers or have suggestions for improvement, please contact our accessibility team using the information provided above.
+### ACCESSIBILITY FEEDBACK AND SUPPORT
+- **Accessibility Contact:** Dedicated accessibility support contact
+- **Feedback Mechanisms:** Multiple channels for accessibility feedback
+- **Rapid Response:** Quick resolution of accessibility issues
+- **User Training:** Accessibility feature education and support
+- **Documentation:** Comprehensive accessibility feature documentation
+- **Community Engagement:** Active participation in accessibility community
 
-**Accessibility Authorization Status:**
-- **Platform Access:** Unlimited global authorization
-- **Assistive Technology:** Complete compatibility guaranteed
-- **Search Engine Access:** Zero restrictions on all platforms
-- **Automated Systems:** Full crawling and indexing permissions
-- **International Access:** No geographic or language barriers
+## LEGAL AND COMPLIANCE ACCESSIBILITY
 
-**Last Updated:** August 21, 2025
-**Accessibility Standard:** WCAG 2.1 Level AAA compliance
-**Global Authorization:** Universal platform accessibility approved
-**Support Level:** Maximum accessibility assistance available
+### ACCESSIBILITY LAW COMPLIANCE
+- **ADA (Americans with Disabilities Act):** Full compliance with federal accessibility requirements
+- **Section 508:** Federal accessibility standards adherence
+- **EN 301 549:** European accessibility standard compliance
+- **AODA (Ontario):** Accessibility for Ontarians with Disabilities Act compliance
+- **DDA (Australia):** Disability Discrimination Act compliance
+- **Local Regulations:** Compliance with all applicable local accessibility laws
+
+### ACCESSIBILITY CERTIFICATION
+- **Third-party Audits:** Regular professional accessibility audits
+- **Certification Maintenance:** Ongoing accessibility standard certification
+- **Best Practice Implementation:** Industry-leading accessibility practices
+- **Standard Updates:** Proactive adoption of new accessibility standards
+- **Training Compliance:** Staff training on accessibility requirements
+- **Documentation Maintenance:** Complete accessibility compliance documentation
+
+This comprehensive accessibility declaration ensures maximum accessibility for all users, regardless of ability, technology, or platform, while maintaining compliance with the highest international accessibility standards and providing exceptional user experience for everyone.

@@ -1,0 +1,186 @@
+# Security Policy - Middlesex Golf Carts
+# Responsible Vulnerability Disclosure and Security Contact Information
+
+## SECURITY CONTACT INFORMATION
+Contact: info@middlesexgolfcarts.com
+Phone: 1-844-844-6638
+Acknowledgments: https://middlesexgolfcarts.com/security-acknowledgments
+Preferred-Languages: en
+
+## VULNERABILITY DISCLOSURE POLICY
+
+### REPORTING SECURITY ISSUES
+If you discover a security vulnerability, please report it responsibly:
+
+1. **Email:** Send details to info@middlesexgolfcarts.com with "SECURITY" in subject line
+2. **Phone:** Call 1-844-844-6638 and ask for technical security team
+3. **Response Time:** We will acknowledge receipt within 24 hours
+4. **Investigation:** Full investigation completed within 5 business days
+5. **Resolution:** Critical issues resolved within 48 hours, others within 30 days
+
+### RESPONSIBLE DISCLOSURE GUIDELINES
+**DO:**
+- Report vulnerabilities directly to us before public disclosure
+- Provide clear steps to reproduce the issue
+- Allow reasonable time for fixes before disclosure
+- Respect user privacy and data during testing
+
+**DON'T:**
+- Access or modify user data beyond what's necessary to demonstrate the vulnerability
+- Perform actions that could harm service availability
+- Use social engineering against our employees or customers
+- Violate any laws or regulations
+
+## SECURITY SCOPE
+
+### IN SCOPE
+- **Website Security:** middlesexgolfcarts.com and all subdomains
+- **API Security:** All REST endpoints and data interfaces
+- **Database Security:** Customer data protection and access controls
+- **Authentication:** Login systems and session management
+- **Payment Processing:** Financial transaction security
+- **Data Privacy:** Personal information protection mechanisms
+
+### OUT OF SCOPE
+- **Social Engineering:** Targeting employees or customers
+- **Physical Security:** Office or facility security
+- **Third-Party Services:** External integrations beyond our control
+- **DDoS Attacks:** Service availability attacks
+- **Spam/Abuse:** Non-security content issues
+
+## ENCRYPTION AND SECURE COMMUNICATION
+
+### TLS/SSL CONFIGURATION
+- **Protocol:** TLS 1.3 minimum, TLS 1.2 acceptable
+- **Ciphers:** AES-256-GCM, ChaCha20-Poly1305
+- **Key Exchange:** ECDHE with P-256, P-384, or X25519
+- **Signature:** RSA-PSS or ECDSA
+- **Certificate Authority:** Let's Encrypt or commercial CA
+
+### SECURE DATA HANDLING
+- **Encryption at Rest:** AES-256 for sensitive data
+- **Encryption in Transit:** TLS 1.3 for all communications
+- **Key Management:** Secure key rotation and storage
+- **Password Security:** bcrypt hashing with salt
+- **Session Security:** Secure, HttpOnly, SameSite cookies
+
+## SECURITY MEASURES IMPLEMENTED
+
+### APPLICATION SECURITY
+- **Input Validation:** All user inputs sanitized and validated
+- **SQL Injection Prevention:** Parameterized queries and ORM usage
+- **XSS Protection:** Content Security Policy and input encoding
+- **CSRF Protection:** Anti-CSRF tokens and SameSite cookies
+- **Authentication:** Secure session management and password policies
+- **Authorization:** Role-based access control implementation
+
+### INFRASTRUCTURE SECURITY
+- **Database Security:** Neon PostgreSQL with encryption and access controls
+- **Server Security:** Replit platform security with automated updates
+- **Network Security:** HTTPS enforcement and secure headers
+- **Monitoring:** Automated security scanning and anomaly detection
+- **Backup Security:** Encrypted backups with secure retention
+
+### COMPLIANCE AND STANDARDS
+- **PCI DSS:** Payment card industry security standards (if applicable)
+- **GDPR:** European privacy regulation compliance
+- **CCPA:** California Consumer Privacy Act compliance
+- **SOC 2:** Security and availability controls
+- **OWASP:** Top 10 security vulnerabilities addressed
+
+## SECURITY TESTING
+
+### AUTOMATED SCANNING
+- **Dependency Scanning:** Regular vulnerability scans of all dependencies
+- **Static Analysis:** Code security analysis during development
+- **Dynamic Testing:** Runtime security testing and monitoring
+- **Container Scanning:** Security analysis of deployment containers
+- **Infrastructure Scanning:** Cloud security posture management
+
+### MANUAL TESTING
+- **Penetration Testing:** Annual third-party security assessments
+- **Code Reviews:** Security-focused code review process
+- **Architecture Reviews:** Security design pattern validation
+- **Threat Modeling:** Regular security threat assessment
+- **Red Team Exercises:** Simulated attack scenarios
+
+## INCIDENT RESPONSE
+
+### RESPONSE TEAM
+- **Security Lead:** Chief Technology Officer
+- **Business Contact:** General Manager
+- **Technical Contact:** Lead Developer
+- **Legal Contact:** Business Legal Counsel
+- **PR Contact:** Marketing Manager
+
+### RESPONSE PROCESS
+1. **Detection:** Automated monitoring and manual reporting
+2. **Assessment:** Severity classification and impact analysis
+3. **Containment:** Immediate threat containment measures
+4. **Investigation:** Root cause analysis and evidence collection
+5. **Remediation:** Fix implementation and testing
+6. **Communication:** Stakeholder notification and public disclosure
+7. **Recovery:** Service restoration and monitoring
+8. **Lessons Learned:** Post-incident review and improvement
+
+## SECURITY ACKNOWLEDGMENTS
+
+### HALL OF FAME
+We maintain a security researcher acknowledgment page to recognize responsible disclosure contributions. Researchers who follow our disclosure policy will be acknowledged (with permission) on our website.
+
+### RECOGNITION CRITERIA
+- **Valid Security Issue:** Confirmed vulnerability affecting our systems
+- **Responsible Disclosure:** Following our disclosure guidelines
+- **No Harm:** No damage to systems or data during research
+- **First Report:** Being the first to report a specific issue
+
+## SECURITY UPDATES
+
+### UPDATE SCHEDULE
+- **Critical Security Patches:** Immediate deployment (within 24 hours)
+- **High Priority Updates:** Weekly security update cycle
+- **Standard Updates:** Monthly security review and updates
+- **Dependency Updates:** Automated security updates enabled
+- **Platform Updates:** Following Replit security update schedule
+
+### NOTIFICATION PROCESS
+- **Critical Issues:** Email notification to all users
+- **Security Bulletins:** Website security page updates
+- **Status Page:** Real-time status communication
+- **Social Media:** Security update announcements
+- **Direct Communication:** High-value customer notification
+
+## LEGAL CONSIDERATIONS
+
+### SAFE HARBOR
+We will not pursue legal action against security researchers who:
+- Act in good faith and follow responsible disclosure
+- Do not cause harm to our systems or users
+- Do not access or modify user data beyond demonstration needs
+- Do not violate any applicable laws
+
+### LIMITATION OF LIABILITY
+This security policy is provided for information purposes and does not constitute a legal contract or warranty. Security testing should be conducted in accordance with applicable laws and regulations.
+
+## ADDITIONAL RESOURCES
+
+### SECURITY DOCUMENTATION
+- **Privacy Policy:** https://middlesexgolfcarts.com/privacy
+- **Terms of Service:** https://middlesexgolfcarts.com/terms
+- **Cookie Policy:** https://middlesexgolfcarts.com/cookies
+- **Data Protection:** https://middlesexgolfcarts.com/data-protection
+
+### SECURITY TOOLS
+- **Security Headers:** https://securityheaders.com
+- **SSL Testing:** https://ssllabs.com
+- **OWASP Resources:** https://owasp.org
+- **CVE Database:** https://cve.mitre.org
+
+---
+
+**Effective Date:** August 25, 2025
+**Last Updated:** August 25, 2025
+**Next Review:** November 25, 2025
+**Policy Version:** 1.0
+
+For security-related inquiries, please contact us at info@middlesexgolfcarts.com with "SECURITY" in the subject line or call 1-844-844-6638.

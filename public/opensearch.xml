@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/"
+                       xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+  <ShortName>Middlesex Golf Carts</ShortName>
+  <Description>Search Middlesex Golf Carts inventory, services, and information</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <OutputEncoding>UTF-8</OutputEncoding>
+  <Image width="16" height="16" type="image/x-icon">https://middlesexgolfcarts.com/favicon.ico</Image>
+  <Image width="64" height="64" type="image/png">https://middlesexgolfcarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png</Image>
+  <Url type="text/html" template="https://middlesexgolfcarts.com/search?q={searchTerms}"/>
+  <Url type="application/x-suggestions+json" template="https://middlesexgolfcarts.com/api/search/suggestions?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://middlesexgolfcarts.com/opensearch.xml"/>
+  <moz:SearchForm>https://middlesexgolfcarts.com/</moz:SearchForm>
+  <Query role="example" searchTerms="DENAGO golf cart"/>
+  <Developer>Middlesex Golf Carts</Developer>
+  <Contact>info@middlesexgolfcarts.com</Contact>
+  <Tags>golf carts DENAGO EVOLUTION New Jersey Middlesex County</Tags>
+  <LongName>Middlesex Golf Carts - Golf Cart Search</LongName>
+  <Attribution>Search results from Middlesex Golf Carts</Attribution>
+  <SyndicationRight>open</SyndicationRight>
+  <AdultContent>false</AdultContent>
+  <Language>en-us</Language>
+</OpenSearchDescription>

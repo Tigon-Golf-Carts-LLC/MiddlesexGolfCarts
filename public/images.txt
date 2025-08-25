@@ -1,0 +1,199 @@
+# Image Optimization Rules - Middlesex Golf Carts
+# Standardized Image SEO and Optimization Guidelines
+
+## IMAGE SEO OPTIMIZATION STANDARDS
+
+### ALT TEXT REQUIREMENTS
+All images must include descriptive alt text following these guidelines:
+- **Product Images:** "DENAGO EV CITY electric golf cart - 2-passenger compact model"
+- **Dealership Photos:** "Middlesex Golf Carts showroom interior with EVOLUTION vehicles"
+- **Location Images:** "New Brunswick golf course with golf carts in Middlesex County NJ"
+- **Service Images:** "Golf cart battery replacement service at Middlesex Golf Carts"
+- **Lifestyle Images:** "Family enjoying DENAGO golf cart at NJ recreational facility"
+
+### IMAGE NAMING CONVENTIONS
+Standardized file naming for SEO optimization:
+- **Format:** descriptive-keywords-separated-by-hyphens.format
+- **Examples:**
+  - denago-ev-city-electric-golf-cart-middlesex-nj.webp
+  - evolution-d5-maverick-6-passenger-golf-cart.jpg
+  - middlesex-golf-carts-dealership-new-brunswick.png
+  - golf-cart-service-center-middlesex-county.webp
+  - electric-golf-cart-charging-station-nj.jpg
+
+### IMAGE FORMAT OPTIMIZATION
+**Primary Formats:**
+- **WebP:** Preferred format for web delivery (30% smaller than JPEG)
+- **JPEG:** Fallback for compatibility, optimized at 85% quality
+- **PNG:** For logos, icons, and images requiring transparency
+- **SVG:** For scalable graphics and simple illustrations
+
+**Format Selection:**
+- **Product Photos:** WebP with JPEG fallback
+- **Hero Images:** WebP optimized for Core Web Vitals
+- **Logos/Icons:** SVG when possible, PNG for complex designs
+- **Thumbnails:** WebP at smaller file sizes
+
+### IMAGE COMPRESSION GUIDELINES
+**Compression Standards:**
+- **Large Images (1920px+):** 80-85% quality for JPEG, lossless WebP
+- **Medium Images (800-1920px):** 85-90% quality
+- **Thumbnails (400px-):** 75-80% quality
+- **Hero Images:** Balanced between quality and loading speed
+- **Background Images:** Optimized for fast loading without quality loss
+
+**File Size Targets:**
+- **Hero Images:** Maximum 200KB
+- **Product Images:** Maximum 100KB
+- **Thumbnails:** Maximum 25KB
+- **Background Images:** Maximum 150KB
+- **Icons/Logos:** Maximum 10KB
+
+### RESPONSIVE IMAGE SPECIFICATIONS
+**Breakpoint Optimization:**
+- **Mobile (320-768px):** Optimized small images
+- **Tablet (768-1024px):** Medium resolution images
+- **Desktop (1024px+):** High resolution images
+- **Retina Displays:** 2x resolution variants provided
+
+**Responsive Implementation:**
+```html
+<picture>
+  <source media="(min-width: 1024px)" srcset="large-image.webp" type="image/webp">
+  <source media="(min-width: 768px)" srcset="medium-image.webp" type="image/webp">
+  <source media="(max-width: 767px)" srcset="small-image.webp" type="image/webp">
+  <img src="fallback-image.jpg" alt="Descriptive alt text" loading="lazy">
+</picture>
+```
+
+### LAZY LOADING IMPLEMENTATION
+**Loading Strategy:**
+- **Above-the-fold:** Immediate loading for hero images
+- **Below-the-fold:** Lazy loading for performance optimization
+- **Product Gallery:** Progressive loading with placeholders
+- **Background Images:** CSS lazy loading implementation
+
+**Implementation Notes:**
+- Use `loading="lazy"` attribute for images below the fold
+- Implement intersection observer for advanced lazy loading
+- Provide low-quality image placeholders (LQIP)
+- Ensure lazy loading doesn't impact SEO crawling
+
+### IMAGE SITEMAP INTEGRATION
+**Sitemap Inclusion:**
+All images included in comprehensive image sitemap with metadata:
+- **Image URL:** Full path to optimized image
+- **Caption:** Descriptive text for context
+- **Title:** SEO-optimized image title
+- **Geo Location:** Middlesex County, New Jersey where applicable
+- **License:** Usage rights and licensing information
+
+### STRUCTURED DATA FOR IMAGES
+**Schema.org Implementation:**
+- **Product Images:** Product schema with image specifications
+- **Organization Images:** Business logo and facility photos
+- **Local Business:** Location and service images
+- **Vehicle Images:** Automotive schema implementation
+- **Review Images:** Customer testimonial photos
+
+### ACCESSIBILITY COMPLIANCE
+**Visual Accessibility:**
+- **Alt Text:** Comprehensive descriptions for screen readers
+- **Color Contrast:** Sufficient contrast ratios for text overlays
+- **Focus Indicators:** Visible focus states for interactive images
+- **Keyboard Navigation:** Accessible image galleries and carousels
+- **Screen Reader:** Compatible image descriptions and context
+
+### CONTENT DELIVERY NETWORK (CDN)
+**CDN Optimization:**
+- **Global Distribution:** Fast loading worldwide
+- **Cache Headers:** Optimized caching for image assets
+- **Compression:** Additional CDN-level compression
+- **Format Negotiation:** Automatic format selection based on browser support
+- **Bandwidth Optimization:** Adaptive quality based on connection speed
+
+### IMAGE ANALYTICS AND MONITORING
+**Performance Tracking:**
+- **Loading Times:** Monitor image load performance
+- **Format Adoption:** Track WebP usage and fallback rates
+- **User Engagement:** Image interaction and viewing metrics
+- **Core Web Vitals:** Image impact on performance scores
+- **Error Monitoring:** Track failed image loads and broken links
+
+### BRAND CONSISTENCY
+**Visual Standards:**
+- **Color Palette:** Consistent with Middlesex Golf Carts branding (#0e2e55, #ff6100)
+- **Logo Usage:** Proper logo placement and sizing
+- **Photography Style:** Professional, consistent lighting and composition
+- **Vehicle Presentation:** Standardized angles and backgrounds
+- **Facility Photos:** Clean, professional dealership representation
+
+### COPYRIGHT AND LICENSING
+**Image Rights:**
+- **Original Photography:** Full usage rights for business purposes
+- **Stock Images:** Properly licensed with attribution when required
+- **Vehicle Images:** Manufacturer-provided images with usage rights
+- **Customer Photos:** Proper permissions and releases obtained
+- **Third-Party Content:** Licensed or fair use compliance
+
+### TECHNICAL IMPLEMENTATION
+**HTML Best Practices:**
+```html
+<!-- Product Image Example -->
+<img src="denago-ev-city-golf-cart-middlesex-nj.webp"
+     alt="DENAGO EV CITY electric golf cart for sale at Middlesex Golf Carts in New Jersey"
+     title="DENAGO EV CITY - $8,495 at Middlesex Golf Carts"
+     loading="lazy"
+     width="800"
+     height="600"
+     class="product-image">
+```
+
+**CSS Optimization:**
+```css
+/* Image optimization styles */
+.product-image {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.hero-image {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  will-change: transform;
+}
+```
+
+### MOBILE OPTIMIZATION
+**Mobile-Specific Considerations:**
+- **Touch-Friendly:** Appropriate sizing for touch interaction
+- **Bandwidth Conscious:** Smaller file sizes for mobile networks
+- **Viewport Optimization:** Images sized appropriately for mobile screens
+- **Gesture Support:** Pinch-to-zoom and swipe functionality
+- **Performance Priority:** Fast loading on slower mobile connections
+
+### CONVERSION OPTIMIZATION
+**Sales-Focused Image Strategy:**
+- **Product Galleries:** Multiple angles and detail shots
+- **Lifestyle Context:** Vehicles in use scenarios
+- **Feature Highlights:** Close-ups of key features and benefits
+- **Social Proof:** Customer testimonials with photos
+- **Call-to-Action Integration:** Images supporting sales funnel
+
+### QUALITY ASSURANCE CHECKLIST
+**Pre-Publication Verification:**
+- [ ] Alt text present and descriptive
+- [ ] Appropriate file format and compression
+- [ ] Responsive sizing implemented
+- [ ] Lazy loading configured
+- [ ] SEO-optimized filename
+- [ ] Brand consistency maintained
+- [ ] Performance impact assessed
+- [ ] Accessibility compliance verified
+- [ ] Copyright/licensing confirmed
+- [ ] Technical implementation tested
+
+This image optimization framework ensures maximum SEO benefit, exceptional user experience, and optimal performance across all devices and platforms.
