@@ -61,10 +61,12 @@ export default function ShowroomPage() {
   return (
     <>
       <SEOHead 
-        title="Waretown Golf Cart Showroom | Ocean County Golf Cart Locations NJ"
-        description="Visit our Waretown Golf Cart showroom locations serving Ocean County, NJ. Waretown headquarters and partner locations with complete DENAGO and EVOLUTION golf cart lineup."
-        keywords="golf cart showroom Ocean County, Waretown Golf Carts New Jersey, golf cart dealership Waretown, golf cart sales Ocean County NJ, DENAGO EVOLUTION showroom"
-        canonicalUrl="https://WaretownGolfCarts.com/showroom"
+        h1Text="Waretown Golf Cart Showroom"
+        title="Middlesex Golf Cart Showroom | Middlesex County Golf Cart Locations NJ"
+        description="Visit our Middlesex Golf Cart showroom locations serving Middlesex County, NJ with headquarters and partner locations featuring complete DENAGO and EVOLUTION lineup. Call 1-844-844-6638."
+        keywords="golf cart showroom Middlesex County, Middlesex Golf Carts New Jersey, golf cart dealership New Jersey, golf cart sales Middlesex County NJ, DENAGO EVOLUTION showroom"
+        canonicalUrl="https://middlesexgolfcarts.com/showroom"
+        heroImage="/attached_assets/ChatGPT Image Aug 25, 2025, 10_57_02 AM_1756144681585.png"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
@@ -73,10 +75,10 @@ export default function ShowroomPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/ChatGPT Image Aug 25, 2025, 10_57_02 AM_1756144681585.png')"}}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            Waretown Golf Cart Showroom
+            Middlesex Golf Cart Showroom
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Visit our Waretown Golf Cart headquarters and partner locations serving Ocean County, New Jersey. 
+            Visit our Middlesex Golf Cart headquarters and partner locations serving Middlesex County, New Jersey. 
             Experience our full lineup of DENAGO and EVOLUTION electric vehicles in person or online.
           </p>
           <div className="flex justify-center">
@@ -93,7 +95,7 @@ export default function ShowroomPage() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4 text-theme-primary">Our Locations</h2>
-            <p className="text-xl text-gray-600">Waretown headquarters and partner locations serving Ocean County and all of New Jersey</p>
+            <p className="text-xl text-gray-600">Middlesex County headquarters and partner locations serving Middlesex County and all of New Jersey</p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-4 gap-8">
@@ -265,7 +267,7 @@ export default function ShowroomPage() {
             Ready to Visit Our Showroom?
           </h2>
           <p className="text-xl mb-8">
-            Visit our showroom locations in Atlantic County or shop online to see our full inventory of DENAGO and EVOLUTION golf carts.
+            Visit our showroom locations in Middlesex County or shop online to see our full inventory of DENAGO and EVOLUTION golf carts.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
