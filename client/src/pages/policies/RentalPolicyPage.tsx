@@ -4,9 +4,11 @@ export default function RentalPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Rental Policy | Atlantic County Golf Carts"
-        description="Complete golf cart rental policy for Waretown Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for New Jersey golf cart rentals."
-        keywords="rental policy, golf cart rental, Waretown rentals, New Jersey golf cart rental policy"
+        h1Text="Golf Cart Rental Policy"
+        title="Rental Policy | Middlesex Golf Carts"
+        description="Complete golf cart rental policy for Middlesex Golf Carts serving Middlesex County, NJ. Learn about rental requirements, responsibilities, insurance, and rental terms. Call 1-844-844-6638."
+        keywords="rental policy, golf cart rental, Middlesex County rentals, New Jersey golf cart rental policy, Middlesex Golf Carts"
+        canonicalUrl="https://middlesexgolfcarts.com/policies/rental-policy"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">

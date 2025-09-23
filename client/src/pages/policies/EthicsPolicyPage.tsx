@@ -4,9 +4,11 @@ export default function EthicsPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Ethics Policy | Waretown Golf Carts"
-        description="Learn about Waretown Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in New Jersey."
-        keywords="ethics policy, business ethics, Waretown golf carts, code of conduct New Jersey"
+        h1Text="Code of Ethics & Business Conduct"
+        title="Ethics Policy | Middlesex Golf Carts"
+        description="Learn about Middlesex Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in Middlesex County, New Jersey. Call 1-844-844-6638."
+        keywords="ethics policy, business ethics, Middlesex golf carts, code of conduct New Jersey, Middlesex County NJ"
+        canonicalUrl="https://middlesexgolfcarts.com/policies/ethics-policy"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,9 +22,9 @@ export default function EthicsPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Ethical Foundation</h2>
               <p className="mb-6">
-                Waretown Golf Carts operates with the highest standards of integrity, honesty, 
+                Middlesex Golf Carts operates with the highest standards of integrity, honesty, 
                 and ethical behavior. Our commitment to ethical business practices guides every 
-                interaction with customers, employees, suppliers, and the New Jersey communities we serve.
+                interaction with customers, employees, suppliers, and the Middlesex County, New Jersey communities we serve.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Core Ethical Principles</h2>

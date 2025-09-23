@@ -4,9 +4,11 @@ export function PrivacyPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Privacy Policy | Waretown Golf Carts"
-        description="Privacy Policy for Waretown Golf Carts. Learn how we collect, use, and protect your personal information when you visit our website or purchase golf carts."
-        keywords="privacy policy, data protection, personal information, Waretown Golf Carts"
+        h1Text="Privacy Policy"
+        title="Privacy Policy | Middlesex Golf Carts"
+        description="Privacy Policy for Middlesex Golf Carts serving Middlesex County, NJ. Learn how we collect, use, and protect your personal information when you visit our website. Call 1-844-844-6638."
+        keywords="privacy policy, data protection, personal information, Middlesex Golf Carts, Middlesex County NJ"
+        canonicalUrl="https://middlesexgolfcarts.com/privacy-policy"
       />
       <div className="min-h-screen bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -19,7 +21,7 @@ export function PrivacyPolicyPage() {
               </p>
               
               <p className="mb-6">
-                At Waretown Golf Carts, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website WaretownGolfCarts.com or engage with our services.
+                At Middlesex Golf Carts, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website MiddlesexGolfCarts.com or engage with our services.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Information We Collect</h2>

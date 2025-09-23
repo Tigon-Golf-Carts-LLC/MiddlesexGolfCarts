@@ -4,9 +4,11 @@ export default function StoragePolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Storage Policy | Atlantic County Golf Carts"
-        description="Learn about golf cart storage services and policies at Atlantic County Golf Carts. Seasonal storage, maintenance, and security information for New Jersey customers."
-        keywords="golf cart storage, storage policy, Atlantic County storage, New Jersey golf cart storage"
+        h1Text="Golf Cart Storage Policy"
+        title="Storage Policy | Middlesex Golf Carts"
+        description="Learn about golf cart storage services and policies at Middlesex Golf Carts serving Middlesex County, NJ. Seasonal storage, maintenance, and security information. Call 1-844-844-6638."
+        keywords="golf cart storage, storage policy, Middlesex County storage, New Jersey golf cart storage, Middlesex Golf Carts"
+        canonicalUrl="https://middlesexgolfcarts.com/policies/storage-policy"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,8 +22,8 @@ export default function StoragePolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Storage Services Overview</h2>
               <p className="mb-6">
-                Atlantic County Golf Carts provides secure, climate-controlled storage services for golf carts 
-                at our New Jersey facilities. Our storage policy ensures the protection and maintenance 
+                Middlesex Golf Carts provides secure, climate-controlled storage services for golf carts 
+                at our Middlesex County, New Jersey facilities. Our storage policy ensures the protection and maintenance 
                 of your investment during storage periods.
               </p>
 

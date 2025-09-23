@@ -4,9 +4,11 @@ export default function DiversityPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Diversity Policy | Waretown Golf Carts"
-        description="Learn about Waretown Golf Carts' commitment to diversity, equity, and inclusion in our New Jersey workplace and customer service practices."
-        keywords="diversity policy, equity inclusion, Waretown golf carts, workplace diversity New Jersey"
+        h1Text="Diversity, Equity & Inclusion Policy"
+        title="Diversity Policy | Middlesex Golf Carts"
+        description="Learn about Middlesex Golf Carts' commitment to diversity, equity, and inclusion in our Middlesex County, New Jersey workplace and customer service practices. Call 1-844-844-6638."
+        keywords="diversity policy, equity inclusion, Middlesex golf carts, workplace diversity New Jersey, Middlesex County NJ"
+        canonicalUrl="https://middlesexgolfcarts.com/policies/diversity-policy"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,10 +22,10 @@ export default function DiversityPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Commitment to Diversity</h2>
               <p className="mb-6">
-                Waretown Golf Carts is committed to fostering a diverse, equitable, and inclusive 
+                Middlesex Golf Carts is committed to fostering a diverse, equitable, and inclusive 
                 environment for all employees, customers, and business partners. We believe that 
                 diversity strengthens our organization and enhances our ability to serve the 
-                New Jersey community effectively.
+                Middlesex County, New Jersey community effectively.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Core Values and Principles</h2>
@@ -46,7 +48,7 @@ export default function DiversityPolicyPage() {
               </ul>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Protected Characteristics</h2>
-              <p className="mb-4">Waretown Golf Carts prohibits discrimination based on:</p>
+              <p className="mb-4">Middlesex Golf Carts prohibits discrimination based on:</p>
               <ul className="list-disc pl-6 mb-6">
                 <li>Race, color, and ethnicity</li>
                 <li>National origin and ancestry</li>

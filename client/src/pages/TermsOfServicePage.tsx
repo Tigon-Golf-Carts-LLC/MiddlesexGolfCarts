@@ -4,9 +4,11 @@ export function TermsOfServicePage() {
   return (
     <>
       <SEOHead 
-        title="Terms of Service | Waretown Golf Carts"
-        description="Terms of Service for Waretown Golf Carts. Review our terms and conditions for purchasing golf carts, rental services, and using our website."
-        keywords="terms of service, terms and conditions, golf cart purchase, rental agreement, Waretown Golf Carts"
+        h1Text="Terms of Service"
+        title="Terms of Service | Middlesex Golf Carts"
+        description="Terms of Service for Middlesex Golf Carts serving Middlesex County, NJ. Review our terms and conditions for purchasing golf carts, rental services, and website use. Call 1-844-844-6638."
+        keywords="terms of service, terms and conditions, golf cart purchase, rental agreement, Middlesex Golf Carts, Middlesex County NJ"
+        canonicalUrl="https://middlesexgolfcarts.com/terms-of-service"
       />
       <div className="min-h-screen bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -19,7 +21,7 @@ export function TermsOfServicePage() {
               </p>
               
               <p className="mb-6">
-                Welcome to Waretown Golf Carts. These Terms of Service ("Terms") govern your use of our website WaretownGolfCarts.com and your relationship with us regarding the purchase, rental, and servicing of golf carts. By accessing our website or engaging our services, you agree to be bound by these Terms.
+                Welcome to Middlesex Golf Carts. These Terms of Service ("Terms") govern your use of our website MiddlesexGolfCarts.com and your relationship with us regarding the purchase, rental, and servicing of golf carts. By accessing our website or engaging our services, you agree to be bound by these Terms.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Acceptance of Terms</h2>
@@ -28,13 +30,13 @@ export function TermsOfServicePage() {
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">About Our Services</h2>
-              <p className="mb-4">Waretown Golf Carts provides:</p>
+              <p className="mb-4">Middlesex Golf Carts provides:</p>
               <ul className="list-disc pl-6 mb-6">
                 <li>New and used golf cart sales</li>
                 <li>Golf cart rentals for various durations</li>
                 <li>Maintenance and repair services</li>
                 <li>Parts and accessories</li>
-                <li>Delivery and pickup services throughout Ocean County, New Jersey</li>
+                <li>Delivery and pickup services throughout Middlesex County, New Jersey</li>
               </ul>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Website Use and Restrictions</h2>

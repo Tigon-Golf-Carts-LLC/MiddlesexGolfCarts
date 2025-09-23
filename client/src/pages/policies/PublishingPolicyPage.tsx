@@ -4,9 +4,11 @@ export default function PublishingPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Publishing Policy | Atlantic County Golf Carts"
-        description="Learn about Waretown Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our New Jersey website."
-        keywords="publishing policy, content policy, Waretown golf carts, editorial guidelines"
+        h1Text="Publishing Policy"
+        title="Publishing Policy | Middlesex Golf Carts"
+        description="Learn about Middlesex Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our Middlesex County, New Jersey website. Call 1-844-844-6638."
+        keywords="publishing policy, content policy, Middlesex golf carts, editorial guidelines, Middlesex County NJ"
+        canonicalUrl="https://middlesexgolfcarts.com/policies/publishing-policy"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,7 +22,7 @@ export default function PublishingPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Content Publishing Standards</h2>
               <p className="mb-6">
-                Waretown Golf Carts maintains high standards for all content published on our website, 
+                Middlesex Golf Carts maintains high standards for all content published on our website, 
                 social media channels, and marketing materials. This policy ensures accuracy, professionalism, 
                 and compliance with New Jersey business regulations.
               </p>

@@ -4,9 +4,11 @@ export default function FeedbackPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Feedback Policy | Atlantic County Golf Carts"
-        description="Learn how to provide feedback to Waretown Golf Carts. Our commitment to customer feedback, review process, and continuous improvement in New Jersey."
-        keywords="feedback policy, customer feedback, Waretown golf carts, customer service policy"
+        h1Text="Customer Feedback Policy"
+        title="Feedback Policy | Middlesex Golf Carts"
+        description="Learn how to provide feedback to Middlesex Golf Carts serving Middlesex County, NJ. Our commitment to customer feedback, review process, and continuous improvement. Call 1-844-844-6638."
+        keywords="feedback policy, customer feedback, Middlesex golf carts, customer service policy, Middlesex County NJ"
+        canonicalUrl="https://middlesexgolfcarts.com/policies/feedback-policy"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,9 +22,9 @@ export default function FeedbackPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Commitment to Customer Feedback</h2>
               <p className="mb-6">
-                At Waretown Golf Carts, we value every customer's voice. Your feedback drives our 
+                At Middlesex Golf Carts, we value every customer's voice. Your feedback drives our 
                 continuous improvement efforts and helps us provide exceptional service throughout 
-                New Jersey. This policy outlines how we collect, process, and act on customer feedback.
+                Middlesex County, New Jersey. This policy outlines how we collect, process, and act on customer feedback.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Types of Feedback We Welcome</h2>

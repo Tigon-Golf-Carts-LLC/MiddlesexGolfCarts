@@ -4,9 +4,11 @@ export default function ReturnPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Return Policy | Atlantic County Golf Carts"
-        description="Learn about Atlantic County Golf Carts return policy for golf cart purchases, accessories, and parts. Understand return conditions, timelines, and procedures."
-        keywords="return policy, golf cart returns, Atlantic County golf carts, refund policy New Jersey"
+        h1Text="Return Policy"
+        title="Return Policy | Middlesex Golf Carts"
+        description="Learn about Middlesex Golf Carts return policy for golf cart purchases, accessories, and parts serving Middlesex County, NJ. Understand return conditions and procedures. Call 1-844-844-6638."
+        keywords="return policy, golf cart returns, Middlesex golf carts, refund policy New Jersey, Middlesex County NJ"
+        canonicalUrl="https://middlesexgolfcarts.com/policies/return-policy"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,9 +22,9 @@ export default function ReturnPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">General Return Policy</h2>
               <p className="mb-6">
-                At Atlantic County Golf Carts, we strive for complete customer satisfaction. This return policy 
+                At Middlesex Golf Carts, we strive for complete customer satisfaction. This return policy 
                 outlines the conditions and procedures for returns on golf carts, parts, and accessories 
-                purchased from our New Jersey locations.
+                purchased from our Middlesex County, New Jersey locations.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Golf Cart Returns</h2>
@@ -68,7 +70,7 @@ export default function ReturnPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Authorization Required</h3>
               <p className="mb-4">All returns must be pre-authorized. To initiate a return:</p>
               <ul className="list-disc pl-6 mb-6">
-                <li>Contact us at info@AtlanticCountyGolfCarts.com or 1-844-844-6638</li>
+                <li>Contact us at info@MiddlesexGolfCarts.com or 1-844-844-6638</li>
                 <li>Provide order number and reason for return</li>
                 <li>Receive return authorization number (RMA)</li>
                 <li>Include RMA number with returned item</li>
