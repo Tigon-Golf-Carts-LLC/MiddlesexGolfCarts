@@ -9,10 +9,10 @@ export default function EvolutionD5Ranger22Page() {
       series="D5 RANGER"
       price="$7,695"
       image={evolutionD5Ranger22Image}
-      seoTitle="EVOLUTION D5 Ranger 2+2 - Utility 4-Passenger Golf Cart | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION D5 Ranger 2+2 electric golf cart in Waretown, NJ. Utility-focused 4-passenger seating with 2+2 configuration and work capabilities."
-      seoKeywords="EVOLUTION D5 Ranger 2+2, utility golf cart, 4-passenger, Waretown, New Jersey, work vehicle"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-d5-ranger-22"
+      seoTitle="EVOLUTION D5 Ranger 2+2 - Utility 4-Passenger Golf Cart | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION D5 Ranger 2+2 electric golf cart in Middlesex County, NJ. Utility-focused 4-passenger seating with 2+2 configuration and work capabilities."
+      seoKeywords="EVOLUTION D5 Ranger 2+2, utility golf cart, 4-passenger, Middlesex County, New Jersey, work vehicle"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-d5-ranger-22"
       seats="4"
       range="30 miles"
       topSpeed="20 mph"
@@ -27,7 +27,7 @@ export default function EvolutionD5Ranger22Page() {
         "Reliable Performance",
         "Value Pricing"
       ]}
-      description="Utility-focused 4-passenger vehicle with 2+2 seating configuration and work capabilities. The EVOLUTION D5 Ranger 2+2 combines passenger comfort with utility functionality for Ocean County work applications."
+      description="Utility-focused 4-passenger vehicle with 2+2 seating configuration and work capabilities. The EVOLUTION D5 Ranger 2+2 combines passenger comfort with utility functionality for Middlesex County work applications."
       tigoUrl="https://tigongolfcarts.com/evolution/d5-ranger/2-plus-2/"
     />
   );

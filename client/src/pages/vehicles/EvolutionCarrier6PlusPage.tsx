@@ -9,10 +9,10 @@ export default function EvolutionCarrier6PlusPage() {
       series="CARRIER"
       price="$9,595"
       image={evolutionCarrier6PlusImage}
-      seoTitle="EVOLUTION CARRIER 6 PLUS - Utility Golf Cart | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION CARRIER 6 PLUS electric golf cart in Waretown, NJ. 6-passenger utility vehicle with enhanced cargo capacity and work features."
-      seoKeywords="EVOLUTION CARRIER 6 PLUS, utility golf cart, 6-passenger, cargo capacity, Waretown, New Jersey"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-carrier-6-plus"
+      seoTitle="EVOLUTION CARRIER 6 PLUS - Utility Golf Cart | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION CARRIER 6 PLUS electric golf cart in Middlesex County, NJ. 6-passenger utility vehicle with enhanced cargo capacity and work features."
+      seoKeywords="EVOLUTION CARRIER 6 PLUS, utility golf cart, 6-passenger, cargo capacity, Middlesex County, New Jersey"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-carrier-6-plus"
       seats="6"
       range="38 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function EvolutionCarrier6PlusPage() {
         "Commercial Grade",
         "Reliable Power"
       ]}
-      description="6-passenger utility vehicle with enhanced cargo capacity and work features. The EVOLUTION CARRIER 6 PLUS is designed for both passenger transport and utility work in Atlantic County communities."
+      description="6-passenger utility vehicle with enhanced cargo capacity and work features. The EVOLUTION CARRIER 6 PLUS is designed for both passenger transport and utility work in Middlesex County communities."
       tigoUrl="https://tigongolfcarts.com/evolution/carrier/6-plus/"
     />
   );

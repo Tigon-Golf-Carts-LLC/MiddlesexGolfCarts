@@ -9,10 +9,10 @@ export default function EvolutionD5Maverick6Page() {
       series="D5 MAVERICK"
       price="$10,995"
       image={evolutionD5Maverick6Image}
-      seoTitle="EVOLUTION D5 Maverick 6 - Large Group Athletic Golf Cart | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION D5 Maverick 6 electric golf cart in Waretown, NJ. Large group seating with athletic performance and spacious design."
-      seoKeywords="EVOLUTION D5 Maverick 6, large group golf cart, athletic performance, Waretown, New Jersey, spacious"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-d5-maverick-6"
+      seoTitle="EVOLUTION D5 Maverick 6 - Large Group Athletic Golf Cart | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION D5 Maverick 6 electric golf cart in Middlesex County, NJ. Large group seating with athletic performance and spacious design."
+      seoKeywords="EVOLUTION D5 Maverick 6, large group golf cart, athletic performance, Middlesex County, New Jersey, spacious"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-d5-maverick-6"
       seats="6"
       range="30 miles"
       topSpeed="22 mph"
@@ -27,7 +27,7 @@ export default function EvolutionD5Maverick6Page() {
         "Sporty Styling",
         "Value Pricing"
       ]}
-      description="Large group transportation with athletic performance and spacious design. The EVOLUTION D5 Maverick 6 provides comfortable seating for six with sporty styling for Ocean County group activities."
+      description="Large group transportation with athletic performance and spacious design. The EVOLUTION D5 Maverick 6 provides comfortable seating for six with sporty styling for Middlesex County group activities."
       tigoUrl="https://tigongolfcarts.com/evolution/d5-maverick/6/"
     />
   );

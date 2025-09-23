@@ -9,10 +9,10 @@ export default function EvolutionForester6PlusPage() {
       series="FORESTER"
       price="$9,995"
       image={evolutionForester6PlusImage}
-      seoTitle="EVOLUTION Forester 6 Plus - Large Group Adventure Golf Cart | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION Forester 6 Plus electric golf cart in Waretown, NJ. Large group adventure vehicle with 6-passenger seating and enhanced outdoor capabilities."
-      seoKeywords="EVOLUTION Forester 6 Plus, large group adventure golf cart, 6-passenger, Waretown, New Jersey, outdoor"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-forester-6-plus"
+      seoTitle="EVOLUTION Forester 6 Plus - Large Group Adventure Golf Cart | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION Forester 6 Plus electric golf cart in Middlesex County, NJ. Large group adventure vehicle with 6-passenger seating and enhanced outdoor capabilities."
+      seoKeywords="EVOLUTION Forester 6 Plus, large group adventure golf cart, 6-passenger, Middlesex County, New Jersey, outdoor"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-forester-6-plus"
       seats="6"
       range="25 miles"
       topSpeed="18 mph"
@@ -27,7 +27,7 @@ export default function EvolutionForester6PlusPage() {
         "Nature Access",
         "Adventure Group Package"
       ]}
-      description="Large group adventure vehicle with 6-passenger seating and enhanced outdoor capabilities. The EVOLUTION Forester 6 Plus enables group exploration and nature access for Ocean County's outdoor enthusiasts."
+      description="Large group adventure vehicle with 6-passenger seating and enhanced outdoor capabilities. The EVOLUTION Forester 6 Plus enables group exploration and nature access for Middlesex County's outdoor enthusiasts."
       tigoUrl="https://tigongolfcarts.com/evolution/forester/6-plus/"
     />
   );

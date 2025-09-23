@@ -9,10 +9,10 @@ export default function EvolutionClassic2ProPage() {
       series="CLASSIC"
       price="$6,995"
       image={evolutionClassic2ProImage}
-      seoTitle="EVOLUTION Classic 2 Pro - Professional 2-Passenger Golf Cart | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION Classic 2 Pro electric golf cart in Waretown, NJ. Professional-grade 2-passenger vehicle with enhanced features and performance."
-      seoKeywords="EVOLUTION Classic 2 Pro, professional golf cart, 2-passenger, Waretown, New Jersey, enhanced"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-classic-2-pro"
+      seoTitle="EVOLUTION Classic 2 Pro - Professional 2-Passenger Golf Cart | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION Classic 2 Pro electric golf cart in Middlesex County, NJ. Professional-grade 2-passenger vehicle with enhanced features and performance."
+      seoKeywords="EVOLUTION Classic 2 Pro, professional golf cart, 2-passenger, Middlesex County, New Jersey, enhanced"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-classic-2-pro"
       seats="2"
       range="25 miles"
       topSpeed="18 mph"
@@ -27,7 +27,7 @@ export default function EvolutionClassic2ProPage() {
         "Extended Warranty",
         "Quality Construction"
       ]}
-      description="Professional-grade upgrade with enhanced features and performance. The EVOLUTION Classic 2 Pro delivers superior quality and reliability for discerning Ocean County customers."
+      description="Professional-grade upgrade with enhanced features and performance. The EVOLUTION Classic 2 Pro delivers superior quality and reliability for discerning Middlesex County customers."
       tigoUrl="https://tigongolfcarts.com/evolution/classic/2-pro/"
     />
   );

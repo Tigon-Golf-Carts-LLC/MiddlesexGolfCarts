@@ -9,10 +9,10 @@ export default function EvolutionTurfman800Page() {
       series="TURFMAN"
       price="$9,995"
       image={evolutionTurfman800Image}
-      seoTitle="EVOLUTION Turfman 800 - Heavy-Duty Utility Work Vehicle | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION Turfman 800 electric utility vehicle in Waretown, NJ. Heavy-duty work vehicle for demanding turf management and utility applications."
-      seoKeywords="EVOLUTION Turfman 800, heavy-duty utility vehicle, turf management, Waretown, New Jersey, work vehicle"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-turfman-800"
+      seoTitle="EVOLUTION Turfman 800 - Heavy-Duty Utility Work Vehicle | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION Turfman 800 electric utility vehicle in Middlesex County, NJ. Heavy-duty work vehicle for demanding turf management and utility applications."
+      seoKeywords="EVOLUTION Turfman 800, heavy-duty utility vehicle, turf management, Middlesex County, New Jersey, work vehicle"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-turfman-800"
       seats="2"
       range="30 miles"
       topSpeed="20 mph"
@@ -27,7 +27,7 @@ export default function EvolutionTurfman800Page() {
         "Extended Range",
         "Work Performance"
       ]}
-      description="Heavy-duty work vehicle for demanding turf management and utility applications. The EVOLUTION Turfman 800 delivers professional-grade performance with 4x4 capabilities for Ocean County's challenging work environments."
+      description="Heavy-duty work vehicle for demanding turf management and utility applications. The EVOLUTION Turfman 800 delivers professional-grade performance with 4x4 capabilities for Middlesex County's challenging work environments."
       tigoUrl="https://tigongolfcarts.com/evolution/turfman/800/"
     />
   );

@@ -9,10 +9,10 @@ export default function DenagoEvRoverXl6Page() {
       series="EV ROVER"
       price="$11,995"
       image={denagoEvRoverXL6Image}
-      seoTitle="DENAGO EV ROVER XL6 - Extended 6-Seat Golf Cart | Waretown Golf Carts"
-      seoDescription="Experience the DENAGO EV ROVER XL6 electric golf cart in Waretown, NJ. Extended 6-seat configuration with premium materials and enhanced comfort."
-      seoKeywords="DENAGO EV ROVER XL6, extended 6-seat, premium golf cart, Waretown, New Jersey"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/denago-ev-rover-xl6"
+      seoTitle="DENAGO EV ROVER XL6 - Extended 6-Seat Golf Cart | Middlesex Golf Carts"
+      seoDescription="Experience the DENAGO EV ROVER XL6 electric golf cart in Middlesex County, NJ. Extended 6-seat configuration with premium materials and enhanced comfort."
+      seoKeywords="DENAGO EV ROVER XL6, extended 6-seat, premium golf cart, Middlesex County, New Jersey"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/denago-ev-rover-xl6"
       seats="6"
       range="50 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function DenagoEvRoverXl6Page() {
         "Superior Build Quality",
         "Modern Design"
       ]}
-      description="Extended 6-seat configuration with premium materials and enhanced comfort features. The DENAGO EV ROVER XL6 represents the pinnacle of family electric vehicle luxury in Atlantic County."
+      description="Extended 6-seat configuration with premium materials and enhanced comfort features. The DENAGO EV ROVER XL6 represents the pinnacle of family electric vehicle luxury in Middlesex County."
       tigoUrl="https://tigongolfcarts.com/denago-ev/rover-xl6/"
     />
   );

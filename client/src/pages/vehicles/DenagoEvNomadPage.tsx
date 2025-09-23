@@ -9,10 +9,10 @@ export default function DenagoEvNomadPage() {
       series="EV NOMAD"
       price="$8,495"
       image={denagoEvNomadImage}
-      seoTitle="DENAGO EV NOMAD - Adventure Electric Golf Cart | Waretown Golf Carts"
-      seoDescription="Explore with the DENAGO EV NOMAD electric golf cart in Waretown, NJ. Adventure-ready vehicles built for exploration and off-road adventures."
-      seoKeywords="DENAGO EV NOMAD, adventure golf cart, off-road electric vehicle, Waretown, New Jersey, all-terrain"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/denago-ev-nomad"
+      seoTitle="DENAGO EV NOMAD - Adventure Electric Golf Cart | Middlesex Golf Carts"
+      seoDescription="Explore with the DENAGO EV NOMAD electric golf cart in Middlesex County, NJ. Adventure-ready vehicles built for exploration and off-road adventures."
+      seoKeywords="DENAGO EV NOMAD, adventure golf cart, off-road electric vehicle, Middlesex County, New Jersey, all-terrain"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/denago-ev-nomad"
       seats="4"
       range="45 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function DenagoEvNomadPage() {
         "Durable Frame",
         "Weather Protection"
       ]}
-      description="Adventure-ready vehicles built for exploration and off-road adventures. The DENAGO EV NOMAD combines rugged durability with electric efficiency for Atlantic County's diverse terrain."
+      description="Adventure-ready vehicles built for exploration and off-road adventures. The DENAGO EV NOMAD combines rugged durability with electric efficiency for Middlesex County's diverse terrain."
       tigoUrl="https://tigongolfcarts.com/denago-ev/nomad/"
     />
   );

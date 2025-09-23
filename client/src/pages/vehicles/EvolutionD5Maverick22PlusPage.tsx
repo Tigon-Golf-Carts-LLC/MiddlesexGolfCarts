@@ -9,10 +9,10 @@ export default function EvolutionD5Maverick22PlusPage() {
       series="D5 MAVERICK"
       price="$8,995"
       image={evolutionD5Maverick22PlusImage}
-      seoTitle="EVOLUTION D5 Maverick 2+2 Plus - Enhanced 4-Passenger Golf Cart | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION D5 Maverick 2+2 Plus electric golf cart in Waretown, NJ. Enhanced 4-passenger seating with premium features and superior performance."
-      seoKeywords="EVOLUTION D5 Maverick 2+2 Plus, enhanced golf cart, 4-passenger, Waretown, New Jersey, premium"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-d5-maverick-22-plus"
+      seoTitle="EVOLUTION D5 Maverick 2+2 Plus - Enhanced 4-Passenger Golf Cart | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION D5 Maverick 2+2 Plus electric golf cart in Middlesex County, NJ. Enhanced 4-passenger seating with premium features and superior performance."
+      seoKeywords="EVOLUTION D5 Maverick 2+2 Plus, enhanced golf cart, 4-passenger, Middlesex County, New Jersey, premium"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-d5-maverick-22-plus"
       seats="4"
       range="35 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function EvolutionD5Maverick22PlusPage() {
         "Sporty Styling",
         "Extended Range"
       ]}
-      description="Enhanced 4-passenger vehicle with premium features and superior performance. The EVOLUTION D5 Maverick 2+2 Plus delivers enhanced comfort and advanced features for Ocean County families."
+      description="Enhanced 4-passenger vehicle with premium features and superior performance. The EVOLUTION D5 Maverick 2+2 Plus delivers enhanced comfort and advanced features for Middlesex County families."
       tigoUrl="https://tigongolfcarts.com/evolution/d5-maverick/2-plus-2-plus/"
     />
   );

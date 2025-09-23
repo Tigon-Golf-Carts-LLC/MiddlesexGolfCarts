@@ -9,10 +9,10 @@ export default function EvolutionTurfman1000Page() {
       series="TURFMAN"
       price="$9,995"
       image={evolutionTurfman1000Image}
-      seoTitle="EVOLUTION Turfman 1000 - Commercial Grade Utility Vehicle | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION Turfman 1000 electric utility vehicle in Waretown, NJ. Commercial-grade work vehicle for professional turf management and utility operations."
-      seoKeywords="EVOLUTION Turfman 1000, commercial grade utility vehicle, professional turf management, Waretown, New Jersey, commercial"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-turfman-1000"
+      seoTitle="EVOLUTION Turfman 1000 - Commercial Grade Utility Vehicle | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION Turfman 1000 electric utility vehicle in Middlesex County, NJ. Commercial-grade work vehicle for professional turf management and utility operations."
+      seoKeywords="EVOLUTION Turfman 1000, commercial grade utility vehicle, professional turf management, Middlesex County, New Jersey, commercial"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-turfman-1000"
       seats="2"
       range="35 miles"
       topSpeed="20 mph"
@@ -27,7 +27,7 @@ export default function EvolutionTurfman1000Page() {
         "Professional Grade",
         "Commercial Ready"
       ]}
-      description="Commercial-grade work vehicle for professional turf management and utility operations. The EVOLUTION Turfman 1000 represents maximum capability and professional performance for Ocean County's commercial applications."
+      description="Commercial-grade work vehicle for professional turf management and utility operations. The EVOLUTION Turfman 1000 represents maximum capability and professional performance for Middlesex County's commercial applications."
       tigoUrl="https://tigongolfcarts.com/evolution/turfman/1000/"
     />
   );

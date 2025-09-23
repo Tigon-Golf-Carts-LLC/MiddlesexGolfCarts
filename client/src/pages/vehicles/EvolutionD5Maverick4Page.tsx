@@ -9,10 +9,10 @@ export default function EvolutionD5Maverick4Page() {
       series="D5 MAVERICK"
       price="$8,995"
       image={evolutionD5Maverick4Image}
-      seoTitle="EVOLUTION D5 Maverick 4 - Athletic Performance Golf Cart | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION D5 Maverick 4 electric golf cart in Waretown, NJ. Athletic performance with 4-passenger seating and dynamic capabilities."
-      seoKeywords="EVOLUTION D5 Maverick 4, athletic golf cart, 4-passenger, Waretown, New Jersey, performance"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-d5-maverick-4"
+      seoTitle="EVOLUTION D5 Maverick 4 - Athletic Performance Golf Cart | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION D5 Maverick 4 electric golf cart in Middlesex County, NJ. Athletic performance with 4-passenger seating and dynamic capabilities."
+      seoKeywords="EVOLUTION D5 Maverick 4, athletic golf cart, 4-passenger, Middlesex County, New Jersey, performance"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-d5-maverick-4"
       seats="4"
       range="30 miles"
       topSpeed="22 mph"
@@ -27,7 +27,7 @@ export default function EvolutionD5Maverick4Page() {
         "Performance Tuned",
         "Competitive Pricing"
       ]}
-      description="Athletic performance vehicle with 4-passenger seating and dynamic capabilities. The EVOLUTION D5 Maverick 4 delivers sporty performance and enhanced handling for Ocean County's active lifestyle."
+      description="Athletic performance vehicle with 4-passenger seating and dynamic capabilities. The EVOLUTION D5 Maverick 4 delivers sporty performance and enhanced handling for Middlesex County's active lifestyle."
       tigoUrl="https://tigongolfcarts.com/evolution/d5-maverick/4/"
     />
   );

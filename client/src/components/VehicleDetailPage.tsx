@@ -84,8 +84,9 @@ export default function VehicleDetailPage({
   return (
     <>
       <SEOHead 
+        h1Text={vehicleName}
         title={seoTitle}
-        description={seoDescription}
+        description={`${seoDescription} Call 1-844-844-6638.`}
         keywords={seoKeywords}
         canonicalUrl={canonicalUrl}
         ogImage={image}
@@ -98,8 +99,8 @@ export default function VehicleDetailPage({
           description: seoDescription,
           url: canonicalUrl,
           breadcrumbs: [
-            { name: "Home", url: "https://AtlanticCountyGolfCarts.com/" },
-            { name: "Inventory", url: "https://AtlanticCountyGolfCarts.com/inventory" },
+            { name: "Home", url: "https://middlesexgolfcarts.com/" },
+            { name: "Inventory", url: "https://middlesexgolfcarts.com/inventory" },
             { name: vehicleName, url: canonicalUrl }
           ],
           vehicleName,
@@ -119,7 +120,7 @@ export default function VehicleDetailPage({
             },
             {
               author: "Susan Rodriguez",
-              reviewBody: `Purchased the ${vehicleName} and couldn't be happier. The features and performance exceed expectations. Great service from Atlantic County Golf Carts.`,
+              reviewBody: `Purchased the ${vehicleName} and couldn't be happier. The features and performance exceed expectations. Great service from Middlesex Golf Carts.`,
               reviewRating: 5,
               datePublished: "2025-01-18",
               headline: "Excellent purchase experience"

@@ -9,10 +9,10 @@ export default function EvolutionD3LiftedPage() {
       series="D3"
       price="$17,995"
       image={evolutionD3LiftedImage}
-      seoTitle="EVOLUTION D3 Lifted - Off-Road Performance Golf Cart | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION D3 Lifted electric golf cart in Waretown, NJ. Off-road performance with lifted suspension and enhanced ground clearance."
-      seoKeywords="EVOLUTION D3 Lifted, off-road golf cart, lifted suspension, Waretown, New Jersey, performance"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-d3-lifted"
+      seoTitle="EVOLUTION D3 Lifted - Off-Road Performance Golf Cart | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION D3 Lifted electric golf cart in Middlesex County, NJ. Off-road performance with lifted suspension and enhanced ground clearance."
+      seoKeywords="EVOLUTION D3 Lifted, off-road golf cart, lifted suspension, Middlesex County, New Jersey, performance"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-d3-lifted"
       seats="4"
       range="30 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function EvolutionD3LiftedPage() {
         "Premium Performance",
         "Adventure Ready"
       ]}
-      description="Off-road performance with lifted suspension and enhanced capabilities. The EVOLUTION D3 Lifted conquers Ocean County's toughest terrain with superior ground clearance and 4x4 drive."
+      description="Off-road performance with lifted suspension and enhanced capabilities. The EVOLUTION D3 Lifted conquers Middlesex County's toughest terrain with superior ground clearance and 4x4 drive."
       tigoUrl="https://tigongolfcarts.com/evolution/d3/lifted/"
     />
   );

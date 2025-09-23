@@ -9,10 +9,10 @@ export default function EvolutionD5Ranger6Page() {
       series="D5 RANGER"
       price="$10,595"
       image={evolutionD5Ranger6Image}
-      seoTitle="EVOLUTION D5 Ranger 6 - Large Group Utility Vehicle | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION D5 Ranger 6 electric golf cart in Waretown, NJ. Large group utility vehicle with 6-passenger seating and work performance."
-      seoKeywords="EVOLUTION D5 Ranger 6, large group utility vehicle, 6-passenger, Waretown, New Jersey, work performance"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-d5-ranger-6"
+      seoTitle="EVOLUTION D5 Ranger 6 - Large Group Utility Vehicle | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION D5 Ranger 6 electric golf cart in Middlesex County, NJ. Large group utility vehicle with 6-passenger seating and work performance."
+      seoKeywords="EVOLUTION D5 Ranger 6, large group utility vehicle, 6-passenger, Middlesex County, New Jersey, work performance"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-d5-ranger-6"
       seats="6"
       range="30 miles"
       topSpeed="20 mph"
@@ -27,7 +27,7 @@ export default function EvolutionD5Ranger6Page() {
         "Reliable Operation",
         "Value Pricing"
       ]}
-      description="Large group utility vehicle with 6-passenger seating and work performance. The EVOLUTION D5 Ranger 6 provides reliable group transportation with utility functionality for Ocean County operations."
+      description="Large group utility vehicle with 6-passenger seating and work performance. The EVOLUTION D5 Ranger 6 provides reliable group transportation with utility functionality for Middlesex County operations."
       tigoUrl="https://tigongolfcarts.com/evolution/d5-ranger/6/"
     />
   );

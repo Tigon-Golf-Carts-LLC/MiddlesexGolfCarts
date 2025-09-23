@@ -9,10 +9,10 @@ export default function EvolutionD6MaxGT4Page() {
       series="D6 MAX"
       price="$13,595"
       image={evolutionD6MaxGT4Image}
-      seoTitle="EVOLUTION D6 Max GT4 - High-Performance 4-Passenger Golf Cart | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION D6 Max GT4 electric golf cart in Waretown, NJ. High-performance 4-passenger vehicle with grand touring capabilities and premium features."
-      seoKeywords="EVOLUTION D6 Max GT4, high-performance golf cart, grand touring, Waretown, New Jersey, premium"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-d6-max-gt4"
+      seoTitle="EVOLUTION D6 Max GT4 - High-Performance 4-Passenger Golf Cart | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION D6 Max GT4 electric golf cart in Middlesex County, NJ. High-performance 4-passenger vehicle with grand touring capabilities and premium features."
+      seoKeywords="EVOLUTION D6 Max GT4, high-performance golf cart, grand touring, Middlesex County, New Jersey, premium"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-d6-max-gt4"
       seats="4"
       range="40 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function EvolutionD6MaxGT4Page() {
         "Extended Range",
         "Performance Tuned"
       ]}
-      description="High-performance 4-passenger vehicle with grand touring capabilities and premium features. The EVOLUTION D6 Max GT4 delivers exceptional performance and luxury for Ocean County's discerning customers."
+      description="High-performance 4-passenger vehicle with grand touring capabilities and premium features. The EVOLUTION D6 Max GT4 delivers exceptional performance and luxury for Middlesex County's discerning customers."
       tigoUrl="https://tigongolfcarts.com/evolution/d-max/gt4/"
     />
   );

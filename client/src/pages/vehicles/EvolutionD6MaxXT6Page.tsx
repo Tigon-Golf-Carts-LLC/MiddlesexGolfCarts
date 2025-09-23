@@ -9,10 +9,10 @@ export default function EvolutionD6MaxXT6Page() {
       series="D6 MAX"
       price="$17,595"
       image={evolutionD6MaxXT6Image}
-      seoTitle="EVOLUTION D6 Max XT6 - Extreme Performance 6-Passenger Golf Cart | Waretown Golf Carts"
-      seoDescription="Discover the EVOLUTION D6 Max XT6 electric golf cart in Waretown, NJ. Extreme performance 6-passenger vehicle with maximum capabilities and premium features."
-      seoKeywords="EVOLUTION D6 Max XT6, extreme performance golf cart, 6-passenger, Waretown, New Jersey, maximum capabilities"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/evolution-d6-max-xt6"
+      seoTitle="EVOLUTION D6 Max XT6 - Extreme Performance 6-Passenger Golf Cart | Middlesex Golf Carts"
+      seoDescription="Discover the EVOLUTION D6 Max XT6 electric golf cart in Middlesex County, NJ. Extreme performance 6-passenger vehicle with maximum capabilities and premium features."
+      seoKeywords="EVOLUTION D6 Max XT6, extreme performance golf cart, 6-passenger, Middlesex County, New Jersey, maximum capabilities"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/evolution-d6-max-xt6"
       seats="6"
       range="45 miles"
       topSpeed="28 mph"
@@ -27,7 +27,7 @@ export default function EvolutionD6MaxXT6Page() {
         "Superior Range",
         "Elite Engineering"
       ]}
-      description="Extreme performance 6-passenger vehicle with maximum capabilities and premium features. The EVOLUTION D6 Max XT6 delivers elite engineering and superior performance for Ocean County's most demanding applications."
+      description="Extreme performance 6-passenger vehicle with maximum capabilities and premium features. The EVOLUTION D6 Max XT6 delivers elite engineering and superior performance for Middlesex County's most demanding applications."
       tigoUrl="https://tigongolfcarts.com/evolution/d-max/xt6/"
     />
   );

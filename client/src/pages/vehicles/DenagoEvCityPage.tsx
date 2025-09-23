@@ -9,10 +9,10 @@ export default function DenagoEvCityPage() {
       series="EV CITY"
       price="$15,000"
       image={denagoEvCityImage}
-      seoTitle="DENAGO EV CITY - Urban Electric Golf Cart | Waretown Golf Carts"
-      seoDescription="Discover the DENAGO EV CITY electric golf cart in Waretown, NJ. Street legal ready urban mobility with sleek design and efficient performance. Sales, service & delivery."
-      seoKeywords="DENAGO EV CITY, urban electric golf cart, street legal golf cart, Waretown, New Jersey, electric vehicle"
-      canonicalUrl="https://WaretownGolfCarts.com/vehicles/denago-ev-city"
+      seoTitle="DENAGO EV CITY - Urban Electric Golf Cart | Middlesex Golf Carts"
+      seoDescription="Discover the DENAGO EV CITY electric golf cart in Middlesex County, NJ. Street legal ready urban mobility with sleek design and efficient performance. Sales, service & delivery."
+      seoKeywords="DENAGO EV CITY, urban electric golf cart, street legal golf cart, Middlesex County, New Jersey, electric vehicle"
+      canonicalUrl="https://middlesexgolfcarts.com/vehicles/denago-ev-city"
       seats="2"
       range="40 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function DenagoEvCityPage() {
         "Digital Display",
         "Comfortable Seating"
       ]}
-      description="Urban mobility redefined with sleek design and efficient performance. The DENAGO EV CITY is built for street legal operation with premium features perfect for Ocean County's urban environments."
+      description="Urban mobility redefined with sleek design and efficient performance. The DENAGO EV CITY is built for street legal operation with premium features perfect for Middlesex County's urban environments."
       tigoUrl="https://tigongolfcarts.com/denago-ev/city/"
     />
   );
