@@ -8,6 +8,8 @@ interface SEOHeadProps {
   townName?: string;
   ogImage?: string;
   ogType?: string;
+  heroImage?: string; // New prop for hero background images
+  h1Text?: string; // New prop to override title with H1 text
 }
 
 export default function SEOHead({ 
@@ -17,20 +19,36 @@ export default function SEOHead({
   canonicalUrl,
   townName,
   ogImage = "/attached_assets/Middlesex Golf Carts_1756137779516.png",
-  ogType = "website"
+  ogType = "website",
+  heroImage, // Hero image from component props/data
+  h1Text // H1 text override
 }: SEOHeadProps) {
   useEffect(() => {
+    // Use H1 text as title if provided, otherwise use title prop
+    const finalTitle = h1Text || title;
+    
+    // Ensure description ends with 'Call 1-844-844-6638.' if it doesn't already
+    const finalDescription = description.endsWith('Call 1-844-844-6638.') 
+      ? description 
+      : `${description}${description.endsWith('.') ? '' : '.'} Call 1-844-844-6638.`;
+    
+    // Choose the best image: hero image > custom ogImage > default logo
+    const finalOgImage = heroImage || ogImage;
+    const fullOgImageUrl = finalOgImage.startsWith('http') 
+      ? finalOgImage 
+      : `https://middlesexgolfcarts.com${finalOgImage}`;
+    
     // Set page title
-    document.title = title;
+    document.title = finalTitle;
     
     // Update meta description
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", description);
+      metaDescription.setAttribute("content", finalDescription);
     } else {
       const meta = document.createElement("meta");
       meta.name = "description";
-      meta.content = description;
+      meta.content = finalDescription;
       document.head.appendChild(meta);
     }
     
@@ -94,10 +112,12 @@ export default function SEOHead({
       }
     };
     
-    updateOGTag("og:title", title);
-    updateOGTag("og:description", description);
+    updateOGTag("og:title", finalTitle);
+    updateOGTag("og:description", finalDescription);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", `https://MiddlesexGolfCarts.com${ogImage}`);
+    updateOGTag("og:image", fullOgImageUrl);
+    updateOGTag("og:image:width", "1200");
+    updateOGTag("og:image:height", "630");
     updateOGTag("og:site_name", "Middlesex Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
@@ -118,9 +138,9 @@ export default function SEOHead({
     };
     
     updateTwitterTag("twitter:card", "summary_large_image");
-    updateTwitterTag("twitter:title", title);
-    updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", `https://MiddlesexGolfCarts.com${ogImage}`);
+    updateTwitterTag("twitter:title", finalTitle);
+    updateTwitterTag("twitter:description", finalDescription);
+    updateTwitterTag("twitter:image", fullOgImageUrl);
     updateTwitterTag("twitter:site", "@MiddlesexGolfCarts");
     updateTwitterTag("twitter:creator", "@MiddlesexGolfCarts");
     
@@ -130,7 +150,7 @@ export default function SEOHead({
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": `Middlesex Golf Carts - ${townName}`,
-        "description": description,
+        "description": finalDescription,
         "address": {
           "@type": "PostalAddress",
           "addressLocality": townName,
@@ -138,16 +158,16 @@ export default function SEOHead({
           "addressCountry": "US"
         },
         "telephone": "1-844-844-6638",
-        "email": "info@MiddlesexGolfCarts.com",
+        "email": "info@middlesexgolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://MiddlesexGolfCarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png",
-        "image": `https://MiddlesexGolfCarts.com${ogImage}`,
+        "logo": "https://middlesexgolfcarts.com/attached_assets/Middlesex Golf Carts_1756137779516.png",
+        "image": fullOgImageUrl,
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {
             "@type": "GeoCoordinates",
-            "latitude": "40.3073",
-            "longitude": "-75.1292"
+            "latitude": "40.4862",
+            "longitude": "-74.4518"
           },
           "geoRadius": "50000"
         },
@@ -212,7 +232,7 @@ export default function SEOHead({
         document.head.appendChild(script);
       }
     }
-  }, [title, description, keywords, canonicalUrl, townName, ogImage, ogType]);
+  }, [title, description, keywords, canonicalUrl, townName, ogImage, ogType, heroImage, h1Text]);
 
   return null;
 }

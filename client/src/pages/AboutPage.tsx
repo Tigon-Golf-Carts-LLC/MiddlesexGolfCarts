@@ -42,20 +42,22 @@ export default function AboutPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
+        h1Text="About Middlesex Golf Carts"
         title="About Middlesex Golf Carts - Premier Golf Cart Dealership Since 2010"
-        description="Learn about Middlesex Golf Carts, Middlesex County's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service."
+        description="Learn about Middlesex Golf Carts, serving all 25 Middlesex County municipalities since 2010 as authorized Denago and Evolution dealer with expert team. Call 1-844-844-6638."
         keywords="about Middlesex Golf Carts, golf cart dealership Middlesex County NJ, Denago Evolution dealer, golf cart service team"
-        canonicalUrl="https://MiddlesexGolfCarts.com/about"
+        canonicalUrl="https://middlesexgolfcarts.com/about"
+        heroImage="/attached_assets/ChatGPT Image Aug 25, 2025, 11_02_10 AM_1756144936686.png"
       />
       <AllSchemas 
         pageType="about" 
         pageData={{
           title: "About Middlesex Golf Carts",
           description: "Learn about Middlesex Golf Carts, New Jersey's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
-          url: "https://MiddlesexGolfCarts.com/about",
+          url: "https://middlesexgolfcarts.com/about",
           breadcrumbs: [
-            { name: "Home", url: "https://MiddlesexGolfCarts.com/" },
-            { name: "About", url: "https://MiddlesexGolfCarts.com/about" }
+            { name: "Home", url: "https://middlesexgolfcarts.com/" },
+            { name: "About", url: "https://middlesexgolfcarts.com/about" }
           ],
           people: [
             {

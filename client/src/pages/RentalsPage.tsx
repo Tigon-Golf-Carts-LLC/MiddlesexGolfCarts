@@ -197,10 +197,11 @@ export default function RentalsPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Rentals - Waretown Golf Carts"
-        description="Rent premium golf carts in Waretown and Ocean County, NJ. Daily, weekly, and monthly rental options available with full insurance and delivery service."
-        keywords="golf cart rental, Ocean County rentals, golf cart hire, Waretown rental, New Jersey golf cart rental"
-        canonicalUrl="https://WaretownGolfCarts.com/rentals"
+        h1Text="Why Choose Our Golf Cart Rentals?"
+        title="Golf Cart Rentals - Middlesex Golf Carts"
+        description="Rent premium golf carts in Middlesex County, NJ with flexible daily, weekly, and monthly rental options including full insurance and delivery service. Call 1-844-844-6638."
+        keywords="golf cart rental Middlesex County, golf cart hire New Jersey, golf cart rental NJ, Middlesex County golf cart rental"
+        canonicalUrl="https://middlesexgolfcarts.com/rentals"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
       />

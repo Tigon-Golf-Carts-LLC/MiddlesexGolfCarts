@@ -47,25 +47,27 @@ export default function InventoryPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://WaretownGolfCarts.com" },
-    { name: "Inventory", url: "https://WaretownGolfCarts.com/inventory" }
+    { name: "Home", url: "https://middlesexgolfcarts.com" },
+    { name: "Inventory", url: "https://middlesexgolfcarts.com/inventory" }
   ];
 
   return (
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Golf Cart Inventory - Waretown Golf Carts | New Electric Golf Carts NJ"
-        description="Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Waretown, New Jersey with expert service."
-        keywords="golf cart inventory Waretown NJ, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts New Jersey"
-        canonicalUrl="https://WaretownGolfCarts.com/inventory"
+        h1Text="Golf Cart Inventory"
+        title="Golf Cart Inventory - Middlesex Golf Carts | New Electric Golf Carts NJ"
+        description="Browse our extensive inventory of new electric golf carts from DENAGO and Evolution serving Middlesex County, New Jersey. Call 1-844-844-6638."
+        keywords="golf cart inventory Middlesex County NJ, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts New Jersey"
+        canonicalUrl="https://middlesexgolfcarts.com/inventory"
+        heroImage="/attached_assets/ChatGPT Image Aug 25, 2025, 10_44_10 AM_1756144681586.png"
       />
       <AllSchemas 
         pageType="inventory" 
         pageData={{
           title: "Golf Cart Inventory - Waretown Golf Carts",
-          description: "Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Waretown and Ocean County, New Jersey with expert service.",
-          url: "https://WaretownGolfCarts.com/inventory",
+          description: "Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Middlesex County, New Jersey with expert service.",
+          url: "https://middlesexgolfcarts.com/inventory",
           breadcrumbs: breadcrumbItems,
           reviews: [
             {

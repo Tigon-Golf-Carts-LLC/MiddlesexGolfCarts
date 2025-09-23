@@ -23,10 +23,12 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
+        h1Text="Middlesex Golf Carts Premier Dealership"
         title="Middlesex Golf Carts - Premier Electric Golf Cart Dealership in New Jersey"
-        description="Discover premium electric golf carts from Denago and Evolution at Middlesex Golf Carts. Expert sales, service, rentals, and financing throughout New Jersey."
+        description="Discover premium electric golf carts from Denago and Evolution at Middlesex Golf Carts serving all Middlesex County municipalities. Call 1-844-844-6638."
         keywords="golf carts Middlesex County NJ, electric golf carts New Jersey, Denago golf carts, Evolution golf carts, golf cart sales service rentals"
-        canonicalUrl="https://MiddlesexGolfCarts.com/"
+        canonicalUrl="https://middlesexgolfcarts.com/"
+        heroImage="/attached_assets/ChatGPT Image Aug 25, 2025, 10_49_30 AM_1756144681585.png"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
