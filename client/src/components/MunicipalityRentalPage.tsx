@@ -19,7 +19,7 @@ export default function MunicipalityRentalPage({
 }: MunicipalityRentalPageProps) {
   const fullLocationName = `${municipalityName} ${municipalityType}`;
   const pageTitle = `Golf Cart Rentals in ${fullLocationName}, NJ | Middlesex Golf Carts`;
-  const pageDescription = `Rent premium golf carts in ${fullLocationName}, Middlesex County, NJ. Daily, weekly, monthly rentals available. 4-seater, 6-seater, and utility golf carts. Free delivery within ${fullLocationName}.`;
+  const pageDescription = `Rent premium golf carts in ${fullLocationName}, Middlesex County, NJ with daily, weekly, monthly rentals available. 4-seater, 6-seater, and utility golf carts with free delivery within ${fullLocationName}. Call 1-844-844-6638.`;
   const keywords = `golf cart rental ${municipalityName}, ${fullLocationName} golf cart rental, Middlesex County golf cart rental, New Jersey golf cart rental, street legal golf cart rental`;
 
   const rentalFeatures = [
@@ -200,10 +200,11 @@ export default function MunicipalityRentalPage({
   return (
     <>
       <SEOHead 
+        h1Text={`Golf Cart Rentals in ${fullLocationName}`}
         title={pageTitle}
         description={pageDescription}
         keywords={keywords}
-        canonicalUrl={`https://montcogolfcarts.com/${slug}`}
+        canonicalUrl={`https://middlesexgolfcarts.com/${slug}`}
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
       />
@@ -221,7 +222,7 @@ export default function MunicipalityRentalPage({
               Golf Cart Rentals in {fullLocationName}
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
-              Premium golf cart rentals delivered to your door in {fullLocationName}, Berks County. 
+              Premium golf cart rentals delivered to your door in {fullLocationName}, Middlesex County. 
               Street legal, fully insured, and ready for adventure.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -249,7 +250,7 @@ export default function MunicipalityRentalPage({
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                 We provide the most reliable and convenient golf cart rental service in {fullLocationName} 
-                and throughout Berks County, Pennsylvania.
+                and throughout Middlesex County, New Jersey.
               </p>
             </div>
 
@@ -270,7 +271,7 @@ export default function MunicipalityRentalPage({
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
-                    Proudly serving {fullLocationName} and all of Berks County with personalized, 
+                    Proudly serving {fullLocationName} and all of Middlesex County with personalized, 
                     local customer service you can trust.
                   </p>
                 </CardContent>
