@@ -79,23 +79,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/Middlesex Golf Carts_1756137779516.png");
+      existingFavicon.setAttribute("href", "https://middlesexgolfcarts.com/attached_assets/Middlesex%20Golf%20Carts_1756137779516.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/Middlesex Golf Carts_1756137779516.png";
+      favicon.href = "https://middlesexgolfcarts.com/attached_assets/Middlesex%20Golf%20Carts_1756137779516.png";
       document.head.appendChild(favicon);
     }
     
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/Middlesex Golf Carts_1756137779516.png");
+      existingAppleIcon.setAttribute("href", "https://middlesexgolfcarts.com/attached_assets/Middlesex%20Golf%20Carts_1756137779516.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/Middlesex Golf Carts_1756137779516.png";
+      appleIcon.href = "https://middlesexgolfcarts.com/attached_assets/Middlesex%20Golf%20Carts_1756137779516.png";
       document.head.appendChild(appleIcon);
     }
     

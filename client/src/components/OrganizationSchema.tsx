@@ -99,9 +99,9 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "worstRating": "1"
       },
       "sameAs": [
-        "https://www.facebook.com/montcogolfcarts",
-        "https://www.instagram.com/montcogolfcarts",
-        "https://www.linkedin.com/company/montcogolfcarts"
+        "https://www.facebook.com/MiddlesexGolfCarts",
+        "https://www.instagram.com/MiddlesexGolfCarts",
+        "https://www.linkedin.com/company/MiddlesexGolfCarts"
       ]
     };
 

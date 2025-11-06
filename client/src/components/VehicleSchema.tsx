@@ -29,7 +29,7 @@ export default function VehicleSchema({
         "name": brand
       },
       "description": description,
-      "image": `https://AtlanticCountyGolfCarts.com/attached_assets/${image}`,
+      "image": image.startsWith('http') ? image : `https://middlesexgolfcarts.com${image.startsWith('/') ? '' : '/attached_assets/'}${image}`,
       "url": url,
       "category": "Golf Cart",
       "manufacturer": {
@@ -43,11 +43,12 @@ export default function VehicleSchema({
         "priceCurrency": "USD",
         "seller": {
           "@type": "Organization",
-          "name": "Atlantic County Golf Carts",
+          "name": "Middlesex Golf Carts",
           "telephone": "1-844-844-6638",
-          "email": "info@AtlanticCountyGolfCarts.com",
+          "email": "info@middlesexgolfcarts.com",
           "address": {
             "@type": "PostalAddress",
+            "addressLocality": "Middlesex County",
             "addressRegion": "NJ",
             "addressCountry": "US"
           }
